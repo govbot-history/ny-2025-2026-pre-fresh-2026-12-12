@@ -269,6 +269,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Daniel Norber\"}",
       "organization_id": null
+    },
+    {
+      "name": "Andrea Bailey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrea Bailey\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

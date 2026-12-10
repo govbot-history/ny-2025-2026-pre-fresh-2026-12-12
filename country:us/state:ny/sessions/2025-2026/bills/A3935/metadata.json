@@ -225,6 +225,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Keith Powers\"}",
       "organization_id": null
+    },
+    {
+      "name": "Yudelka Tapia",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Yudelka Tapia\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

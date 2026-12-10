@@ -168,6 +168,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jo Anne Simon\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jeffrey Dinowitz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeffrey Dinowitz\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

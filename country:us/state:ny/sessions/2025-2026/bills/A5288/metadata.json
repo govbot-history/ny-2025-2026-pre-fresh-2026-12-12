@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Tommy Schiavoni\"}",
       "organization_id": null
+    },
+    {
+      "name": "Judy Griffin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Judy Griffin\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

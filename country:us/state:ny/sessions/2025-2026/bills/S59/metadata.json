@@ -101,6 +101,16 @@
   ],
   "related_bills": [
     {
+      "identifier": "A 11649",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "A 11649",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 34",
       "legislative_session": "2023-2024",
       "relation_type": "prior-session"

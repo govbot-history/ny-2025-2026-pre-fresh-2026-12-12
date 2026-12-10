@@ -233,6 +233,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Robert Rolison\"}",
       "organization_id": null
+    },
+    {
+      "name": "Lea Webb",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lea Webb\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

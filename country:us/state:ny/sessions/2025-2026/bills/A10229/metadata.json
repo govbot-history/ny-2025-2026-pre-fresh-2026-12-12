@@ -79,6 +79,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Nader Sayegh\"}",
       "organization_id": null
+    },
+    {
+      "name": "MaryJane Shimsky",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"MaryJane Shimsky\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

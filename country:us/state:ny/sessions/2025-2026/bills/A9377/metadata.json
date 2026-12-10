@@ -177,6 +177,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Diana Moreno\"}",
       "organization_id": null
+    },
+    {
+      "name": "Emerita Torres",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Emerita Torres\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

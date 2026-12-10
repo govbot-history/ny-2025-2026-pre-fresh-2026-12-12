@@ -99,6 +99,14 @@
       "organization_id": null
     },
     {
+      "name": "Thomas F. O'Mara",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas F. O'Mara\"}",
+      "organization_id": null
+    },
+    {
       "name": "Anthony H. Palumbo",
       "classification": "cosponsor",
       "entity_type": "person",

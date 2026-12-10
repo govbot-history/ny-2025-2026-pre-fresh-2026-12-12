@@ -208,6 +208,14 @@
       "organization_id": null
     },
     {
+      "name": "Pamela Helming",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pamela Helming\"}",
+      "organization_id": null
+    },
+    {
       "name": "Michelle Hinchey",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -261,6 +269,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Jack M. Martins\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mario Mattera",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mario Mattera\"}",
       "organization_id": null
     },
     {

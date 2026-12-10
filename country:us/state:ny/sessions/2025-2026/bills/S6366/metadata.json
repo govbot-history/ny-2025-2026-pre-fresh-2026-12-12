@@ -110,7 +110,12 @@
   ],
   "related_bills": [
     {
-      "identifier": "S 8163",
+      "identifier": "A 6597",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "A 6597",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     },
@@ -121,11 +126,6 @@
     },
     {
       "identifier": "S 8163",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "A 6597",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     }

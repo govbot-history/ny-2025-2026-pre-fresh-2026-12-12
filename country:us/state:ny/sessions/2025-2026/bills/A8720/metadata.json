@@ -267,6 +267,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Christopher Eachus\"}",
       "organization_id": null
+    },
+    {
+      "name": "Anil Beephan Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anil Beephan Jr.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

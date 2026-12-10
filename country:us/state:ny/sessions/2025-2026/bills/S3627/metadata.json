@@ -92,6 +92,14 @@
       "organization_id": null
     },
     {
+      "name": "Samra Brouk",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Samra Brouk\"}",
+      "organization_id": null
+    },
+    {
       "name": "Cordell Cleare",
       "classification": "cosponsor",
       "entity_type": "person",

@@ -47,6 +47,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Leroy Comrie\"}",
       "organization_id": null
+    },
+    {
+      "name": "Siela Bynoe",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Siela Bynoe\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

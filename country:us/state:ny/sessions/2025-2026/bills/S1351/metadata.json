@@ -118,16 +118,6 @@
   ],
   "related_bills": [
     {
-      "identifier": "A 2126",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "A 2126",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "S 398",
       "legislative_session": "2023-2024",
       "relation_type": "prior-session"

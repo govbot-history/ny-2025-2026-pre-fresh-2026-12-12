@@ -317,6 +317,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Karl Brabenec\"}",
       "organization_id": null
+    },
+    {
+      "name": "Diana Moreno",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Diana Moreno\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

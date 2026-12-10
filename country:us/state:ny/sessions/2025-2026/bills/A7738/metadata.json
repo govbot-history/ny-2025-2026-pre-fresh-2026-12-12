@@ -678,6 +678,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Nily Rozic\"}",
       "organization_id": null
+    },
+    {
+      "name": "Didi Barrett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Didi Barrett\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -236,6 +236,18 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:49Z"
       }
+    },
+    {
+      "description": "DELIVERED TO GOVERNOR",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -510,6 +522,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Larinda Hooks\"}",
       "organization_id": null
+    },
+    {
+      "name": "Pamela J. Hunter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pamela J. Hunter\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -622,7 +642,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:49Z",
+    "logs_latest_update": "2026-12-10T03:59:08Z",
     "text_extraction_latest_update": "2026-07-22T21:11:59.904683Z"
   }
 }

@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:47Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO HIGHER EDUCATION",
+      "date": "2026-11-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:15Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 11334A",
+      "date": "2026-11-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:15Z"
+      }
     }
   ],
   "sponsorships": [
@@ -73,10 +98,29 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A11334A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A11334A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "EDN \u00a7 6801-A",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/EDN/"
+    },
     {
       "publication": "New York Laws",
       "citation": "EDN \u00a7 6801-A",
@@ -108,7 +152,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:47Z",
+    "logs_latest_update": "2026-12-10T03:59:15Z",
     "text_extraction_latest_update": "2026-07-22T13:03:53.411511Z"
   }
 }

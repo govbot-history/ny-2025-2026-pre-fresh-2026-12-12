@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S597",
-  "title": "Requires the public service commission and the department of environmental conservation to conduct audits of private water companies",
+  "title": "Requires the public service commission to conduct audits of private water companies",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Establishes the \"small water utility transparency act\"; requires the public service commission and the department of environmental conservation to conduct audits of certain private water companies; requires certain private water companies which are under certain investigations to file public updates on the status of compliance with such orders."
+      "abstract": "Establishes the \"small water utility transparency act\"; requires the public service commission to conduct audits of certain private water companies; requires certain private water companies which are under certain investigations to file public updates on the status of compliance with such orders."
     }
   ],
   "other_titles": [],
@@ -149,6 +149,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:59:06Z"
       }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO ENERGY AND TELECOMMUNICATIONS",
+      "date": "2026-10-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:11Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 597A",
+      "date": "2026-10-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:11Z"
+      }
     }
   ],
   "sponsorships": [
@@ -197,6 +222,11 @@
       "relation_type": "companion"
     },
     {
+      "identifier": "A 7366",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 1791",
       "legislative_session": "2023-2024",
       "relation_type": "prior-session"
@@ -222,18 +252,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S597A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S597A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
-    {
-      "publication": "New York Laws",
-      "citation": "ENV \u00a7 15-0319",
-      "citation_type": "proposed",
-      "effective": null,
-      "expires": null,
-      "url": "https://www.nysenate.gov/legislation/laws/ENV/"
-    },
     {
       "publication": "New York Laws",
       "citation": "PBS \u00a7 89-Q",
@@ -244,11 +277,11 @@
     },
     {
       "publication": "New York Laws",
-      "citation": "STF \u00a7 8",
+      "citation": "PBS \u00a7 89-Q",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
-      "url": "https://www.nysenate.gov/legislation/laws/STF/"
+      "url": "https://www.nysenate.gov/legislation/laws/PBS/"
     }
   ],
   "sources": [
@@ -273,7 +306,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:06Z",
+    "logs_latest_update": "2026-12-10T03:59:11Z",
     "text_extraction_latest_update": "2026-07-22T10:41:42.324201Z"
   }
 }

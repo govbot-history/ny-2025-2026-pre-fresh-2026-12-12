@@ -49,6 +49,14 @@
       "organization_id": null
     },
     {
+      "name": "Jabari Brisport",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jabari Brisport\"}",
+      "organization_id": null
+    },
+    {
       "name": "Cordell Cleare",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -70,6 +78,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Patrick M. Gallivan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kevin S. Parker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin S. Parker\"}",
       "organization_id": null
     }
   ],

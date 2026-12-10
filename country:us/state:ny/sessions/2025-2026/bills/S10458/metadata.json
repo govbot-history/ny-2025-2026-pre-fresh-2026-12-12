@@ -49,6 +49,14 @@
       "organization_id": null
     },
     {
+      "name": "Pete Harckham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pete Harckham\"}",
+      "organization_id": null
+    },
+    {
       "name": "Robert Jackson",
       "classification": "cosponsor",
       "entity_type": "person",

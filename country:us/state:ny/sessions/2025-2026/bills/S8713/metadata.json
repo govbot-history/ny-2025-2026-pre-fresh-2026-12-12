@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Relates to the definition of \"reproductive health services\" for purposes of the offense of criminal interference with health care services or religious worship in the second degree; defines \"legally protected health activity\"; increases the penalties for the criminal interference with health care services or religious worship in the first and second degrees, and for aggravated interference with health care services in the second degree."
+      "abstract": "Relates to the definition of \"reproductive health services\" for purposes of the offense of criminal interference with health care services or religious worship in the second degree; defines \"legally protected health activity\"."
     }
   ],
   "other_titles": [],
@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:50Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO CODES",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 8713A",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -62,11 +87,6 @@
       "identifier": "A 9227",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "A 9227",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -79,6 +99,17 @@
         },
         {
           "url": "http://legislation.nysenate.gov/pdf/bills/2025/S8713",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "S8713A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S8713A",
           "media_type": "application/pdf"
         }
       ],
@@ -111,6 +142,14 @@
       "effective": null,
       "expires": null,
       "url": "https://www.nysenate.gov/legislation/laws/PEN/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PEN \u00a7 240.70",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PEN/"
     }
   ],
   "sources": [
@@ -135,7 +174,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:50Z",
+    "logs_latest_update": "2026-12-10T03:59:09Z",
     "text_extraction_latest_update": "2026-07-22T12:59:44.447712Z"
   }
 }

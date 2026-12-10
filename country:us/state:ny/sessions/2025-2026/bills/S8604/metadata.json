@@ -145,6 +145,14 @@
       "organization_id": null
     },
     {
+      "name": "Jabari Brisport",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jabari Brisport\"}",
+      "organization_id": null
+    },
+    {
       "name": "Leroy Comrie",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -278,6 +286,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Gustavo Rivera\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Julia Salazar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Julia Salazar\"}",
       "organization_id": null
     },
     {

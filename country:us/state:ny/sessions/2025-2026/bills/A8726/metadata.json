@@ -170,6 +170,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Nader Sayegh\"}",
       "organization_id": null
+    },
+    {
+      "name": "Phil Steck",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Phil Steck\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -75,6 +75,14 @@
       "organization_id": null
     },
     {
+      "name": "Patricia Canzoneri-Fitzpatrick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patricia Canzoneri-Fitzpatrick\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mario Mattera",
       "classification": "cosponsor",
       "entity_type": "person",

@@ -101,17 +101,17 @@
   ],
   "related_bills": [
     {
-      "identifier": "A 6001",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "A 6001",
+      "identifier": "S 7784",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     },
     {
       "identifier": "S 7784",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "A 6001",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     },

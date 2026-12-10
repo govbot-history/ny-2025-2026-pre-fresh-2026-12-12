@@ -81,6 +81,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Matthew Simpson\"}",
       "organization_id": null
+    },
+    {
+      "name": "Tommy Schiavoni",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tommy Schiavoni\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

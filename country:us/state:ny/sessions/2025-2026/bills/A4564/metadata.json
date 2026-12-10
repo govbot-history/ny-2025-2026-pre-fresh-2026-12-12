@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Josh Jensen\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jerett Gandolfo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jerett Gandolfo\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

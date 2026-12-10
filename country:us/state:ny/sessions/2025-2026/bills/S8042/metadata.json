@@ -108,6 +108,14 @@
       "organization_id": null
     },
     {
+      "name": "Gustavo Rivera",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gustavo Rivera\"}",
+      "organization_id": null
+    },
+    {
       "name": "Christopher Ryan",
       "classification": "cosponsor",
       "entity_type": "person",

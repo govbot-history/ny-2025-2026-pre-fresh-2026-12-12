@@ -119,6 +119,14 @@
       "organization_id": null
     },
     {
+      "name": "Andrew J. Lanza",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrew J. Lanza\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mario Mattera",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -148,6 +156,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Dan Stec\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alexis Weik",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alexis Weik\"}",
       "organization_id": null
     }
   ],

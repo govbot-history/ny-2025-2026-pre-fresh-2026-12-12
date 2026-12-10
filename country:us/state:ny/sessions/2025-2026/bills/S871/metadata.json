@@ -299,6 +299,14 @@
       "organization_id": null
     },
     {
+      "name": "Steve Rhoads",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Rhoads\"}",
+      "organization_id": null
+    },
+    {
       "name": "Gustavo Rivera",
       "classification": "cosponsor",
       "entity_type": "person",

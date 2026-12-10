@@ -286,6 +286,14 @@
       "organization_id": null
     },
     {
+      "name": "James Skoufis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Skoufis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Lea Webb",
       "classification": "cosponsor",
       "entity_type": "person",

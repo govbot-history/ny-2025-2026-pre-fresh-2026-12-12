@@ -91,14 +91,6 @@
       "organization_id": null
     },
     {
-      "name": "Zohran Mamdani",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Zohran Mamdani\"}",
-      "organization_id": null
-    },
-    {
       "name": "Tony Simone",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -144,6 +136,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Emily Gallagher\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Diana Moreno",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Diana Moreno\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Linda Rosenthal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Linda Rosenthal\"}",
       "organization_id": null
     }
   ],

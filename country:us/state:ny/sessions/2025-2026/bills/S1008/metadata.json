@@ -81,6 +81,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Anthony H. Palumbo\"}",
       "organization_id": null
+    },
+    {
+      "name": "Kevin S. Parker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin S. Parker\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "A2126",
-  "title": "Relates to requiring a referenced rate for prescription drugs",
+  "title": "Establishes a pilot program on upper payment limits for prescription drugs",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Establishes a pilot program on the referenced rate for prescription drugs; relates to reducing the cost of prescription drugs by establishing maximum wholesale drug prices that are the same as the prices in Canada."
+      "abstract": "Establishes a pilot program on upper payment limits for prescription drugs; provides that an upper payment limit shall not be less than the maximum fair price for a drug published by the secretary of the US department of health and human services."
     }
   ],
   "other_titles": [],
@@ -79,6 +79,31 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:56Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO INSURANCE",
+      "date": "2026-10-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 2126B",
+      "date": "2026-10-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
       }
     }
   ],
@@ -344,11 +369,6 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "S 1351",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "A 9086",
       "legislative_session": "2023-2024",
       "relation_type": "prior-session"
@@ -380,10 +400,29 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A2126B",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A2126B",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 111-B",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
     {
       "publication": "New York Laws",
       "citation": "ISC \u00a7 111-B",
@@ -415,7 +454,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:56Z",
+    "logs_latest_update": "2026-12-10T03:59:16Z",
     "text_extraction_latest_update": "2026-07-22T07:49:33.507136Z"
   }
 }

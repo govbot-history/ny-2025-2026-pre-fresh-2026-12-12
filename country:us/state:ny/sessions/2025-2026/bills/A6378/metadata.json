@@ -137,6 +137,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Mary Beth Walsh\"}",
       "organization_id": null
+    },
+    {
+      "name": "Stephen Hawley",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stephen Hawley\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

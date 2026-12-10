@@ -131,6 +131,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Christopher Eachus\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jonathan Jacobson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jonathan Jacobson\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

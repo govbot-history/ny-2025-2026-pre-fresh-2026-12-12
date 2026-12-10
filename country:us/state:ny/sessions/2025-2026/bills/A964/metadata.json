@@ -267,6 +267,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Tony Simone\"}",
       "organization_id": null
+    },
+    {
+      "name": "Joe Angelino",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joe Angelino\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

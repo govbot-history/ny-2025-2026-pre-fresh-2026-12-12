@@ -149,6 +149,30 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:59:04Z"
       }
+    },
+    {
+      "description": "DELIVERED TO GOVERNOR",
+      "date": "2026-10-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
+    },
+    {
+      "description": "SIGNED CHAP.354",
+      "date": "2026-10-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -214,7 +238,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:04Z",
+    "logs_latest_update": "2026-12-10T03:59:09Z",
     "text_extraction_latest_update": "2026-07-22T18:00:20.904081Z"
   }
 }

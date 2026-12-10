@@ -47,6 +47,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Patricia Fahy\"}",
       "organization_id": null
+    },
+    {
+      "name": "Cordell Cleare",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cordell Cleare\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

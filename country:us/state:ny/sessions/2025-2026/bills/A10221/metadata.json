@@ -95,6 +95,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Emily Gallagher\"}",
       "organization_id": null
+    },
+    {
+      "name": "Rebecca Seawright",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rebecca Seawright\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

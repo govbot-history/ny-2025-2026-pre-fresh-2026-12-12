@@ -83,6 +83,14 @@
       "organization_id": null
     },
     {
+      "name": "Patricia Fahy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patricia Fahy\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nathalia Fernandez",
       "classification": "cosponsor",
       "entity_type": "person",

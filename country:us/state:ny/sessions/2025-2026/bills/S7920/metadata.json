@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Allows the court to enter an order regarding a destitute minor freeing the child for adoption and granting guardianship and custody to the commissioner of social services for the purposes of consenting to an adoption; authorizes certain commissioners of public welfare and city public welfare officers to consent to such adoptions."
+      "abstract": "Allows the court to enter an order regarding a destitute minor freeing the child for adoption and granting guardianship and custody to the commissioner of social services for the purposes of consenting to an adoption; authorizes agencies, commissioners of public welfare and city public welfare officers to consent to such adoptions."
     }
   ],
   "other_titles": [],
@@ -55,6 +55,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:59:03Z"
       }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO CHILDREN AND FAMILIES",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 7920A",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
+      }
     }
   ],
   "sponsorships": [
@@ -97,10 +122,45 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S7920A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S7920A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "FCT \u00a7 1095",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/FCT/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "SOS \u00a7 398",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/SOS/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "DOM \u00a7 113",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/DOM/"
+    },
     {
       "publication": "New York Laws",
       "citation": "FCT \u00a7 1095",
@@ -140,7 +200,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:03Z",
+    "logs_latest_update": "2026-12-10T03:59:16Z",
     "text_extraction_latest_update": "2026-07-22T19:43:14.037922Z"
   }
 }

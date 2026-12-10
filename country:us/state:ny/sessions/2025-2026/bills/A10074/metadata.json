@@ -278,6 +278,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Ron Kim\"}",
       "organization_id": null
+    },
+    {
+      "name": "Amy Paulin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Amy Paulin\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

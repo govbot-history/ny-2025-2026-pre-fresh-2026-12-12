@@ -415,6 +415,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Claire Valdez\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jen Lunsford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jen Lunsford\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

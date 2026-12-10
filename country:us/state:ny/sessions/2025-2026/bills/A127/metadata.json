@@ -635,6 +635,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Diana Moreno\"}",
       "organization_id": null
+    },
+    {
+      "name": "Patrick J. Carroll",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patrick J. Carroll\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

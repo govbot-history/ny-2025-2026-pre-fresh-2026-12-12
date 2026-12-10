@@ -75,6 +75,14 @@
       "organization_id": null
     },
     {
+      "name": "Cordell Cleare",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cordell Cleare\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pete Harckham",
       "classification": "cosponsor",
       "entity_type": "person",

@@ -55,6 +55,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Steve Stern\"}",
       "organization_id": null
+    },
+    {
+      "name": "Dana Levenberg",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dana Levenberg\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Establishes the Hudson Valley power authority to own and operate electricity service and to create or acquire one or more wholly owned subsidiaries or membership interests in subsidiaries; establishes energy observatory corporations for studying and enabling effective community governance of power authorities; makes related provisions."
+      "abstract": "Establishes the Hudson Valley power authority to own and operate electricity service and to create or acquire one or more wholly owned subsidiaries or membership interests in subsidiaries."
     }
   ],
   "other_titles": [],
@@ -80,6 +80,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:43Z"
       }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO CORPORATIONS, AUTHORITIES AND COMMISSIONS",
+      "date": "2026-12-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:08Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 2026B",
+      "date": "2026-12-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -133,6 +158,11 @@
       "relation_type": "companion"
     },
     {
+      "identifier": "A 2127",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
       "identifier": "S 9534",
       "legislative_session": "2023-2024",
       "relation_type": "prior-session"
@@ -159,6 +189,17 @@
       "links": [
         {
           "url": "http://legislation.nysenate.gov/pdf/bills/2025/S2026A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "S2026B",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S2026B",
           "media_type": "application/pdf"
         }
       ],
@@ -231,6 +272,30 @@
       "effective": null,
       "expires": null,
       "url": "https://www.nysenate.gov/legislation/laws/PBA/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBA \u00a7 A5T1-C",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBA/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBA \u00a7 1005",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBA/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBA \u00a7 51",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBA/"
     }
   ],
   "sources": [
@@ -255,7 +320,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:43Z",
+    "logs_latest_update": "2026-12-10T03:59:08Z",
     "text_extraction_latest_update": "2026-07-22T19:03:12.827203Z"
   }
 }

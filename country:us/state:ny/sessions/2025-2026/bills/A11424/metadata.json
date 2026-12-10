@@ -47,6 +47,14 @@
       "primary": true,
       "person_id": null,
       "organization_id": "~{\"name\": \"Rules Committee\"}"
+    },
+    {
+      "name": "Gabriella Romero",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gabriella Romero\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

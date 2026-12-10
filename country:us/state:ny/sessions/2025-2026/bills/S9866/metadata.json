@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S9866",
-  "title": "Creates a publicly available list of persons who have been convicted of illegal dumping",
+  "title": "Creates a publicly available list of persons and entities who have committed a violation of certain illegal dumping laws",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Creates a publicly available list of persons who have been convicted of illegal dumping for a period of three years."
+      "abstract": "Creates a publicly available list of all persons and entities who have committed a violation of certain illegal dumping laws for a period of three years."
     }
   ],
   "other_titles": [],
@@ -70,14 +70,64 @@
     },
     {
       "description": "COMMITTED TO RULES",
-      "date": "2026-06-05",
+      "date": "2026-06-04",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:59:06Z"
+        "log_file_created": "2026-12-10T03:59:16Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO RULES",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 9866A",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO RULES",
+      "date": "2026-11-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 9866B",
+      "date": "2026-11-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:16Z"
       }
     }
   ],
@@ -96,11 +146,6 @@
       "identifier": "A 10989",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "A 10989",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -113,6 +158,28 @@
         },
         {
           "url": "http://legislation.nysenate.gov/pdf/bills/2025/S9866",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "S9866A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S9866A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "S9866B",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S9866B",
           "media_type": "application/pdf"
         }
       ],
@@ -144,7 +211,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:06Z",
+    "logs_latest_update": "2026-12-10T03:59:16Z",
     "text_extraction_latest_update": "2026-07-22T02:52:08.409751Z"
   }
 }

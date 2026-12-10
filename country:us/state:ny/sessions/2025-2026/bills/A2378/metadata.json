@@ -139,14 +139,6 @@
       "organization_id": null
     },
     {
-      "name": "Joe DeStefano",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Joe DeStefano\"}",
-      "organization_id": null
-    },
-    {
       "name": "Demond Meeks",
       "classification": "cosponsor",
       "entity_type": "person",

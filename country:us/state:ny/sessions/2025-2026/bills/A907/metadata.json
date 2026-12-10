@@ -118,6 +118,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Clyde Vanel\"}",
       "organization_id": null
+    },
+    {
+      "name": "John T. McDonald III",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John T. McDonald III\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

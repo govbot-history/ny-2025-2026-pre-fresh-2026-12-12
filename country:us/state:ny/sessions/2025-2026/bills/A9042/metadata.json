@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Requires veterinary clinics to file notice and documentation to the attorney general to determine if certain transactions would be against the public interest for veterinary care access prior to completing such transactions."
+      "abstract": "Requires veterinary clinics to file notice and documentation to the attorney general to determine if certain transactions would be against the public interest for veterinary care access prior to completing such transactions; prohibits certain negative use restrictions imposed against veterinary clinics by private agreements."
     }
   ],
   "other_titles": [],
@@ -55,6 +55,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:46Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO AGRICULTURE",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 9042A",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -83,10 +108,29 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A9042A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A9042A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "AGM \u00a7 A26-D",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/AGM/"
+    },
     {
       "publication": "New York Laws",
       "citation": "AGM \u00a7 A26-D",
@@ -118,7 +162,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:46Z",
+    "logs_latest_update": "2026-12-10T03:59:14Z",
     "text_extraction_latest_update": "2026-07-22T15:29:21.752457Z"
   }
 }

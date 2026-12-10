@@ -65,6 +65,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:47Z"
       }
+    },
+    {
+      "description": "ENACTING CLAUSE STRICKEN",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
     }
   ],
   "sponsorships": [
@@ -165,7 +175,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:47Z",
+    "logs_latest_update": "2026-12-10T03:59:12Z",
     "text_extraction_latest_update": "2026-07-22T14:14:07.507053Z"
   }
 }

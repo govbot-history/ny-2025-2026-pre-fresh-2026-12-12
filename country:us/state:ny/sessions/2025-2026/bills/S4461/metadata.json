@@ -91,6 +91,14 @@
       "organization_id": null
     },
     {
+      "name": "Andrew J. Lanza",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrew J. Lanza\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mario Mattera",
       "classification": "cosponsor",
       "entity_type": "person",

@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S7012",
-  "title": "Requires health care providers facilitate a screening for maternal depression within the first six weeks of a person giving birth",
+  "title": "Requires health care providers facilitate a screening for maternal depression within a certain time frame",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Requires health care providers facilitate a screening for maternal depression, unless refused by the birth mother, within the first six weeks of birth and that such screening be covered by insurance."
+      "abstract": "Requires health care providers facilitate a screening for maternal depression, unless refused by the birth mother, prior to the patient leaving the birthing facility and during the first postnatal visit, and that such screening be covered by insurance."
     }
   ],
   "other_titles": [],
@@ -55,6 +55,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:54Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO WOMEN'S ISSUES",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 7012A",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
     }
   ],
   "sponsorships": [
@@ -82,11 +107,6 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "A 7448",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
       "identifier": "A 9579",
       "legislative_session": "2023-2024",
       "relation_type": "prior-session"
@@ -107,10 +127,61 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S7012A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S7012A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 3216",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 3217-G",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 3221",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 4303",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBH \u00a7 2500-K",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/"
+    },
     {
       "publication": "New York Laws",
       "citation": "ISC \u00a7 3216",
@@ -174,7 +245,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:54Z",
+    "logs_latest_update": "2026-12-10T03:59:12Z",
     "text_extraction_latest_update": "2026-07-22T13:12:40.191141Z"
   }
 }

@@ -81,6 +81,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Edward Ra\"}",
       "organization_id": null
+    },
+    {
+      "name": "Keith Powers",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Keith Powers\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -149,6 +149,18 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:59:05Z"
       }
+    },
+    {
+      "description": "DELIVERED TO GOVERNOR",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -255,7 +267,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:05Z",
+    "logs_latest_update": "2026-12-10T03:59:13Z",
     "text_extraction_latest_update": "2026-07-22T12:53:03.426826Z"
   }
 }

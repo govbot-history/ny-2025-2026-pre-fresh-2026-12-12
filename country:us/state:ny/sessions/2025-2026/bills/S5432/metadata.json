@@ -187,6 +187,14 @@
       "organization_id": null
     },
     {
+      "name": "Anthony H. Palumbo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anthony H. Palumbo\"}",
+      "organization_id": null
+    },
+    {
       "name": "Kevin S. Parker",
       "classification": "cosponsor",
       "entity_type": "person",

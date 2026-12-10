@@ -55,6 +55,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jeremy Cooney\"}",
       "organization_id": null
+    },
+    {
+      "name": "Christopher Ryan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher Ryan\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

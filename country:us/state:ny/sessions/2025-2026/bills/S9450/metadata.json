@@ -55,14 +55,6 @@
       "primary": false,
       "person_id": "~{\"name\": \"George Borrello\"}",
       "organization_id": null
-    },
-    {
-      "name": "Thomas F. O'Mara",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Thomas F. O'Mara\"}",
-      "organization_id": null
     }
   ],
   "related_bills": [

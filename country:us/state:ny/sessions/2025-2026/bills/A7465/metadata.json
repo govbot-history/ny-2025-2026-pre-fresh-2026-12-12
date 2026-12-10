@@ -221,6 +221,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Karen McMahon\"}",
       "organization_id": null
+    },
+    {
+      "name": "Andrew Hevesi",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrew Hevesi\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

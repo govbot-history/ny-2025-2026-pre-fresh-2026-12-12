@@ -250,6 +250,42 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:59:00Z"
       }
+    },
+    {
+      "description": "DELIVERED TO GOVERNOR",
+      "date": "2026-11-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:13Z"
+      }
+    },
+    {
+      "description": "VETOED MEMO.11",
+      "date": "2026-11-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:13Z"
+      }
+    },
+    {
+      "description": "TABLED",
+      "date": "2026-11-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -267,6 +303,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Phil Steck\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Patrick Chludzinski",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patrick Chludzinski\"}",
       "organization_id": null
     }
   ],
@@ -388,7 +432,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:00Z",
+    "logs_latest_update": "2026-12-10T03:59:13Z",
     "text_extraction_latest_update": "2026-07-22T13:49:02.756510Z"
   }
 }

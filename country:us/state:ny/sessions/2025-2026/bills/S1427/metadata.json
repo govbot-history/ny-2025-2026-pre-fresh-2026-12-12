@@ -103,6 +103,14 @@
       "organization_id": null
     },
     {
+      "name": "Andrew J. Lanza",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Andrew J. Lanza\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jack M. Martins",
       "classification": "cosponsor",
       "entity_type": "person",

@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Stephen T. Chan\"}",
       "organization_id": null
+    },
+    {
+      "name": "Joseph A. Griffo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joseph A. Griffo\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

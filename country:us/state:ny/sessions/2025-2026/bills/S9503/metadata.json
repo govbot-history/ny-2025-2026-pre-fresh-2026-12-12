@@ -65,6 +65,14 @@
       "organization_id": null
     },
     {
+      "name": "Michelle Hinchey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michelle Hinchey\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steve Rhoads",
       "classification": "cosponsor",
       "entity_type": "person",

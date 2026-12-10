@@ -133,6 +133,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Michael Durso\"}",
       "organization_id": null
+    },
+    {
+      "name": "John K. Mikulin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John K. Mikulin\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

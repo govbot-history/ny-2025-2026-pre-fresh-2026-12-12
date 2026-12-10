@@ -237,6 +237,14 @@
       "organization_id": null
     },
     {
+      "name": "William Weber",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"William Weber\"}",
+      "organization_id": null
+    },
+    {
       "name": "Alexis Weik",
       "classification": "cosponsor",
       "entity_type": "person",

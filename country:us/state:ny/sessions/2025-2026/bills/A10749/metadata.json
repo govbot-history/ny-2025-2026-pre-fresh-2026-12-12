@@ -117,6 +117,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Demond Meeks\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jeff Gallahan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeff Gallahan\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

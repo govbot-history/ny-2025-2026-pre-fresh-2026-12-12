@@ -146,6 +146,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Amy Paulin\"}",
       "organization_id": null
+    },
+    {
+      "name": "Didi Barrett",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Didi Barrett\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -125,6 +125,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Karines Reyes\"}",
       "organization_id": null
+    },
+    {
+      "name": "Philip Palmesano",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Philip Palmesano\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

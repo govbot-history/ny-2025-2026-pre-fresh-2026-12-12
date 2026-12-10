@@ -115,6 +115,14 @@
       "organization_id": null
     },
     {
+      "name": "Jabari Brisport",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jabari Brisport\"}",
+      "organization_id": null
+    },
+    {
       "name": "Nathalia Fernandez",
       "classification": "cosponsor",
       "entity_type": "person",

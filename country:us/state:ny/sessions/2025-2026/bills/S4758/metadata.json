@@ -83,6 +83,14 @@
       "organization_id": null
     },
     {
+      "name": "Michelle Hinchey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michelle Hinchey\"}",
+      "organization_id": null
+    },
+    {
       "name": "Brad Hoylman-Sigal",
       "classification": "cosponsor",
       "entity_type": "person",

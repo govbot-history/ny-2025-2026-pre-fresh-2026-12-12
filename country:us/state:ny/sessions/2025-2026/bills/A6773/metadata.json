@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Removes the requirement that consent for the payment of certain medical services must occur after such services are administered; requires the superintendent of financial services and the commissioner of health to develop a uniform form for consent for payment."
+      "abstract": "Removes the requirement that consent for the payment of certain medical services must occur after such services are administered; requires the superintendent of financial services and the commissioner of health to develop a uniform form for consent for payment; provides that any non-conforming form shall be prohibited and unenforceable."
     }
   ],
   "other_titles": [],
@@ -103,6 +103,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:57Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO HEALTH",
+      "date": "2026-11-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:08Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 6773C",
+      "date": "2026-11-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -131,7 +156,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 6375",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 6375",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "A6773",
@@ -169,10 +205,29 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A6773C",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A6773C",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "PBH \u00a7 18-C",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/"
+    },
     {
       "publication": "New York Laws",
       "citation": "PBH \u00a7 18-C",
@@ -220,7 +275,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:57Z",
+    "logs_latest_update": "2026-12-10T03:59:08Z",
     "text_extraction_latest_update": "2026-07-21T23:38:44.960704Z"
   }
 }

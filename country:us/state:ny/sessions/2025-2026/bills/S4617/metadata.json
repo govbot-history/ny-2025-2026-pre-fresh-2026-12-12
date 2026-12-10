@@ -75,6 +75,14 @@
       "organization_id": null
     },
     {
+      "name": "Stephen T. Chan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stephen T. Chan\"}",
+      "organization_id": null
+    },
+    {
       "name": "Patrick M. Gallivan",
       "classification": "cosponsor",
       "entity_type": "person",

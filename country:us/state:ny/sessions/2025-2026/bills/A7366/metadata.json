@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "A7366",
-  "title": "Requires the public service commission and the department of environmental conservation to conduct audits of private water companies",
+  "title": "Requires the public service commission to conduct audits of private water companies",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Establishes the \"small water utility transparency act\"; requires the public service commission and the department of environmental conservation to conduct audits of certain private water companies; requires certain private water companies which are under certain investigations to file public updates on the status of compliance with such orders."
+      "abstract": "Establishes the \"small water utility transparency act\"; requires the public service commission to conduct audits of certain private water companies; requires certain private water companies which are under certain investigations to file public updates on the status of compliance with such orders."
     }
   ],
   "other_titles": [],
@@ -54,6 +54,31 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:48Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO ENVIRONMENTAL CONSERVATION",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:10Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 7366A",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:10Z"
       }
     }
   ],
@@ -112,10 +137,38 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A7366A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A7366A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "PBS \u00a7 89-Q",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBS/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBS \u00a7 89-Q",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBS/"
+    }
+  ],
   "sources": [
     {
       "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A7366?summary=&detail=",
@@ -138,7 +191,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:48Z",
+    "logs_latest_update": "2026-12-10T03:59:10Z",
     "text_extraction_latest_update": "2026-07-22T19:41:12.672567Z"
   }
 }

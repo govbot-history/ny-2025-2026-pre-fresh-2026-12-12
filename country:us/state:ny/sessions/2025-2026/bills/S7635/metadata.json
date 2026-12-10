@@ -189,6 +189,14 @@
       "organization_id": null
     },
     {
+      "name": "Stephen T. Chan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stephen T. Chan\"}",
+      "organization_id": null
+    },
+    {
       "name": "Patricia Fahy",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -237,6 +245,14 @@
       "organization_id": null
     },
     {
+      "name": "Peter Oberacker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Peter Oberacker\"}",
+      "organization_id": null
+    },
+    {
       "name": "Anthony H. Palumbo",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -282,6 +298,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"James Skoufis\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Toby Ann Stavisky",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Toby Ann Stavisky\"}",
       "organization_id": null
     },
     {

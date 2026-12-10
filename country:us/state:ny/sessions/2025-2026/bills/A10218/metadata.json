@@ -204,6 +204,30 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:59Z"
       }
+    },
+    {
+      "description": "DELIVERED TO GOVERNOR",
+      "date": "2026-11-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
+    },
+    {
+      "description": "SIGNED CHAP.393",
+      "date": "2026-11-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -221,6 +245,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"John T. McDonald III\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Matthew Simpson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Matthew Simpson\"}",
       "organization_id": null
     }
   ],
@@ -288,7 +320,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:59Z",
+    "logs_latest_update": "2026-12-10T03:59:09Z",
     "text_extraction_latest_update": "2026-07-22T13:01:42.382302Z"
   }
 }

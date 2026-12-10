@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "A5061",
-  "title": "Relates to county committees meeting no earlier than one day after the June primary is certified",
+  "title": "Allows county political organizations to reorganize once results of primary elections are certified",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Requires that county committees meet no earlier than one day after the June primary is certified."
+      "abstract": "Allows county political organizations to reorganize once results of a primary election are certified."
     }
   ],
   "other_titles": [],
@@ -54,6 +54,31 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:59:00Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO ELECTION LAW",
+      "date": "2026-11-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 5061A",
+      "date": "2026-11-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
       }
     }
   ],
@@ -118,10 +143,38 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A5061A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A5061A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "ELN \u00a7 2-112",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "ELN \u00a7 2-112",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ELN/"
+    }
+  ],
   "sources": [
     {
       "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A5061?summary=&detail=",
@@ -144,7 +197,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:00Z",
+    "logs_latest_update": "2026-12-10T03:59:12Z",
     "text_extraction_latest_update": "2026-07-22T02:41:50.388743Z"
   }
 }

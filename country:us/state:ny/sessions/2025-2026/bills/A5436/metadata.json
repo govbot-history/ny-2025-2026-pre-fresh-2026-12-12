@@ -195,6 +195,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jo Anne Simon\"}",
       "organization_id": null
+    },
+    {
+      "name": "Tony Simone",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tony Simone\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

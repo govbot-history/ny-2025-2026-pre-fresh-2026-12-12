@@ -107,6 +107,14 @@
       "organization_id": null
     },
     {
+      "name": "Mario Mattera",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mario Mattera\"}",
+      "organization_id": null
+    },
+    {
       "name": "Dean Murray",
       "classification": "cosponsor",
       "entity_type": "person",

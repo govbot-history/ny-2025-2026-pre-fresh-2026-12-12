@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:59:09Z"
       }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO TRANSPORTATION",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 9568A",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -54,11 +79,6 @@
       "identifier": "S 9054",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "S 9054",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -71,6 +91,17 @@
         },
         {
           "url": "http://legislation.nysenate.gov/pdf/bills/2025/A9568",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "A9568A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A9568A",
           "media_type": "application/pdf"
         }
       ],
@@ -95,6 +126,14 @@
       "effective": null,
       "expires": null,
       "url": "https://www.nysenate.gov/legislation/laws/VAT/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "GBS \u00a7 391-CCC",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/"
     }
   ],
   "sources": [
@@ -119,7 +158,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:09Z",
+    "logs_latest_update": "2026-12-10T03:59:14Z",
     "text_extraction_latest_update": "2026-07-22T17:19:40.313089Z"
   }
 }

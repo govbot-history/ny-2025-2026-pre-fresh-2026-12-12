@@ -77,17 +77,17 @@
   ],
   "related_bills": [
     {
-      "identifier": "A 11368",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "A 11368",
+      "identifier": "S 10006",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     },
     {
       "identifier": "S 10006",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "A 11368",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     },

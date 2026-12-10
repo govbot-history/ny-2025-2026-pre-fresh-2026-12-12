@@ -99,6 +99,14 @@
       "organization_id": null
     },
     {
+      "name": "Mark Walczyk",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mark Walczyk\"}",
+      "organization_id": null
+    },
+    {
       "name": "Alexis Weik",
       "classification": "cosponsor",
       "entity_type": "person",

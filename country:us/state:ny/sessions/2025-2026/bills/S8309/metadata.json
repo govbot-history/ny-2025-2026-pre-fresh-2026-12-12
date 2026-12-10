@@ -156,6 +156,14 @@
       "organization_id": null
     },
     {
+      "name": "Rachel May",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rachel May\"}",
+      "organization_id": null
+    },
+    {
       "name": "Kevin S. Parker",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -169,6 +177,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Gustavo Rivera\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Julia Salazar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Julia Salazar\"}",
       "organization_id": null
     },
     {

@@ -209,6 +209,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Demond Meeks\"}",
       "organization_id": null
+    },
+    {
+      "name": "Nikki Lucas",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nikki Lucas\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

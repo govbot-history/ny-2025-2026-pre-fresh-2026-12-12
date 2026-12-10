@@ -300,14 +300,6 @@
       "organization_id": null
     },
     {
-      "name": "Sam Sutton",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Sam Sutton\"}",
-      "organization_id": null
-    },
-    {
       "name": "Lea Webb",
       "classification": "cosponsor",
       "entity_type": "person",

@@ -145,6 +145,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:41Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO AGRICULTURE",
+      "date": "2026-11-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 5513A",
+      "date": "2026-11-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
     }
   ],
   "sponsorships": [
@@ -186,11 +211,6 @@
       "identifier": "A 6589",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "A 6589",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -208,10 +228,29 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S5513A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S5513A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "AGM \u00a7 301",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/AGM/"
+    },
     {
       "publication": "New York Laws",
       "citation": "AGM \u00a7 301",
@@ -243,7 +282,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:41Z",
+    "logs_latest_update": "2026-12-10T03:59:12Z",
     "text_extraction_latest_update": "2026-07-22T14:36:18.038479Z"
   }
 }

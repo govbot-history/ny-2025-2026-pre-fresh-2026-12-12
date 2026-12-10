@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S1851",
-  "title": "Establishes a New York Main Street development center in the division of housing and community renewal",
+  "title": "Establishes a New York Main Street development center within the empire state development corporation",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Establishes a New York Main Street development center in the division of housing and community renewal."
+      "abstract": "Establishes a New York Main Street development center within the empire state development corporation to disseminate information related to existing state programs to address the redevelopment of existing commercial/residential \"Main Street\" buildings."
     }
   ],
   "other_titles": [],
@@ -81,15 +81,28 @@
       }
     },
     {
-      "description": "REPORTED AND COMMITTED TO FINANCE",
-      "date": "2026-01-27",
+      "description": "AMEND AND RECOMMIT TO FINANCE",
+      "date": "2026-11-06",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
+        "amendment-passage",
         "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:58:40Z"
+        "log_file_created": "2026-12-10T03:59:15Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 1851A",
+      "date": "2026-11-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:15Z"
       }
     }
   ],
@@ -198,10 +211,37 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S1851A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S1851A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "PVH \u00a7 1300",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PVH/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PVH \u00a7 1301",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PVH/"
+    },
     {
       "publication": "New York Laws",
       "citation": "PVH \u00a7 1300",
@@ -241,7 +281,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:40Z",
+    "logs_latest_update": "2026-12-10T03:59:15Z",
     "text_extraction_latest_update": "2026-07-22T11:21:49.233667Z"
   }
 }

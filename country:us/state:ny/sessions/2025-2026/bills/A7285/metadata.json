@@ -98,6 +98,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:59:04Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO MENTAL HEALTH",
+      "date": "2026-10-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 7285B",
+      "date": "2026-10-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -364,14 +389,17 @@
       "primary": false,
       "person_id": "~{\"name\": \"Philip Palmesano\"}",
       "organization_id": null
+    },
+    {
+      "name": "Michael Durso",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Durso\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
-    {
-      "identifier": "S 5407",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
     {
       "identifier": "S 5407",
       "legislative_session": "2025-2026",
@@ -419,6 +447,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A7285B",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A7285B",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -426,6 +465,14 @@
     {
       "publication": "New York Laws",
       "citation": "MHY \u00a7 7.51",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/MHY/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "MHY \u00a7 19.47",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
@@ -454,7 +501,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:59:04Z",
+    "logs_latest_update": "2026-12-10T03:59:14Z",
     "text_extraction_latest_update": "2026-07-22T20:28:05.596323Z"
   }
 }

@@ -155,6 +155,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Steven Otis\"}",
       "organization_id": null
+    },
+    {
+      "name": "Larinda Hooks",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Larinda Hooks\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -105,6 +105,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Rebecca Kassay\"}",
       "organization_id": null
+    },
+    {
+      "name": "Christopher Eachus",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher Eachus\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

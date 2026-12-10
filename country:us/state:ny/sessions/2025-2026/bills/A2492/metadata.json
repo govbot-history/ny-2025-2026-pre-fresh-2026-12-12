@@ -265,6 +265,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Patrick Chludzinski\"}",
       "organization_id": null
+    },
+    {
+      "name": "Alec Brook-Krasny",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alec Brook-Krasny\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

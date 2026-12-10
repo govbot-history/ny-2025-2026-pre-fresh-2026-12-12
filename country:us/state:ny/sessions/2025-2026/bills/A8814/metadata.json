@@ -216,6 +216,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Judy Griffin\"}",
       "organization_id": null
+    },
+    {
+      "name": "Doug Smith",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Doug Smith\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

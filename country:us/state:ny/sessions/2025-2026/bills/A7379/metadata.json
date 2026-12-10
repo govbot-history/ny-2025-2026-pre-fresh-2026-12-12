@@ -55,6 +55,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:46Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO GOVERNMENTAL OPERATIONS",
+      "date": "2026-12-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:08Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 7379A",
+      "date": "2026-12-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -104,11 +129,6 @@
       "identifier": "S 4591",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "S 4591",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -126,6 +146,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A7379A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A7379A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -133,6 +164,30 @@
     {
       "publication": "New York Laws",
       "citation": "GMU \u00a7 103-H",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/GMU/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBA \u00a7 2879-D",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBA/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "STF \u00a7 136-A",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/STF/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "GMU \u00a7 103-I",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
@@ -177,7 +232,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:46Z",
+    "logs_latest_update": "2026-12-10T03:59:08Z",
     "text_extraction_latest_update": "2026-07-21T23:24:19.099533Z"
   }
 }

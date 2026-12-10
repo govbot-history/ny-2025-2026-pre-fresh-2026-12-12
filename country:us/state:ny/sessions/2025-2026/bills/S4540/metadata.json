@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Nathalia Fernandez\"}",
       "organization_id": null
+    },
+    {
+      "name": "Rachel May",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rachel May\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

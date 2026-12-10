@@ -255,6 +255,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Marianne Buttenschon\"}",
       "organization_id": null
+    },
+    {
+      "name": "Rebecca Kassay",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rebecca Kassay\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

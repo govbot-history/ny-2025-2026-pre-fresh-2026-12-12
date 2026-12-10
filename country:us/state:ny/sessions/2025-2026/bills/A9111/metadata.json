@@ -260,6 +260,18 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:57Z"
       }
+    },
+    {
+      "description": "DELIVERED TO GOVERNOR",
+      "date": "2026-12-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:11Z"
+      }
     }
   ],
   "sponsorships": [
@@ -622,6 +634,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jessica Gonzalez-Rojas\"}",
       "organization_id": null
+    },
+    {
+      "name": "Khaleel Anderson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Khaleel Anderson\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -769,7 +789,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:57Z",
+    "logs_latest_update": "2026-12-10T03:59:11Z",
     "text_extraction_latest_update": "2026-07-22T01:21:04.739234Z"
   }
 }

@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Establishes a tax credit for food service establishment donations to food pantries, in the amount of fifty percent of the marketed value of each of the taxpayer's qualified donations up to six dollars per qualified donation, beginning with the 2027 tax year."
+      "abstract": "Establishes a tax credit for food service establishment donations to food pantries, in the amount of fifty percent of the fair market value of each of the taxpayer's qualified donations up to seven dollars per qualified donation, beginning with the 2027 tax year; directs the commissioner of agriculture and markets to promote local procurement of ingredients by eligible food service establishments to be used when preparing qualified donations."
     }
   ],
   "other_titles": [],
@@ -36,6 +36,31 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:57Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO BUDGET AND REVENUE",
+      "date": "2026-10-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:15Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 8719A",
+      "date": "2026-10-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:15Z"
       }
     }
   ],
@@ -94,11 +119,6 @@
       "identifier": "A 9055",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
-    },
-    {
-      "identifier": "A 9055",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
     }
   ],
   "versions": [
@@ -116,6 +136,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S8719A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S8719A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -123,6 +154,30 @@
     {
       "publication": "New York Laws",
       "citation": "TAX \u00a7 210-B",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/TAX/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "AGM \u00a7 16",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/AGM/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "TAX \u00a7 210-B",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/TAX/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "TAX \u00a7 606",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
@@ -151,7 +206,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:57Z",
+    "logs_latest_update": "2026-12-10T03:59:15Z",
     "text_extraction_latest_update": "2026-07-22T01:41:01.550847Z"
   }
 }

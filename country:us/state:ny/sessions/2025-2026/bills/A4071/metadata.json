@@ -73,6 +73,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"David DiPietro\"}",
       "organization_id": null
+    },
+    {
+      "name": "Matthew Slater",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Matthew Slater\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -403,14 +403,6 @@
       "organization_id": null
     },
     {
-      "name": "Noah Burroughs",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Noah Burroughs\"}",
-      "organization_id": null
-    },
-    {
       "name": "Claire Valdez",
       "classification": "cosponsor",
       "entity_type": "person",

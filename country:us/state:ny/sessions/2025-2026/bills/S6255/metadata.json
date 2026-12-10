@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"James Skoufis\"}",
       "organization_id": null
+    },
+    {
+      "name": "Patrick M. Gallivan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patrick M. Gallivan\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

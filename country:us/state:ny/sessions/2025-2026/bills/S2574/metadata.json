@@ -115,6 +115,14 @@
       "organization_id": null
     },
     {
+      "name": "Steve Rhoads",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Rhoads\"}",
+      "organization_id": null
+    },
+    {
       "name": "James Tedisco",
       "classification": "cosponsor",
       "entity_type": "person",

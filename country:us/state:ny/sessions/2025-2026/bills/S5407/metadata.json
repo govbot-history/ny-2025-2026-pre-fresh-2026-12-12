@@ -339,6 +339,14 @@
       "organization_id": null
     },
     {
+      "name": "Kevin S. Parker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin S. Parker\"}",
+      "organization_id": null
+    },
+    {
       "name": "Steve Rhoads",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -420,16 +428,6 @@
     }
   ],
   "related_bills": [
-    {
-      "identifier": "A 7285",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "A 7285",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
     {
       "identifier": "A 7285",
       "legislative_session": "2025-2026",

@@ -205,14 +205,6 @@
       "organization_id": null
     },
     {
-      "name": "Zohran Mamdani",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Zohran Mamdani\"}",
-      "organization_id": null
-    },
-    {
       "name": "Linda Rosenthal",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -474,6 +466,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Albert A. Stirpe\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Diana Moreno",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Diana Moreno\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Keith Powers",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Keith Powers\"}",
       "organization_id": null
     }
   ],

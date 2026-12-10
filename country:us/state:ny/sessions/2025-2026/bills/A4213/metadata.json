@@ -89,6 +89,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Joe DeStefano\"}",
       "organization_id": null
+    },
+    {
+      "name": "John Lemondes",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Lemondes\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

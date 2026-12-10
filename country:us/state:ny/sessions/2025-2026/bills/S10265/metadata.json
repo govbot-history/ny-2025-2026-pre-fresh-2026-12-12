@@ -55,6 +55,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"James Sanders Jr.\"}",
       "organization_id": null
+    },
+    {
+      "name": "James Skoufis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Skoufis\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

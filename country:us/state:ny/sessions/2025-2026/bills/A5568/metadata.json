@@ -162,6 +162,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Grace Lee\"}",
       "organization_id": null
+    },
+    {
+      "name": "Steven Raga",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steven Raga\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

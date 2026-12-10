@@ -321,6 +321,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Chris Burdick\"}",
       "organization_id": null
+    },
+    {
+      "name": "Landon C. Dais",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Landon C. Dais\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

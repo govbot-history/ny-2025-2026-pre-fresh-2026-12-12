@@ -67,6 +67,14 @@
       "organization_id": null
     },
     {
+      "name": "Mario Mattera",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mario Mattera\"}",
+      "organization_id": null
+    },
+    {
       "name": "Peter Oberacker",
       "classification": "cosponsor",
       "entity_type": "person",

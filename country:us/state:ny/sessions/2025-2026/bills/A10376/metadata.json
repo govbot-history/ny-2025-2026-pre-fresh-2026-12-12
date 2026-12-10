@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:50Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO ENERGY",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 10376A",
+      "date": "2026-10-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:14Z"
+      }
     }
   ],
   "sponsorships": [
@@ -50,6 +75,16 @@
     }
   ],
   "related_bills": [
+    {
+      "identifier": "S 4989",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 4989",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
     {
       "identifier": "S 2993",
       "legislative_session": "2023-2024",
@@ -76,10 +111,46 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A10376A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A10376A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "GBS \u00a7 399-WW",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBS \u00a7 28",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBS/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBA \u00a7 1020-CC",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBA/"
+    }
+  ],
   "sources": [
     {
       "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A10376?summary=&detail=",
@@ -102,7 +173,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:50Z",
+    "logs_latest_update": "2026-12-10T03:59:14Z",
     "text_extraction_latest_update": "2026-07-22T01:14:37.797642Z"
   }
 }

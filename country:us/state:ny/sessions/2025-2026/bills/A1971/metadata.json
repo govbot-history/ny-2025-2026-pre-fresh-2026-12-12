@@ -442,6 +442,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Didi Barrett\"}",
       "organization_id": null
+    },
+    {
+      "name": "Michaelle C. Solages",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michaelle C. Solages\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

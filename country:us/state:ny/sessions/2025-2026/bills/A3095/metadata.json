@@ -99,14 +99,6 @@
       "organization_id": null
     },
     {
-      "name": "Zohran Mamdani",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Zohran Mamdani\"}",
-      "organization_id": null
-    },
-    {
       "name": "Ron Kim",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -160,6 +152,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Phil Steck\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Diana Moreno",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Diana Moreno\"}",
       "organization_id": null
     }
   ],

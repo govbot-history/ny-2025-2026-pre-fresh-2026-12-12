@@ -365,6 +365,14 @@
       "organization_id": null
     },
     {
+      "name": "Pete Harckham",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pete Harckham\"}",
+      "organization_id": null
+    },
+    {
       "name": "Pamela Helming",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -410,6 +418,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Mario Mattera\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rachel May",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rachel May\"}",
       "organization_id": null
     },
     {

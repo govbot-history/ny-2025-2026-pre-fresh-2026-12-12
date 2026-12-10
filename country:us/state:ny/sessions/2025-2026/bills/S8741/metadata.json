@@ -125,6 +125,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Robert Rolison\"}",
       "organization_id": null
+    },
+    {
+      "name": "William Weber",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"William Weber\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

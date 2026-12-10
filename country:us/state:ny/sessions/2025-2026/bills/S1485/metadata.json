@@ -81,6 +81,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Peter Oberacker\"}",
       "organization_id": null
+    },
+    {
+      "name": "Robert Ortt",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert Ortt\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

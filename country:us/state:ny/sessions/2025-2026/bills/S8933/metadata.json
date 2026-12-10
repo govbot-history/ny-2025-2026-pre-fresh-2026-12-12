@@ -116,6 +116,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Peter Oberacker\"}",
       "organization_id": null
+    },
+    {
+      "name": "Robert Rolison",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert Rolison\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

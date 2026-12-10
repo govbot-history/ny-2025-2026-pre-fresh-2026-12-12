@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "A9232",
-  "title": "Permits the electronic notarization of certain documents",
+  "title": "Authorizes remote electronic witnessing performed with an electronic notarization, facilitates recording of electronically executed conveyances, and validates electronic signatures on certain documents; repealer",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Permits electronic notarization and witnessing of certain documents."
+      "abstract": "Authorizes remote electronic witnessing performed in conjunction with an electronic notarization, facilitates recordation of electronically executed conveyances, and validates electronic signatures on powers of attorney."
     }
   ],
   "other_titles": [],
@@ -55,6 +55,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:43Z"
       }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO GOVERNMENTAL OPERATIONS",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 9232A",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:12Z"
+      }
     }
   ],
   "sponsorships": [
@@ -83,13 +108,56 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A9232A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A9232A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
     {
       "publication": "New York Laws",
-      "citation": "STT \u00a7 310",
+      "citation": "GOB \u00a7 5-1501",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/GOB/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "GOB \u00a7 5-1504",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/GOB/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "STT",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/STT/ (generally)"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "UCC \u00a7 12-102",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/UCC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "STT \u00a7 305",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
@@ -97,11 +165,107 @@
     },
     {
       "publication": "New York Laws",
-      "citation": "STT \u00a7 307",
+      "citation": "STT \u00a7 4",
       "citation_type": "proposed",
       "effective": null,
       "expires": null,
       "url": "https://www.nysenate.gov/legislation/laws/STT/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "UCC \u00a7 2-103",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/UCC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "UCC \u00a7 7-103SUB",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/UCC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "GOB \u00a7 5-1501",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/GOB/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "GOB \u00a7 5-1504",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/GOB/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "RPP \u00a7 290",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/RPP/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "RPP \u00a7 291-I",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/RPP/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "STT",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/STT/ (generally)"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "UCC \u00a7 12-102",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/UCC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "STT \u00a7 305",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/STT/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "STT \u00a7 4",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/STT/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "UCC \u00a7 12-103",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/UCC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "UCC \u00a7 7-103",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/UCC/"
     }
   ],
   "sources": [
@@ -126,7 +290,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:43Z",
+    "logs_latest_update": "2026-12-10T03:59:12Z",
     "text_extraction_latest_update": "2026-07-22T13:36:23.479403Z"
   }
 }

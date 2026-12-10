@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Tommy Schiavoni\"}",
       "organization_id": null
+    },
+    {
+      "name": "Carrie Woerner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Carrie Woerner\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

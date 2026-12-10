@@ -80,6 +80,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:48Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO INSURANCE",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:11Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 3485B",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:11Z"
+      }
     }
   ],
   "sponsorships": [
@@ -93,11 +118,6 @@
     }
   ],
   "related_bills": [
-    {
-      "identifier": "A 3973",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
     {
       "identifier": "A 3973",
       "legislative_session": "2025-2026",
@@ -135,10 +155,45 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S3485B",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S3485B",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 3242",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 4329",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "ISC \u00a7 4903",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/ISC/"
+    },
     {
       "publication": "New York Laws",
       "citation": "ISC \u00a7 3242",
@@ -210,7 +265,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:48Z",
+    "logs_latest_update": "2026-12-10T03:59:11Z",
     "text_extraction_latest_update": "2026-07-22T03:05:56.965154Z"
   }
 }

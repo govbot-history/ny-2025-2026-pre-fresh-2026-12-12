@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Prohibits any person firm, corporation, association or agent or employee thereof from importing, manufacturing, selling, holding for sale or distributing shock gloves; makes possession of shock gloves a misdemeanor."
+      "abstract": "Prohibits any person, firm, corporation, association or agent or employee thereof from importing, manufacturing, selling, holding for sale or distributing shock gloves; makes possession of shock gloves a misdemeanor."
     }
   ],
   "other_titles": [],
@@ -49,7 +49,18 @@
       "organization_id": "~{\"name\": \"Rules Committee\"}"
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 10707",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "S 10707",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "A11672",

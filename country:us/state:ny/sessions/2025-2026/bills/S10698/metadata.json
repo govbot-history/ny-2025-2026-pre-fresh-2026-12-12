@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-09-12T11:28:56Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO RULES",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 10698A",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -65,10 +90,45 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S10698A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S10698A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "PBH \u00a7 2510",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBH \u00a7 2511",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBH \u00a7 2511",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/"
+    },
     {
       "publication": "New York Laws",
       "citation": "PBH \u00a7 2510",
@@ -116,7 +176,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-12T11:28:56Z",
+    "logs_latest_update": "2026-12-10T03:59:09Z",
     "text_extraction_latest_update": "2026-09-12T11:31:55.533625Z"
   }
 }

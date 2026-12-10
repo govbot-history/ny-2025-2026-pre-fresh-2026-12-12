@@ -161,6 +161,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Albert A. Stirpe\"}",
       "organization_id": null
+    },
+    {
+      "name": "Robert Smullen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Robert Smullen\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -253,6 +253,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"John Zaccaro Jr.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Albert A. Stirpe",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Albert A. Stirpe\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

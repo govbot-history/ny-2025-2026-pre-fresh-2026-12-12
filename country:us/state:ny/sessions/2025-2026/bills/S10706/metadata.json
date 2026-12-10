@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-09-24T12:30:43Z"
       }
+    },
+    {
+      "description": "AMEND AND RECOMMIT TO RULES",
+      "date": "2026-11-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:10Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 10706A",
+      "date": "2026-11-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:10Z"
+      }
     }
   ],
   "sponsorships": [
@@ -61,7 +86,7 @@
       "relation_type": "companion"
     },
     {
-      "identifier": "S 4547",
+      "identifier": "A 4869",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     },
@@ -96,10 +121,45 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S10706A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S10706A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "CPL",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/CPL/ (generally)"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "JUD \u00a7 212",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/JUD/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "CPL \u00a7 216.00",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/CPL/"
+    },
     {
       "publication": "New York Laws",
       "citation": "CPL",
@@ -147,7 +207,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-24T12:30:43Z",
+    "logs_latest_update": "2026-12-10T03:59:10Z",
     "text_extraction_latest_update": "2026-09-24T12:33:32.171512Z"
   }
 }

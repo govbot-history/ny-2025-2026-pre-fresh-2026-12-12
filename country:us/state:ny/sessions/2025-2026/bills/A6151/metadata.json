@@ -89,6 +89,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Anil Beephan Jr.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Joseph Sempolinski",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joseph Sempolinski\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

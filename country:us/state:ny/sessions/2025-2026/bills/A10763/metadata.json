@@ -224,6 +224,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Karl Brabenec\"}",
       "organization_id": null
+    },
+    {
+      "name": "Christopher Eachus",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christopher Eachus\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -283,6 +283,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Diana Moreno\"}",
       "organization_id": null
+    },
+    {
+      "name": "Chris Burdick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Burdick\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

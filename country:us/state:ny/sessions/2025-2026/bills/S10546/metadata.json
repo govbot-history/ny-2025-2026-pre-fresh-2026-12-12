@@ -49,6 +49,14 @@
       "organization_id": null
     },
     {
+      "name": "Jeremy Cooney",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeremy Cooney\"}",
+      "organization_id": null
+    },
+    {
       "name": "Patricia Fahy",
       "classification": "cosponsor",
       "entity_type": "person",

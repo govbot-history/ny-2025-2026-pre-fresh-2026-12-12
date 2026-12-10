@@ -131,6 +131,14 @@
       "organization_id": null
     },
     {
+      "name": "Roxanne J. Persaud",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Roxanne J. Persaud\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jessica Ramos",
       "classification": "cosponsor",
       "entity_type": "person",

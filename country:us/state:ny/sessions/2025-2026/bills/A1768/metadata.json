@@ -152,6 +152,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Larinda Hooks\"}",
       "organization_id": null
+    },
+    {
+      "name": "Anna Kelles",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Anna Kelles\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

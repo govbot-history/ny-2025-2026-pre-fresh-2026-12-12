@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "A10568",
-  "title": "Establishes the consolidated lead-contaminated water supply line replacement program; repealer; appropriation",
+  "title": "Establishes the Consolidated Lead-line Elimination and Replacement (CLEAR) program; repealer",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Establishes the consolidated lead-contaminated water supply line replacement program to provide financial assistance and reimbursement to municipalities for the abatement, removal and replacement of lead-contaminated water supply lines; establishes the consolidated lead-contaminated water supply line replacement fund; makes an appropriation of $500,000,000 to reimburse municipalities for such remediation, removal and replacement of lead-contaminated water supply lines; repeals certain provisions of law relating thereto."
+      "abstract": "Establishes the Consolidated Lead-line Elimination and Replacement (CLEAR) program to provide financial assistance and reimbursement to municipalities for the abatement, removal and replacement of lead-contaminated water supply lines; establishes the Consolidated Lead-line Elimination and Replacement (CLEAR) fund; repeals certain provisions of law relating thereto."
     }
   ],
   "other_titles": [],
@@ -37,6 +37,31 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:58:53Z"
       }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO HEALTH",
+      "date": "2026-11-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:15Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 10568A",
+      "date": "2026-11-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:15Z"
+      }
     }
   ],
   "sponsorships": [
@@ -46,6 +71,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Jonathan Jacobson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Burdick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Burdick\"}",
       "organization_id": null
     }
   ],
@@ -65,10 +98,37 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A10568A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A10568A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "STF \u00a7 98-E",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/STF/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBH \u00a7 1114",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBH/"
+    },
     {
       "publication": "New York Laws",
       "citation": "STF \u00a7 98-E",
@@ -108,7 +168,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:53Z",
+    "logs_latest_update": "2026-12-10T03:59:15Z",
     "text_extraction_latest_update": "2026-07-22T20:34:58.493028Z"
   }
 }

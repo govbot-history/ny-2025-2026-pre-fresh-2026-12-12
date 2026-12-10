@@ -97,6 +97,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Gustavo Rivera\"}",
       "organization_id": null
+    },
+    {
+      "name": "Julia Salazar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Julia Salazar\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

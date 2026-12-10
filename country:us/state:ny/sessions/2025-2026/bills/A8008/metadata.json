@@ -175,6 +175,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Karen McMahon\"}",
       "organization_id": null
+    },
+    {
+      "name": "Mary Beth Walsh",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mary Beth Walsh\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

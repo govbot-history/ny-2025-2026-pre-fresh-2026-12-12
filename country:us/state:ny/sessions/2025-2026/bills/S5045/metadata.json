@@ -233,6 +233,14 @@
       "organization_id": null
     },
     {
+      "name": "James Skoufis",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Skoufis\"}",
+      "organization_id": null
+    },
+    {
       "name": "Dan Stec",
       "classification": "cosponsor",
       "entity_type": "person",

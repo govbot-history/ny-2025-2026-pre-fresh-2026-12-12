@@ -236,14 +236,6 @@
       "organization_id": null
     },
     {
-      "name": "Zohran Mamdani",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Zohran Mamdani\"}",
-      "organization_id": null
-    },
-    {
       "name": "Marcela Mitaynes",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -521,6 +513,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Scott H. Bendett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Diana Moreno",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Diana Moreno\"}",
       "organization_id": null
     }
   ],

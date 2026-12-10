@@ -73,6 +73,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Pamela Helming\"}",
       "organization_id": null
+    },
+    {
+      "name": "Mario Mattera",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Mario Mattera\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -57,6 +57,14 @@
       "organization_id": null
     },
     {
+      "name": "Peter Oberacker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Peter Oberacker\"}",
+      "organization_id": null
+    },
+    {
       "name": "Dan Stec",
       "classification": "cosponsor",
       "entity_type": "person",

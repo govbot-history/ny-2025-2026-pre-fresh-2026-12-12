@@ -151,6 +151,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Brian Cunningham\"}",
       "organization_id": null
+    },
+    {
+      "name": "Phara Souffrant Forrest",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Phara Souffrant Forrest\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

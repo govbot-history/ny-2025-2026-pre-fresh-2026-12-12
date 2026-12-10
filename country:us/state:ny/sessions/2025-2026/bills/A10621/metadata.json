@@ -201,6 +201,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Brian Manktelow\"}",
       "organization_id": null
+    },
+    {
+      "name": "Patrick Chludzinski",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patrick Chludzinski\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

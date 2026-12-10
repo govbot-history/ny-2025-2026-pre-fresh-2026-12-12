@@ -122,6 +122,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"William Magnarelli\"}",
       "organization_id": null
+    },
+    {
+      "name": "Linda Rosenthal",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Linda Rosenthal\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

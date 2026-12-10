@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "A6495",
-  "title": "Enacts the Tevyan Rowe child and young teen mental health community safety act",
+  "title": "Enacts the Trevyan Rowe child and young teen mental health community safety act",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Enacts the \"Tevyan Rowe child and young teen mental health community safety act\"; directs boards of education to create policies, procedures, and guidelines for at-risk children and young teens who have demonstrated suicidal ideation, been victims of harassment or bullying, and/or who have eloped from school property; establishes a commission to evaluate the safety and security of children in primary and secondary public and private schools in this state."
+      "abstract": "Enacts the \"Trevyan Rowe child and young teen mental health community safety act\"; directs boards of education to create policies, procedures, and guidelines for at-risk children and young teens who have demonstrated suicidal ideation, been victims of harassment or bullying, and/or who have eloped from school property; establishes a commission to evaluate the safety and security of children in primary and secondary public and private schools in this state."
     }
   ],
   "other_titles": [],
@@ -54,6 +54,31 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:52Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO EDUCATION",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 6495A",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
       }
     }
   ],
@@ -142,10 +167,29 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "A6495A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/A6495A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
   "citations": [
+    {
+      "publication": "New York Laws",
+      "citation": "EDN \u00a7 A2-A",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/EDN/"
+    },
     {
       "publication": "New York Laws",
       "citation": "EDN \u00a7 A2-A",
@@ -177,7 +221,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:52Z",
+    "logs_latest_update": "2026-12-10T03:59:09Z",
     "text_extraction_latest_update": "2026-07-22T23:49:14.409468Z"
   }
 }

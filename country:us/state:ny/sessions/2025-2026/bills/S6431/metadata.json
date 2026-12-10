@@ -89,6 +89,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Robert Jackson\"}",
       "organization_id": null
+    },
+    {
+      "name": "Luis R. Sep\u00falveda",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Luis R. Sep\\u00falveda\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

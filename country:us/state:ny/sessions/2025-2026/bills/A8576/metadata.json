@@ -273,6 +273,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Judy Griffin\"}",
       "organization_id": null
+    },
+    {
+      "name": "Rebecca Kassay",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rebecca Kassay\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

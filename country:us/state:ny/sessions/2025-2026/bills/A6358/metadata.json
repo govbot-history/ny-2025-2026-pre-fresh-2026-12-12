@@ -93,6 +93,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Jodi Giglio\"}",
       "organization_id": null
+    },
+    {
+      "name": "Daniel Norber",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Daniel Norber\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -49,6 +49,14 @@
       "organization_id": null
     },
     {
+      "name": "Liz Krueger",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Liz Krueger\"}",
+      "organization_id": null
+    },
+    {
       "name": "Shelley Mayer",
       "classification": "cosponsor",
       "entity_type": "person",

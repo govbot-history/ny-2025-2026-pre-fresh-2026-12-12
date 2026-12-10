@@ -67,17 +67,17 @@
   ],
   "related_bills": [
     {
-      "identifier": "A 10445",
-      "legislative_session": "2025-2026",
-      "relation_type": "companion"
-    },
-    {
-      "identifier": "A 10445",
+      "identifier": "A 9616",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     },
     {
       "identifier": "A 9616",
+      "legislative_session": "2025-2026",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "A 10445",
       "legislative_session": "2025-2026",
       "relation_type": "companion"
     }

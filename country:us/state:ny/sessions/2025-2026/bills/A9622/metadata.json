@@ -181,6 +181,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Yudelka Tapia\"}",
       "organization_id": null
+    },
+    {
+      "name": "Harry B. Bronson",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Harry B. Bronson\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

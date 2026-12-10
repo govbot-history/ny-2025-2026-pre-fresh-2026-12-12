@@ -81,6 +81,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Angelo Santabarbara\"}",
       "organization_id": null
+    },
+    {
+      "name": "William Conrad",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"William Conrad\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

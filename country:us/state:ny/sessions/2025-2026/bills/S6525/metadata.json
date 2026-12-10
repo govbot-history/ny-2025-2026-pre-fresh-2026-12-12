@@ -65,6 +65,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Cordell Cleare\"}",
       "organization_id": null
+    },
+    {
+      "name": "Jessica Scarcella-Spanton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jessica Scarcella-Spanton\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

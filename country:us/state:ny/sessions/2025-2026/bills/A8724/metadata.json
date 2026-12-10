@@ -113,6 +113,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Keith Brown\"}",
       "organization_id": null
+    },
+    {
+      "name": "Scott Gray",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Scott Gray\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

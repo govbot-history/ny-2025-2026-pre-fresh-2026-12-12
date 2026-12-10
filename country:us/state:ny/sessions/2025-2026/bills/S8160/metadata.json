@@ -67,6 +67,14 @@
       "organization_id": null
     },
     {
+      "name": "Jake Ashby",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jake Ashby\"}",
+      "organization_id": null
+    },
+    {
       "name": "Shelley Mayer",
       "classification": "cosponsor",
       "entity_type": "person",

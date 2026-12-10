@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025-2026",
   "identifier": "S72",
-  "title": "Relates to establishing the housing access voucher program",
+  "title": "Relates to making the housing access voucher pilot program permanent",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "",
-      "abstract": "Relates to establishing the housing access voucher program; provides that the commissioner of the division of housing and community renewal shall implement a program of rental assistance in the form of housing vouchers for eligible individuals and families who are homeless or who face an imminent loss of housing; provides that the commissioner shall designate housing access voucher local administrators in the state to administer the program."
+      "abstract": "Relates to making the housing access voucher pilot program permanent."
     }
   ],
   "other_titles": [],
@@ -66,6 +66,31 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:58:51Z"
+      }
+    },
+    {
+      "description": "AMEND (T) AND RECOMMIT TO HOUSING, CONSTRUCTION AND COMMUNITY DEVELOPMENT",
+      "date": "2026-11-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
+      }
+    },
+    {
+      "description": "PRINT NUMBER 72A",
+      "date": "2026-11-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T03:59:09Z"
       }
     }
   ],
@@ -409,6 +434,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "S72A",
+      "links": [
+        {
+          "url": "http://legislation.nysenate.gov/pdf/bills/2025/S72A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -420,6 +456,14 @@
       "effective": null,
       "expires": null,
       "url": "https://www.nysenate.gov/legislation/laws/PBG/"
+    },
+    {
+      "publication": "New York Laws",
+      "citation": "PBG",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.nysenate.gov/legislation/laws/PBG/ (generally)"
     }
   ],
   "sources": [
@@ -444,7 +488,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:58:51Z",
+    "logs_latest_update": "2026-12-10T03:59:09Z",
     "text_extraction_latest_update": "2026-07-22T14:46:37.486746Z"
   }
 }
