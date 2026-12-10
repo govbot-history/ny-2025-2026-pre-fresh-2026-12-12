@@ -1,0 +1,1931 @@
+Title: 
+Official Title: 
+Source: versions - A2127B
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+2127--B
+2025-2026 Regular Sessions
+IN ASSEMBLY
+January 15, 2025
+___________
+Introduced by M. of A. SHRESTHA, GALLAGHER, REYES, BURDICK, EACHUS,
+SHIMSKY, LEVENBERG, SIMON, FORREST, VALDEZ, ROMERO, R. CARROLL, STECK,
+RAGA, MORENO, BURKE, CONRAD, STIRPE, SIMONE -- read once and referred
+to the Committee on Corporations, Authorities and Commissions --
+committee discharged, bill amended, ordered reprinted as amended and
+recommitted to said committee -- recommitted to the Committee on
+Corporations, Authorities and Commissions in accordance with Assembly
+Rule 3, sec. 2 -- committee discharged, bill amended, ordered
+reprinted as amended and recommitted to said committee
+AN ACT to amend the public authorities law, in relation to establishing
+the Hudson Valley power authority, and providing for its powers and
+duties; and to amend the public authorities law, in relation to the
+New York power authority
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. Article 5 of the public authorities law is amended by
+2 adding a new title 1-C to read as follows:
+3 TITLE 1-C
+4 HUDSON VALLEY POWER AUTHORITY
+5 Section 1022. Short title.
+6 1022-a. Definitions.
+7 1022-b. Hudson Valley power authority.
+8 1022-b-1. Trustees.
+9 1022-c. Hudson Valley power authority service area; extension
+10 of service area.
+11 1022-d. Powers and duties of the authority.
+12 1022-e. Powers to provide and maintain generating, trans-
+13 mission and related facilities.
+14 1022-f. Rate-setting procedures.
+15 1022-f-1. Data centers.
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD02011-05-6
+
+A. 2127--B 2
+1 1022-g. Climate leadership and community protection act
+2 commitment.
+3 1022-h. Acquisition of property, including the exercise of the
+4 power of eminent domain.
+5 1022-i. Subsidiaries.
+6 1022-j. Deposit and investment of moneys of the authority.
+7 1022-k. Conflicts of interest.
+8 1022-l. Sale of surplus power.
+9 1022-m. Audit and annual reports.
+10 1022-n. Bonds, notes and other obligations of the authority.
+11 1022-o. State and municipalities not liable on bonds or notes
+12 or other obligations.
+13 1022-p. Agreement of the state.
+14 1022-q. Exemption of the authority from taxation.
+15 1022-r. Actions against the authority.
+16 1022-s. Equal employment opportunity.
+17 1022-t. Limitation of liability; indemnification.
+18 1022-u. Public service law generally not applicable to the
+19 authority; inconsistent provisions in certain other
+20 acts superseded.
+21 1022-v. Authority subject to certain provisions contained in
+22 the state finance law, the public service law, the
+23 social services law and the general municipal law.
+24 1022-w. Website.
+25 1022-x. Periodic review by the legislature.
+26 1022-y. Hudson Valley power authority observatory community
+27 stakeholder board.
+28 1022-z. Severability.
+29 § 1022. Short title. This title shall be known and may be cited as the
+30 "Hudson Valley power authority act" or the HVPA act.
+31 § 1022-a. Definitions. As used or referred to in this title, unless a
+32 different meaning clearly appears from the context:
+33 1. "Acquire" means, with respect to any right, title or interest in or
+34 to any property, either the act of taking by the exercise of the power
+35 of eminent domain, or the acquisition by purchase or otherwise.
+36 2. "Act" means the Hudson Valley power authority act, being this
+37 title.
+38 3. "Authority" means the Hudson Valley power authority established by
+39 section one thousand twenty-two-b of this title.
+40 4. "Commission" means the public service commission.
+41 5. "Comptroller" means the state comptroller.
+42 6. "Utility corporation" means any private gas corporation, electric
+43 corporation, or combined gas and electric corporation, as such terms are
+44 defined in section two of the public service law, that has a portion of
+45 its service territory within the service area. This shall not include
+46 any municipality that provides gas or electric service.
+47 7. "Federal government" means the United States of America and any
+48 agency or instrumentality, corporate or otherwise, of the United States
+49 of America.
+50 8. "Final determination" or "finally determined" means a judicial
+51 decision (a) by the highest court of competent jurisdiction, or (b) by a
+52 court of competent jurisdiction from which no appeal has been taken and
+53 the time within which to appeal has expired.
+54 9. "Municipality" means any county, city, town, village, municipal
+55 corporation, school district or other political subdivision of the
+56 state, including any agency, authority or public corporation of the
+
+A. 2127--B 3
+1 state or any of the foregoing, or any combination thereof, other than
+2 the authority.
+3 10. "Property" means the power distribution system or systems of the
+4 authority, whether completed facilities or projects in construction,
+5 whether situated within or without the territorial limits of the service
+6 area, including the plants, works, structures, poles, lines, conduits,
+7 mains, systems, instrumentalities or parts thereof and appurtenances
+8 thereto, lands, franchises and interest in land, including lands under
+9 water and riparian rights, space rights and air rights, contract rights,
+10 substations, and distribution facilities, or any other property inci-
+11 dental to and included in such system or part thereof, and any improve-
+12 ments, extensions or betterments. The term "property" shall also include
+13 any and all interests in real property less than full title, such as
+14 easements, rights of way, uses, leases, licenses and all other incorpo-
+15 real hereditaments and every estate, interest or right, legal or equita-
+16 ble, including terms for years and liens thereon by way of judgments,
+17 mortgages or otherwise, and also all claims for damages related to such
+18 real estate.
+19 11. "Revenues" means all rates, rents, fees, charges, payments and
+20 other income and receipts derived by the authority from the operation of
+21 the properties of the authority other than the proceeds of the sales of
+22 its securities, including, but not limited to, investment proceeds and
+23 proceeds of insurance, condemnation, and sales or other disposition of
+24 assets, together with all federal, state or municipal aid.
+25 12. "Security" means any bond, note or other obligation issued by the
+26 authority.
+27 13. "State" means the state of New York.
+28 14. "State agency" means any board, authority, agency, department,
+29 commission, public corporation, body politic or instrumentality of the
+30 state.
+31 15. "Trustees" means the board of trustees of the authority.
+32 16. "Utility operations" include all essential services, such as but
+33 not limited to field maintenance, infrastructure repair, metering,
+34 dispatch, and customer service.
+35 § 1022-b. Hudson Valley power authority. 1. A corporation known as the
+36 Hudson Valley power authority is hereby established and charged with the
+37 duties and having the powers provided in this title. The authority shall
+38 be a state authority, a body corporate and politic constituting a public
+39 benefit corporation, a political subdivision of the state, exercising
+40 governmental and public powers, perpetual in duration, capable of suing
+41 and being sued and having a seal, and which shall have the powers and
+42 duties enumerated in this title, together with such others as may be
+43 conferred upon it by law. The authority is not created or organized, and
+44 its operations shall not be conducted, for the purpose of making a
+45 profit. No part of the revenues or assets of the authority shall inure
+46 to the benefit of or be distributable to its trustees or officers or any
+47 other private persons, except as herein provided for actual services
+48 rendered.
+49 2. (a) The trustees from time to time shall hire, without regard to
+50 any personnel or civil service law, rule or regulation of the state,
+51 such officers and employees, including a chief executive officer and
+52 such engineering, management and legal officers, and other professional
+53 employees, including but not limited to accounting, planning,
+54 construction, marketing, finance, appraisal, banking and trustee
+55 services, transmission and distribution, energy management, information
+56 technology, cyber security, power supply, human resources, procurement,
+
+A. 2127--B 4
+1 treasury, energy efficiency, customer service and any other area of
+2 utility operations as the trustees may require for the performance of
+3 their duties and shall prescribe the duties and compensation of each
+4 such officer and employee. Such compensation shall be reasonable and
+5 commensurate to the duties of the position of such officer or employee.
+6 (b) Any such bargaining unit employees hired, leased, or otherwise
+7 retained by the authority or any related entity as a consequence of an
+8 acquisition of all the membership interests in, or assets of, the
+9 Central Hudson Gas and Electric Corporation (hereinafter, "Central
+10 Hudson"), or any authority subsidiary shall be hired subject to, and be
+11 entitled to, all applicable provisions of (i) any existing contract or
+12 contracts with labor unions representing Central Hudson employees, and
+13 (ii) all existing pension, retirement, or other benefits provided to
+14 Central Hudson employees under any existing collective bargaining agree-
+15 ment. Such employees shall be employed by a not-for-profit corporation
+16 as the successor employer under both state and federal labor law, and
+17 they shall not be public employees or eligible to become members of the
+18 New York state employees' retirement system on the basis of compensation
+19 payable to them by the authority. Such employees shall be covered by
+20 the Employee Retirement Income Security Act, National Labor Relations
+21 Act, Fair Labor Standards Act, and other federal, state, and local laws
+22 applicable to private-sector employees.
+23 (c) The authority shall be the successor employer for any management,
+24 technical, or professional employees outside of the bargaining unit that
+25 are hired, leased, or otherwise retained by the authority as a conse-
+26 quence of an acquisition of all the membership interests in, or assets
+27 of, Central Hudson.
+28 3. The authority shall not hire third-party service contractors to
+29 conduct utility operations unless it has requested in writing and
+30 obtained written consent by the labor unions representing Central Hudson
+31 workers. In the event of a dispute over the use of a third-party
+32 service contractor and failure to resolve the dispute within seven days
+33 of the submission of the authority's written request, the parties shall
+34 submit the matter to an impartial arbitrator who will issue a binding
+35 written decision. The arbitrator shall permit the use of a third-party
+36 service contractor only if the authority cannot otherwise feasibly
+37 conduct the specified utility operation. The authority shall publish a
+38 report every quarter disclosing current third-party service contracts
+39 for utility operations and utility operations being considered for
+40 third-party service contractors in the next quarter.
+41 4. In addition to all of the powers of the public service commission,
+42 prior to acquiring any property and commencing operations, the authority
+43 shall secure an order from the commission authorizing such acquisition
+44 and commencement. The commission shall have the power to deny the
+45 authority's application to acquire property and commence operations. The
+46 authority shall comply with any and all requests for documents, materi-
+47 als, and testimony that the commission may seek. The commission shall
+48 consider, including but not limited to, the following factors before
+49 issuing an order: ratepayer impacts; and system reliability. Such order
+50 may require the utility corporation to provide the authority with such
+51 services and financial assurances as the commission determines necessary
+52 to ensure the continuity of electric and gas service until the authority
+53 no longer requires such services. The commission shall set just and
+54 reasonable terms and compensation for such services, unless the authori-
+55 ty and the utility corporation otherwise agree. The authority granted
+56 under this subdivision shall terminate upon commencement of distribution
+
+A. 2127--B 5
+1 of power, except that the commission shall retain jurisdiction to
+2 enforce the provision of such utility corporation continuity services.
+3 5. The authority and its corporate existence shall continue until
+4 terminated by law, provided, however, that no such law shall take effect
+5 so long as the authority shall have securities outstanding, unless
+6 adequate provision has been made for the payment thereof.
+7 6. In the event that the authority does not commence delivering elec-
+8 tric power within twenty years of the effective date of this title, the
+9 authority shall cease to exist and the provisions of this title shall be
+10 of no further force and effect, subject to the terms of any bonds, notes
+11 or other debt obligations then outstanding.
+12 § 1022-b-1. Trustees. 1. The board of the authority shall consist of
+13 nine trustees all of whom shall be residents of the service area, two of
+14 whom shall be appointed by the governor (trustees one and two), one of
+15 whom the governor shall designate as chair, two of whom shall be
+16 appointed by the temporary president of the senate after consultation
+17 with the state senator or senators representing the HVPA service area
+18 (trustees three and four), two of whom shall be appointed by the speaker
+19 of the assembly after consultation with the state assembly member or
+20 members representing the HVPA service area (trustees five and six), one
+21 of whom shall be the HVPA observatory community stakeholder board chair
+22 (trustee seven), one of whom shall be appointed by the HVPA observatory
+23 community stakeholder board (trustee eight), and one of whom shall be a
+24 representative of the labor organization representing the majority of
+25 frontline workers (trustee nine). Appointed trustees shall have demon-
+26 strated expertise in one of the following sectors: environmental
+27 justice, consumer protection, indigenous nation rights, community renew-
+28 able energy, electrification, energy efficiency, workplace issues
+29 and local government. Trustees shall serve staggered five-year terms,
+30 except during the first term of appointments upon the effective date of
+31 this title. Trustees three and five shall be appointed for two years,
+32 trustees seven and nine shall be appointed for three years, trustees one
+33 and eight shall be appointed for four years, trustees two, four, and six
+34 shall be appointed for five years. This will allow for staggered
+35 appointments of at least two members each year after the first year,
+36 thus ensuring a degree of continuity of committee membership.
+37 2. The trustees shall serve with compensation and shall be entitled
+38 to reimbursement of their actual and necessary expenses incurred in the
+39 performance of their official duties, as may be authorized by the
+40 members, in each case upon appropriate documentation by the submitting
+41 trustee. The level of compensation will be fifty percent higher than the
+42 median salary of incoming city councilmembers for the service territory
+43 as determined on January first of each year. No trustee or any enti-
+44 ty, the majority of which is owned or controlled by any trustee, shall
+45 receive any additional compensation from the authority or be employed
+46 by the authority in any other capacity by whatever means with the sole
+47 exception of trustees who also serve as members of the community stake-
+48 holder board.
+49 3. A majority of the appointed voting trustees shall constitute a
+50 quorum for the transaction of business, and the affirmative vote of a
+51 majority of trustees at a meeting shall be necessary to the validity of
+52 any resolution, order or determination. The trustees, in by-laws or by
+53 resolution, may allow for attendance at a meeting of the trustees by
+54 speaker phone or any other electronic means by which all meeting partic-
+55 ipants can hear one another.
+
+A. 2127--B 6
+1 4. The trustees shall appoint an executive committee of not less than
+2 three trustees and shall delegate such duties and responsibilities of
+3 the trustees to the executive committee as it may determine from time to
+4 time, except that the trustees shall not delegate to the executive
+5 committee the power to authorize the issuance of securities. The trus-
+6 tees may appoint such additional committees with such duties and respon-
+7 sibilities as they may determine from time to time.
+8 § 1022-c. Hudson Valley power authority service area; extension of
+9 service area. 1. The service area of the Hudson Valley power authority
+10 shall embrace the service territory of Central Hudson Gas and Electric
+11 as of the effective date of this title.
+12 2. The service area of the Hudson Valley power authority may be
+13 extended at any time to include additional territory by the trustees in
+14 accordance with the following procedure, provided however, the procedure
+15 does not conflict with any rule or regulation of the public service
+16 commission or any other law. Whenever the trustees determine that the
+17 territory included within the service area should be extended, consist-
+18 ent with the provisions of this title, the trustees shall adopt a resol-
+19 ution proposing the additional territory. The trustees shall fix the
+20 dates, hours and places for three public hearings before such trustees
+21 upon the question of such extension and cause notice thereof and of the
+22 additional territory to be included within the service area to be
+23 published in two newspapers of general circulation in the county not
+24 less than twenty nor more than thirty days before such date. At least
+25 one of such hearings shall be held within the bounds of the proposed
+26 additional territory. At such time the trustees shall hear all persons,
+27 taxpayers or officials who may wish to be heard and shall finally deter-
+28 mine the additional territory, if any, to be included in such extension.
+29 Such determination shall be made by resolution of the trustees adopted
+30 by a two-thirds vote of all trustees then in office. A map of the
+31 service area, as extended, shall thereupon be filed in the office of the
+32 county clerk of the affected counties.
+33 § 1022-d. Powers and duties of the authority. The powers conferred by
+34 this title shall be exercised by the trustees, subject to the terms of
+35 this title. In the exercise of such powers, either directly or through
+36 its officers and employees, the trustees may have the following list of
+37 powers which shall not be deemed complete or exclusive, or to deny the
+38 existence of other powers, whether similar or different, so long as they
+39 are reasonably necessary for accomplishing the purposes declared and
+40 indicated in this title:
+41 1. To make and alter by-laws for the regulation of its affairs and
+42 conduct of its activities, to schedule annual, regular and special meet-
+43 ings of the trustees, as the conduct of the business of the authority
+44 may warrant, and to adopt and amend an official seal;
+45 2. To develop, acquire, construct, reconstruct, rehabilitate and
+46 improve facilities for the distribution of electric and gas power or any
+47 connected service;
+48 3. To determine the location, type, size, construction, lease,
+49 purchase, ownership, acquisition, use and operation of any facilities or
+50 other structure or property, within or without the service area;
+51 4. To investigate, implement and integrate, to the fullest extent
+52 practicable and economically feasible, such resource conservation and
+53 energy efficiency measures and equipment intended to reduce power demand
+54 and usage, utilize green technologies, alternative and renewable fuels,
+55 net metering, crediting mechanisms for distributed energy resources and
+56 demand response programs, all as integral elements in its investments in
+
+A. 2127--B 7
+1 new equipment for distribution of power, and in its marketing and sale
+2 of electricity and gas to consumers;
+3 5. To acquire on behalf of and in the name of the authority, whether
+4 by agreement with and purchase from the owner or owners, or by arbi-
+5 tration, or within the service area by eminent domain, pursuant to the
+6 procedures set forth in the eminent domain procedure law, or by lease,
+7 the whole or any part of any existing facilities or of any other proper-
+8 ty to be used in connection with power distribution by the authority as
+9 set out in this title; provided, however, that the authority shall not
+10 acquire real property of a municipality or a political subdivision of
+11 the state unless such municipality or political subdivision shall
+12 consent thereto; and provided further that the authority shall not
+13 acquire by the exercise of eminent domain any facilities for distrib-
+14 ution operating at a voltage in excess of twenty-two thousand volts from
+15 any person, corporation or association, public or private, engaged in
+16 the business of distribution and sale of electricity and gas to ultimate
+17 customers unless the authority is unable to acquire by contract with the
+18 owners or operators thereof, the right to use such facilities on just,
+19 reasonable and non-discriminatory terms. In the exercise of the power of
+20 eminent domain, as provided in this subdivision, the property being
+21 acquired shall be deemed, when so determined by the authority, to be for
+22 a public use;
+23 6. To create or acquire one or more wholly owned subsidiaries or
+24 membership interests in subsidiaries in accordance with section one
+25 thousand twenty-two-i of this title to carry out all or any part of the
+26 purposes of this title;
+27 7. To distribute electric and gas power and any connected services
+28 within the service area, to fix progressive rates and charges for the
+29 furnishing or rendition of electric and gas power or of any connected
+30 service, and to collect revenues. Provided however, that prior to the
+31 first sale of electric and gas power or any connected service, the
+32 authority shall promulgate regulations granting to customers the
+33 protections afforded by article two of the public service law and
+34 section one hundred thirty-one-s of the social services law;
+35 8. To maintain, operate and manage, and contract for the maintenance,
+36 operation and management of properties of the authority;
+37 9. To apply to the appropriate agencies and officials of the federal,
+38 state and local governments for such licenses, permits or approvals for
+39 its plans and projects as it may deem necessary or advisable, and upon
+40 such terms and conditions as it may deem appropriate to accept, in its
+41 discretion, such licenses, permits or approvals as may be tendered to it
+42 by such agencies and officials;
+43 10. To enter upon such lands, waters or premises as in the judgment of
+44 the authority shall be necessary for the purpose of making surveys,
+45 soundings, borings and examinations to accomplish any purpose authorized
+46 by this title, the authority being liable only for actual damages done;
+47 11. To enter into cooperative agreements with other authorities, muni-
+48 cipalities, utility companies, individuals, firms or corporations, and
+49 the dominion of Canada and its political subdivisions, for the intercon-
+50 nection of facilities and the exchange or interchange of electric and
+51 gas power or connected services, upon such terms and conditions as shall
+52 be determined to be reasonable;
+53 12. To execute contracts, borrow money, issue bonds, notes and other
+54 obligations as provided in section one thousand twenty-two-j of this
+55 title, and sell the same in such amounts and at such prices, interest
+56 rates and other financial terms as may be determined by the trustees;
+
+A. 2127--B 8
+1 13. To enter into agreements to purchase power from the power authori-
+2 ty of the state of New York, the state, any state agency, any munici-
+3 pality, any private entity or any other available source at such price
+4 or prices as may be negotiated, including the power to enter into any
+5 agreement or any negotiation for the purchase of power from the dominion
+6 of Canada, or any political subdivision, public authority or private
+7 corporation therein;
+8 14. To make any plans, studies or investigations which it may deem
+9 necessary, convenient or desirable to enable it effectually to carry out
+10 the provisions of this title;
+11 15. To do whatever may be necessary to give effect to the purposes of
+12 this title, and in general to have and exercise all other powers neces-
+13 sary or incidental to the purposes of this title;
+14 16. The trustees shall hold a monthly public meeting to discuss the
+15 authority's business, including but not limited to proposed rates and
+16 resource plans. Special meetings may be called by the chief executive
+17 officer, by a majority of trustees, observatory, or by a petition signed
+18 by not less than one-tenth of all of the primary account holders.
+19 Monthly and special meetings shall be held at the authority's headquar-
+20 ters. At monthly and special meetings, members shall be allowed to
+21 attend in person or virtually and be given the opportunity to present
+22 their views through oral or written statements;
+23 17. To develop and manage a public distributed renewable energy (PDRE)
+24 program that will plan, fund, and build distributed renewable energy
+25 owned by the HVPA. The PDRE program will include community energy stor-
+26 age (CES). Similarly, the HVPA will ensure ratepayers that own their own
+27 distributed renewable energy are fairly rewarded for sending energy back
+28 to the grid;
+29 18. (a) Within ninety days of the establishment of the authority, the
+30 authority shall enter into a memorandum of understanding with the labor
+31 organization representing the majority of frontline workers employed by
+32 the utility corporation. All employees hired by the authority shall
+33 continue to be covered by their existing collective bargaining agree-
+34 ments, if applicable, until the new memorandum of understanding is in
+35 effect. Such memorandum shall contain but not be limited to the follow-
+36 ing provisions: recognition and continuation of collective bargaining
+37 rights, grievance procedures, job classifications, seniority rights,
+38 pension rights, wage progression, disciplinary protocols, safety and
+39 training standards, disaster response measures, guaranteed hours, staff-
+40 ing levels, pay rate protection, and retraining programs.
+41 (b) If the authority and the labor organization representing the
+42 majority of frontline workers employed by the utility corporation are
+43 unable to agree to enter into a memorandum of understanding by the end
+44 of the ninety-day period, the parties agree to attempt in good faith to
+45 settle the dispute by mediation. Any provisions of the memorandum of
+46 understanding that are not resolved through mediation shall be resolved
+47 by final and binding arbitration by an impartial arbitrator mutually
+48 agreed upon by the parties, or, if the parties cannot agree, by an
+49 impartial arbitrator appointed in accordance with applicable law. The
+50 impartial arbitrator shall make a just and reasonable determination of
+51 the matters in dispute.
+52 19. In regards to hiring workers to operate the HVPA's distribution
+53 assets, the authority should prioritize hiring transitioning employees
+54 who have lost their employment or will be losing their employment in the
+55 non-renewable energy sector. If the positions cannot be filled by tran-
+56 sitioning employees, workers who live in disadvantaged communities with-
+
+A. 2127--B 9
+1 in the service territory should then be prioritized, followed by any
+2 worker who lives in the service territory.
+3 20. In order to ensure a prevailing wage is paid, whenever the author-
+4 ity enters into any contract, subcontract, lease, grant, bond, covenant
+5 or other agreement for or in connection with any construction, demoli-
+6 tion, reconstruction, excavation, rehabilitation, repair, renovation,
+7 alteration, or improvement project, such project shall be deemed to be a
+8 public works project for the purposes of article eight of the labor law,
+9 and all of the provisions of article eight of the labor law shall be
+10 applicable to all the work involved in the construction, demolition,
+11 reconstruction, excavation, rehabilitation, repair, renovation, alter-
+12 ation, or improvement of such project. Funds, financial assistance, or
+13 any other benefits provided pursuant to this title shall not be utilized
+14 for or in connection with the construction, demolition, reconstruction,
+15 excavation, rehabilitation, repair, renovation, alteration, or improve-
+16 ment of any project to which the provisions of article eight of the
+17 labor law are not applicable; and
+18 21. (a) For the protection of consumer health, safety and/or privacy
+19 needs, it shall be the right of every consumer of the Hudson Valley
+20 power authority, at no penalty, fee or service charge, to require their
+21 electric corporation or gas corporation to replace an existing digital
+22 utility meter at such consumer's premises that is assigned to such
+23 consumer's account with an analog utility meter.
+24 (b) The Hudson Valley power authority may not install a digital utili-
+25 ty meter on a consumer's premises that is assigned to such consumer's
+26 account unless it first shall provide written notice to the consumer no
+27 less than ninety days prior to the scheduled installation of such meter,
+28 so that such consumer may decline permission for such installation. Such
+29 notice shall provide that:
+30 (i) the consumer shall have the right to decline permission for the
+31 Hudson Valley power authority from installing a digital utility meter
+32 with no fee, penalty or service charge;
+33 (ii) the consumer may, at any point in time following the installation
+34 of a digital utility meter, request the removal of such device and its
+35 replacement with an analog utility meter; and
+36 (iii) the Hudson Valley power authority shall respond to such consum-
+37 er's instructions within thirty days of receipt. The Hudson Valley power
+38 authority may charge such consumer the at-cost price for this service.
+39 (c) The Hudson Valley power authority may offer a one-time credit to
+40 customers who have a digital utility meter installed on their premises.
+41 § 1022-e. Powers to provide and maintain generating, transmission and
+42 related facilities. Without limiting the generality of the powers
+43 conferred upon the authority by section one thousand twenty-two-d of
+44 this title, the authority shall have the specific power:
+45 1. Subject to the provisions of subdivision one of section one thou-
+46 sand twenty-two-u of this title, to acquire, construct, improve, reha-
+47 bilitate, maintain and operate such generating, transmission and related
+48 facilities as the authority deems necessary or desirable to maintain an
+49 adequate and dependable supply of electric and gas power within the
+50 service area;
+51 2. Subject to the provisions of subdivision one of section one thou-
+52 sand twenty-two-u of this title, to acquire, construct, improve, reha-
+53 bilitate, maintain and operate such hydroelectric or energy storage
+54 projects within the state as it deems necessary or desirable to contrib-
+55 ute to the adequacy, economy and reliability of the supply of electric
+56 power and energy or to conserve fuel;
+
+A. 2127--B 10
+1 3. Subject to the provisions of subdivision one of section one thou-
+2 sand twenty-two-u of this title, to determine the location, type, size,
+3 construction, lease, purchase, ownership, acquisition, use and operation
+4 of any generating, transmission or other related facility, provided,
+5 however, that in making such determinations relating to electric power
+6 facilities the authority shall give primary consideration to the
+7 construction of energy efficient facilities, energy conservation, load
+8 management programs, and cogeneration in the service area;
+9 4. To proceed with the physical construction or completion of any
+10 generating, transmission or related facility;
+11 5. To apply to the appropriate agencies and officials of the federal
+12 and state governments, for such licenses, permits or approval of its
+13 plans or projects as it may deem necessary or advisable, and to accept
+14 such licenses, permits or approvals as may be tendered to it by such
+15 agencies or officials, upon such terms and conditions as it may deem
+16 appropriate;
+17 6. To institute suit, or to apply to any legislative body for legis-
+18 lation, or to take such other action as it may deem necessary or advis-
+19 able in the furtherance of the purposes of this title and for the
+20 protection of its rights, if for any reason the authority shall fail to
+21 secure any such license, permit or approval as it may deem necessary or
+22 advisable;
+23 7. To implement programs and policies designed to provide for the
+24 interconnection of: (i) (A) solar electric generating equipment owned or
+25 operated by residential customers, (B) farm waste electric generating
+26 equipment owned or operated by customer-generators, (C) solar electric
+27 generating equipment owned or operated by non-residential customers, (D)
+28 micro-combined heat and power generating equipment owned, leased or
+29 operated by residential customers, (E) fuel cell electric generating
+30 equipment owned, leased or operated by residential customers, and (F)
+31 micro-hydroelectric generating equipment owned, leased or operated by
+32 customer-generators and for net energy metering consistent with section
+33 sixty-six-j of the public service law, to increase the efficiency of
+34 energy end use, to shift demand from periods of high demand to periods
+35 of low demand and to facilitate the development of cogeneration; and
+36 (ii) wind electric generating equipment owned or operated by custom-
+37 er-generators and for net energy metering consistent with section
+38 sixty-six-l of the public service law;
+39 8. To develop, with public participation, a comprehensive least-cost
+40 plan which shall consider practical and economical use of conservation,
+41 renewable resources, and cogeneration for providing service to its
+42 customers;
+43 9. To cooperate with and to enter into contractual arrangements with
+44 private utility companies or public entities:
+45 (i) with respect to the construction and operation of facilities by
+46 the authority and the sale of all or part of the output therefrom;
+47 (ii) with respect to the construction, completion, acquisition, owner-
+48 ship and/or operation of generating facilities, fuel, docks, sidings,
+49 loading or unloading equipment, storage facilities and other subsidiary
+50 facilities and the disposition of the output of such generating facili-
+51 ties; and
+52 (iii) with respect to the construction, acquisition, ownership, opera-
+53 tion and/or use of transmission facilities;
+54 10. To cooperate with and to enter into contractual arrangements with
+55 municipalities with respect to the construction, improvement, rehabili-
+56 tation, ownership and/or operation of generating facilities;
+
+A. 2127--B 11
+1 11. To cooperate with and to enter into contractual arrangements with
+2 the New York state energy research and development authority in
+3 connection with the planning, siting, development, construction, opera-
+4 tion and maintenance of generating facilities of the authority utilizing
+5 new energy technologies;
+6 12. All renewable energy generating projects subject to this subdivi-
+7 sion shall be deemed public work and subject to and performed in accord-
+8 ance with articles eight and nine of the labor law. Each contract for
+9 such renewable energy generating project shall contain a provision that
+10 such projects may only be undertaken pursuant to a project labor agree-
+11 ment. For purposes of this section, "project labor agreement" shall
+12 mean a pre-hire collective bargaining agreement between the authority,
+13 or a third party on behalf of the authority, and a bona fide building
+14 and construction trade labor organization establishing the labor organ-
+15 ization as the collective bargaining representative for all persons who
+16 will perform work on a public work project, and which provides that only
+17 contractors and subcontractors who sign a pre-negotiated agreement with
+18 the labor organization can perform project work. All contractors and
+19 subcontractors associated with this work shall be required to utilize
+20 apprenticeship agreements as defined by article twenty-three of the
+21 labor law;
+22 13. The authority shall include requirements in any procurement or
+23 development of a renewable energy generating project, as defined in this
+24 subdivision, that the components and parts shall be produced or made in
+25 whole or substantial part in the United States, its territories or
+26 possessions. The authority's president and chief executive officer, or
+27 such chief executive officer's designee may waive the procurement and
+28 development requirements set forth in this paragraph if such official
+29 determines that: the requirements would not be in the public interest;
+30 the requirements would result in unreasonable costs; obtaining such
+31 infrastructure components and parts in the United States would increase
+32 the cost of a renewable energy generating project by an unreasonable
+33 amount; or such components or parts cannot be produced, made, or assem-
+34 bled in the United States in sufficient and reasonably available quanti-
+35 ties or of satisfactory quality. Such determination must be made on an
+36 annual basis no later than December thirty-first, after providing notice
+37 and an opportunity for public comment, and such determination shall be
+38 made publicly available, in writing, on the authority's website with a
+39 detailed explanation of the findings leading to such determination. If
+40 the authority's president and chief executive officer, or designee, has
+41 issued determinations for three consecutive years finding that no such
+42 waiver is warranted pursuant to this paragraph, then the authority shall
+43 no longer be required to provide the annual determination required by
+44 this paragraph;
+45 14. To enter into a memorandum of understanding for the operation and
+46 maintenance of a renewable energy generating project developed pursuant
+47 to this subdivision with a bona fide labor organization of jurisdiction
+48 that is actively engaged in representing transitioning employees from
+49 non-renewable generation facilities. Such memorandum shall be entered
+50 into prior to the completion date of a renewable energy generating
+51 project and shall be an ongoing material condition of authorization to
+52 operate and maintain a renewable energy generating project developed
+53 pursuant to this subdivision. The memorandum shall only apply to the
+54 employees necessary for the maintenance and operation of such renewable
+55 energy generating projects. Such memorandum shall contain but not be
+56 limited to safety and training standards, disaster response measures,
+
+A. 2127--B 12
+1 guaranteed hours, staffing levels, pay rate protection, and retraining
+2 programs. The employees eligible for these positions shall first be
+3 selected from a pool of transitioning workers who have lost their
+4 employment or will be losing their employment in the non-renewable ener-
+5 gy generation sector. Such list of potential employees will be provided
+6 by affected labor organizations and provided to the department of labor.
+7 The department of labor shall update and provide such list to the
+8 authority ninety days prior to purchase, acquisition, and/or
+9 construction of any project under this subdivision;
+10 15. For the purposes of article fifteen-A of the executive law, any
+11 person entering into a contract for a project authorized pursuant to
+12 this section shall be deemed a state agency as that term is defined in
+13 such article and such contracts shall be deemed state contracts within
+14 the meaning of that term as set forth in such article; and
+15 16. Nothing in this subdivision, shall be construed as exempting the
+16 authority, its subsidiaries, or any renewable energy generating projects
+17 undertaken pursuant to this section from the requirements of article
+18 eight of the public service law respecting any renewable energy system
+19 developed by the authority or an authority subsidiary after the effec-
+20 tive date of this subdivision that meets the definition of "major renew-
+21 able energy facility" as defined in section one hundred thirty-seven of
+22 the public service law, and section 11-0535-c of the environmental
+23 conservation law as it relates to an endangered and threatened species
+24 mitigation bank fund.
+25 § 1022-f. Rate-setting procedures. In periodically establishing and
+26 revising rates, the trustees shall use the following procedures:
+27 1. Notice of the proposed rates shall be published in the state regis-
+28 ter with a statement of the justification and reasons supporting such
+29 rates. Such notice shall include a date for a hearing in accordance
+30 with subdivision two of this section.
+31 2. One or more hearings shall be conducted as expeditiously as practi-
+32 cable by a hearing officer to develop a full and complete record and to
+33 receive public comment in the form of written and oral presentation of
+34 views, data, questions, and argument related to such proposed rates. In
+35 any such hearing:
+36 (a) any person shall be provided an adequate opportunity by the hear-
+37 ing officer to offer refutation or rebuttal of any material submitted by
+38 any other person or the trustees, and
+39 (b) the hearing officer, in such hearing officer's discretion, shall
+40 allow a reasonable opportunity for cross examination, which, as deter-
+41 mined by the hearing officer, is not dilatory, in order to develop
+42 information and material relevant to any such proposed rate.
+43 3. In addition to the opportunity to submit oral and written material
+44 at the hearings, any written views, data, questions, and arguments
+45 submitted by persons prior to, or before the close of, hearings shall be
+46 made a part of the administrative record.
+47 4. The HVPA shall use progressive green rates. The rates shall follow
+48 set parameters for energy rates and charges based on energy usage.
+49 (a) The HVPA's rates shall have increasing block rates, so that as
+50 electric energy and gas consumption increases, the marginal cost
+51 increases as well.
+52 (b) The first block of residential electric energy and gas use will be
+53 priced at below market rate, as determined by the HVPA.
+54 (c) Additional blocks shall be determined in the rate-making process.
+55 5. After such a hearing, the trustees in coordination with the observ-
+56 atory may propose revised rates, publish such proposed rates in the
+
+A. 2127--B 13
+1 state register, and conduct additional hearings in accordance with this
+2 section.
+3 6. The trustees shall, in coordination with the observatory, make a
+4 final decision establishing a rate or rates based on the record which
+5 shall include the hearing transcript, together with exhibits, and such
+6 other materials and information as may have been submitted to, or devel-
+7 oped by, the trustees. The decision shall include a full and complete
+8 justification of the final rates pursuant to this section.
+9 7. The final decision of the trustees shall become effective on publi-
+10 cation.
+11 § 1022-f-1. Data centers. 1. HVPA shall create a classification of
+12 service for data centers with a peak demand of one megawatt or more that
+13 is separate and distinct from other classifications of service. The
+14 rates, conditions, and terms of services for data center customers shall
+15 follow these parameters:
+16 (a) assign the costs incurred by the electric corporation, gas corpo-
+17 ration, or municipality to serve large data centers, including, but not
+18 limited to, the costs of any infrastructure upgrades, administrative
+19 expenses, improvements, or additions and operational costs, necessary to
+20 facilitate and maintain service to such facilities, entirely among such
+21 classification;
+22 (b) assign the costs from an adjustment mechanism developed by the
+23 authority to ensure that all costs from any increases in commodity pric-
+24 es including, but not limited to, transmission service fees are borne by
+25 such facilities;
+26 (c) assign all costs related to the recovery of any rate of return
+27 attributable to large data centers entirely among such classification;
+28 (d) assign all costs of the HVPA, department of public service, the
+29 public service commission, and affected municipalities related to the
+30 requirements of this paragraph entirely among such classification; and
+31 (e) mitigate risks and impacts to other service classifications from
+32 large data centers, including ensuring there are no increases to
+33 surcharges, basic service or other fixed charges not directly related to
+34 actual energy usage.
+35 2. HVPA shall not construct transmission lines and facilities solely
+36 for supplying data centers with electric energy.
+37 3. Data center customers shall be required to sign power purchase
+38 agreements with a term of not less than twenty years and be subject to
+39 early termination penalties and exit fees.
+40 4. HVPA shall provide data centers with service subject to inter-
+41 ruption during periods of peak demand or emergencies.
+42 5. HVPA will not sell any clean energy that it generates to data
+43 centers.
+44 § 1022-g. Climate leadership and community protection act commitment.
+45 1. At the outset, it is critical to enshrine climate goals into the
+46 enabling legislation to ensure achieving the climate leadership and
+47 community protection act's goals (CLCPA). In line with the CLCPA goals,
+48 the HVPA shall:
+49 (a) Procure seventy percent renewable electricity by two thousand
+50 thirty, and one hundred percent renewable electricity by two thousand
+51 forty, provided the supply is available at reasonable rates;
+52 (b) Ensure at least thirty-five percent of the benefits of clean ener-
+53 gy and energy efficiency programs go to disadvantaged communities in its
+54 service territory; and
+55 (c) Conduct a study within two years of its creation to create a time-
+56 line for the potential phaseout of its gas infrastructure.
+
+A. 2127--B 14
+1 2. The authority shall, to the extent it is eligible, apply for elec-
+2 tive pay credit programs authorized or extended by the Inflation
+3 Reduction Act of 2022, as established by Internal Revenue Service (IRS)
+4 Rule 89 FR 17546. Prior to filing, the authority shall ensure that it
+5 has:
+6 (a) properly registered with the IRS;
+7 (b) met the prevailing wage and apprenticeships set forth by the
+8 Inflation Reduction Act; and
+9 (c) qualified for the domestic content bonus credit amounts under
+10 sections forty-five, forty-five-y, forty-eight, and forty-eight-e of the
+11 Internal Revenue Code.
+12 § 1022-h. Acquisition of property, including the exercise of the power
+13 of eminent domain. 1. The legislature hereby expressly finds and deter-
+14 mines:
+15 (a) The acquisition by the authority, through purchase or the exercise
+16 of the power of eminent domain, of either the securities or assets of a
+17 private electric corporation, gas corporation, or combined gas and elec-
+18 tric utility corporation, whichever is less expensive for the ratepay-
+19 ers, as the authority may determine will be just to the ratepayers in
+20 the service area, is the most appropriate means of dealing with the
+21 emergency involving the economy, health and safety of the residents and
+22 the industry and commerce in the service area, notwithstanding the fact
+23 that such utility corporation presently may be devoted to a public use,
+24 since the public use of such property by the authority is hereby deemed
+25 to be superior to the public use of such property by any other person,
+26 association, or corporation.
+27 (b) The authority, prior to exercising its power of eminent domain to
+28 acquire the stock or assets of a utility corporation, shall enter into
+29 negotiations with such utility corporation for the purpose of acquiring
+30 such stock or assets upon such terms as the authority, in its sole
+31 discretion, determines will result in average electric rates equal to or
+32 less than the projected electric rates which would result if such utili-
+33 ty corporation were to continue in operation.
+34 (c) The compensation paid by the authority to a utility corporation
+35 shall be just to the ratepayers in the service area who must pay such
+36 compensation.
+37 (d) If the authority determines that it is the stock of a utility
+38 corporation that should be taken, the proper measure of damages shall be
+39 the fair market value thereof as evidenced by the price of such stock on
+40 the exchange on which it is traded on the valuation date since there is
+41 an established market for such stock that is reflective of its value. In
+42 no event, however, shall consequential or severance damages be awarded
+43 if control of such utility corporation shall have been taken by the
+44 authority.
+45 (e) If the authority determines that it is the assets of a utility
+46 corporation that should be taken, fair market value would not constitute
+47 just compensation to such utility corporation since there is an insuffi-
+48 cient market in the usual sense for its assets to ascertain the value
+49 thereof from the market. In determining the compensation payable for
+50 such assets, there shall be taken into consideration the capitalization
+51 of such utility corporation's expected future earnings.
+52 (f) Neither consequential nor severance damages are proper if the
+53 authority condemns all the assets of a utility corporation.
+54 (g) Such an acquisition by the authority of the securities or assets
+55 of a utility corporation serves the public purposes of assuring the
+56 provision of an adequate supply of electricity in a reliable, efficient
+
+A. 2127--B 15
+1 and economic manner and retaining existing commerce and industry in and
+2 attracting new commerce and industry to the service area, all of which
+3 are matters of state-wide concern.
+4 2. In furtherance of the legislative findings and determinations set
+5 forth in subdivision one of this section, the authority is hereby
+6 authorized and empowered to acquire, through purchase or the exercise of
+7 the power of eminent domain, all or any part of the securities or assets
+8 of a private electric corporation, gas corporation, or combined gas and
+9 electric utility corporation, as the authority in its sole discretion
+10 may determine; provided, however, that prior to proceeding with any such
+11 acquisition under this title, the board of trustees shall determine, in
+12 its sole discretion based upon such engineering, financial and legal
+13 data, studies and opinions as it may deem appropriate, that the average
+14 electric rates projected to be charged after such acquisition and for
+15 such reasonable period of time as the board of trustees may determine
+16 will not be higher than the electric rates projected to be charged by
+17 such utility corporation during such period if such acquisition had not
+18 occurred.
+19 3. The authority also is authorized and empowered, in its discretion,
+20 to make a tender offer or tender offers for all or any portion of the
+21 securities of a utility corporation at such price or prices as the
+22 authority may determine to be appropriate; provided, however that such
+23 tender offer or tender offers, in the sole judgment of the authority,
+24 will result in average electric rates less than the projected electric
+25 rates which would result from continued operation by such utility corpo-
+26 ration.
+27 (a) The authority shall make such offer or offers or any adjustment
+28 thereof prior to acquiring any such securities or any assets of a utili-
+29 ty corporation through the exercise of the power of eminent domain. The
+30 authority may pay for such securities in cash or by exchanging therefor
+31 the authority's bonds or a combination thereof.
+32 (b) In the case of a tender offer in which a subsidiary of the author-
+33 ity acquires at least sixty-six and two-thirds percent of a utility
+34 corporation's common stock, such subsidiary may merge with such utility
+35 corporation and either continue in existence or dissolve, as it may
+36 determine.
+37 (c) The provisions of section five hundred thirteen and article
+38 sixteen of the business corporation law and any other provisions of law
+39 relating to procedures in a corporate takeover, including without limi-
+40 tation chapter nine hundred fifteen of the laws of nineteen hundred
+41 eighty-five, shall not be applicable to the actions of the authority
+42 pursuant to this title.
+43 (d) In determining whether acceptance of such a tender offer by the
+44 authority is in the best interests of a utility corporation, the direc-
+45 tors of such utility corporation shall consider not only the dollar
+46 amount of such offer but the interests of employees, suppliers, ratepay-
+47 ers, creditors (including holders of such utility corporation's debt
+48 securities), and the economy of the service area and the state.
+49 4. The authority, should it determine, in its sole discretion, to
+50 acquire the stock or assets of a utility corporation by the exercise of
+51 the power of eminent domain, shall not take title to nor possession of
+52 such stock or assets prior to a final determination of the amount of
+53 compensation to be paid for such stock or assets nor prior to a determi-
+54 nation by the authority, in its sole discretion that the taking of such
+55 stock or assets will result in average electric rates less than the
+56 projected electric rates which would result from continued operation by
+
+A. 2127--B 16
+1 such utility corporation. Notwithstanding the provisions of the eminent
+2 domain procedure law, the provisions of subdivisions five and six of
+3 this section shall apply to the acquisition of the stock or property of
+4 such utility corporation by the power of eminent domain, provided howev-
+5 er, to the extent the provisions herein do not supersede or conflict
+6 with the provisions of such law the provisions of such law shall apply.
+7 5. Procedure for acquisition of a utility corporation stock. (a) In
+8 the event the authority determines to acquire the stock of a utility
+9 corporation by the exercise of the power of eminent domain, having first
+10 entered into negotiations with such utility corporation for the purchase
+11 of such stock, the authority need not hold any public hearing on its
+12 intention to condemn such stock or on the question of the public use of
+13 such action, such finding having been made by the legislature herein.
+14 The authority shall commence such acquisition by serving upon such util-
+15 ity corporation and filing with the county clerk of the county in which
+16 the principal office of such utility corporation is located a notice
+17 describing the stock being acquired, the valuation date, as determined
+18 by the authority, and such additional information as the authority may
+19 reasonably deem necessary to facilitate the process of condemnation and
+20 payment. The notice shall state that it is a notice of pendency of an
+21 acquisition proceeding and that the authority will elect whether or not
+22 to pay the amount of such award when it has been finally determined. The
+23 authority also shall cause a copy of such notice: (i) to be served upon
+24 the stock transfer agent or agents designated by such utility corpo-
+25 ration for the transfer and registration of its stock; and (ii) to be
+26 published in at least five successive issues of a daily newspaper of
+27 national circulation.
+28 (b) Upon receipt of such notice, the stock transfer agent or agents,
+29 at the expense of the authority, shall forthwith serve upon each of the
+30 registered owners of such stock a copy of such notice. Service shall be
+31 deemed sufficient if mailed by certified or registered mail to the
+32 address of each such owner as shown on a utility corporation's stock
+33 transfer books. Service of the notice upon the stock transfer agent or
+34 agents and its publication shall not be jurisdictional prerequisites to
+35 the validity of the taking. Failure to notify any owner of stock to be
+36 taken shall not invalidate any proceedings brought hereunder or any
+37 title acquired by the authority.
+38 (c) Upon filing of the notice described in paragraph (a) of this
+39 subdivision, the authority shall petition a special term of the supreme
+40 court in the judicial district in which such utility corporation has its
+41 principal office for the acquisition of the stock. Such petition shall
+42 be generally in the form prescribed by the eminent domain procedure law
+43 so far as consistent herewith.
+44 (d) The supreme court in the district in which such utility corpo-
+45 ration has its principal office shall have exclusive jurisdiction to
+46 hear and determine all claims arising from the acquisition of stock by
+47 the exercise of the power of eminent domain and shall hear such claims
+48 without a jury and without referral to a referee or commissioners.
+49 Notwithstanding the provisions of section nine hundred one of the civil
+50 practice law and rules, upon motion to the court by the authority, the
+51 condemnation proceeding for the acquisition of stock shall be maintained
+52 as a class action, pursuant to remaining provisions of article nine of
+53 the civil practice law and rules, and the owners of the stock shall be
+54 deemed a defendant class on the basis of the following express legisla-
+55 tive findings:
+
+A. 2127--B 17
+1 (i) the class of such utility corporation stock owners is so numerous
+2 that joinder of all members is impracticable;
+3 (ii) the issue of valuation of such utility corporation stock is
+4 common to all such utility corporation stock owners and there are ques-
+5 tions of law or fact common to the members of such class which predomi-
+6 nate over any questions affecting only individual members;
+7 (iii) the claims or defenses, if any, of any representative owner of
+8 such utility corporation stock to acquisition thereof by the authority
+9 are typical of the claims or defenses of the class;
+10 (iv) there are representative parties who will fairly and adequately
+11 protect the interests of the class; and
+12 (v) the prosecution of separate actions by or against individual
+13 members of the class would create a risk of inconsistent or varying
+14 adjudications with respect to the issue of valuation and other issues
+15 common to the class.
+16 (e) The procedure for determining just compensation shall be in the
+17 manner prescribed by the eminent domain procedure law, except to the
+18 extent such procedure is inconsistent with the provisions of this title,
+19 in which case the provisions of this title shall control.
+20 (f) Upon the entry of an award finally determining just compensation
+21 for the stock, the authority shall have sixty days after receipt of
+22 notice of entry of such award within which to elect to proceed with the
+23 taking or to abandon such acquisition as provided in subdivision nine of
+24 this section. Notice of such election shall be served by the authority
+25 and by the stock transfer agent in the manner described in paragraph (a)
+26 of this subdivision. If the authority elects to proceed with the acqui-
+27 sition, it shall deposit with the supreme court in which the condemna-
+28 tion proceeding was held an amount equal to the award within one hundred
+29 eighty days after receipt by the authority of notice of entry of such
+30 award. Upon the making of such deposit, the authority shall notify such
+31 utility corporation's stock transfer agent in writing of such deposit.
+32 The sum so deposited shall be applied as provided in the eminent domain
+33 procedure law. Upon making such deposit and giving such notice to the
+34 stock transfer agent, title to all stock described in the notice of
+35 taking shall immediately vest in the authority and the authority shall
+36 have the immediate right thereto. In the event the authority elects to
+37 abandon the acquisition, the provisions of subdivision nine of this
+38 section shall apply.
+39 (g) It shall be a condition precedent to the payment of compensation
+40 for any such securities that such securities be surrendered to the
+41 supreme court or to such other entity, including the issuer's stock
+42 transfer agent, as the supreme court may direct.
+43 6. Procedure for acquisition of a utility corporation's assets. (a) If
+44 the authority shall find it necessary or convenient to acquire any real
+45 or personal property of such utility corporation, other than securities,
+46 whether for immediate or future use, then the authority need not deter-
+47 mine that such property is required for public use, since the legisla-
+48 ture already has made such determination in this title which determi-
+49 nation shall be binding for all purposes. The authority need not publish
+50 any notice of its intention to acquire such property or hold any public
+51 hearing with respect thereto or to the public use of such action.
+52 (b) When any real property of such utility corporation within this
+53 state is sought to be acquired by the exercise of the power of eminent
+54 domain, and after the authority shall have entered into negotiations
+55 with such utility corporation for the purchase of such property, the
+56 authority shall cause a survey and map to be made thereof and shall
+
+A. 2127--B 18
+1 cause such survey and map to be filed in its office and in the office of
+2 the county clerk in which such property is located. There shall be
+3 annexed to such survey and map a certificate executed by the chief engi-
+4 neer of the authority, or by such other officer or employee as may be
+5 designated by the board of trustees, stating that the property or inter-
+6 est therein described in such survey and map is necessary for its
+7 purposes.
+8 (c) Upon filing such survey and map, the authority shall petition a
+9 special term of the supreme court in the judicial district in which the
+10 property is located for the acquisition of such property or interest
+11 therein. Such petition shall describe the property being acquired, the
+12 valuation date, as determined by the authority, and such additional
+13 information as the authority may reasonably deem necessary to facilitate
+14 the process of condemnation and payment. The petition shall state that
+15 the authority will elect whether or not to pay the amount of such award
+16 when it has been finally determined. In all other respects, such peti-
+17 tion shall be generally in the form prescribed by the eminent domain
+18 procedure law, so far as consistent herewith. Such petition, together
+19 with a notice of pendency of the proceeding, shall be filed in the
+20 office of the county clerk of the county in which the property is
+21 located and shall be indexed and recorded as provided by law. A copy of
+22 such petition, together with a notice of the presentation thereof to
+23 such special term of the supreme court, shall be served upon the owners
+24 of such property as provided in the eminent domain procedure law. The
+25 authority may cause a duplicate original affidavit of the service there-
+26 of to be recorded in the books used for recording deeds in the office of
+27 the county clerk of the county in which the property described in such
+28 notice is located, and the recording of such affidavit shall be prima
+29 facie evidence of due service thereof.
+30 (d) Subsequent proceedings shall be conducted generally in the manner
+31 prescribed by the eminent domain procedure law except to the extent the
+32 provisions thereof are inconsistent with the provisions of this title,
+33 in which case the provisions of this title shall control.
+34 (e) Notwithstanding any provision of the eminent domain procedure law
+35 to the contrary, in any proceeding brought by the authority to condemn
+36 real property pursuant to such law, title shall vest in the authority
+37 and compensation shall be paid only upon: (i) a decision by the supreme
+38 court that compensation for the real property condemned shall be deter-
+39 mined solely by the income capitalization method of valuation based on
+40 the actual net income as allowed by the public service commission; and
+41 (ii) such supreme court's determination that the amount of such compen-
+42 sation shall be based on the income capitalization method, entry of a
+43 final judgment, the filing of the final decree and the conclusion of any
+44 appeal or the expiration of the time to file an appeal related to the
+45 condemnation proceeding. If any court shall utilize any method of
+46 compensation other than the income capitalization method, or if the
+47 proposed compensation is more than the rate base of the assets taken in
+48 condemnation, as utilized by the public service commission in setting
+49 rates and as certified by such commission, then the authority may with-
+50 draw the condemnation proceeding without prejudice or costs to any
+51 party.
+52 (f) Should a utility corporation's property be taken by the exercise
+53 of the power of eminent domain and if such utility corporation shall
+54 have agreed upon the compensation to be paid therefor in settlement of
+55 the proceeding, if, such utility corporation shall be entitled to
+56 payment of the agreed or awarded compensation within one hundred eighty
+
+A. 2127--B 19
+1 days after the date of the agreement upon the amount of the compensation
+2 or of the entry of the award, together with interest upon the amount of
+3 such compensation from the time of acquisition thereof by the authority
+4 to the date of payment of such compensation; but such interest shall
+5 cease upon the service by the authority, upon the person or corporation
+6 entitled thereto, of a fifteen days' notice that the authority is ready
+7 and willing to pay the amount of such compensation upon the presentation
+8 of proper proofs and vouchers. Such notice shall be served personally or
+9 by registered mail and publication thereof shall be made at least once a
+10 week for three successive weeks in a daily newspaper of general circu-
+11 lation in the county in which such property or any part thereof is
+12 located.
+13 (g) Upon the entry of an award finally determining just compensation
+14 for the property of such utility corporation, the authority shall have
+15 sixty days after receipt of notice of entry of such award within which
+16 to elect to proceed with the taking or to abandon such acquisition as
+17 provided in subdivision nine of this section. Notice of such election
+18 shall be served by the authority on the owners of such property in the
+19 manner described in paragraph (c) of this subdivision. If the authority
+20 elects to proceed with the acquisition, it shall deposit with the
+21 supreme court in which the condemnation proceeding was held an amount
+22 equal to the award within one hundred eighty days after receipt by the
+23 authority of notice of entry of such award. Upon the making of such
+24 deposit, the authority shall notify such utility corporation in writing
+25 of such deposit. The sum so deposited shall be applied as provided in
+26 the eminent domain procedure law. Upon making such deposit and giving
+27 such notice to such utility corporation, title to all property described
+28 in the notice of taking shall immediately vest in the authority and the
+29 authority shall have the immediate right thereto. The order setting
+30 forth the award, together with evidence from the clerk of the court of
+31 receipt of the amount of the award, shall be filed in the office of the
+32 county clerk of the county in which the property is located and shall be
+33 indexed and recorded in the same manner as a notice of pendency under
+34 the eminent domain procedure law. The owner or person in possession of
+35 such property shall deliver possession thereof to the authority upon
+36 demand, and in case possession is not delivered when demanded or demand
+37 is not convenient because of absence of the owner or inability to locate
+38 or determine the owner, the authority may apply to the court without
+39 notice for an order requiring the sheriff to put it into possession of
+40 such real property. Such an order shall be executed as if it were an
+41 execution for the delivery of the possession of the property. In the
+42 event the authority elects to abandon the acquisition, the provisions of
+43 subdivision nine of this section shall apply.
+44 7. At any time the authority and its duly authorized agents and
+45 employees may, on reasonable notice and during business hours, (a) enter
+46 upon any real property proposed to be acquired for the purpose of making
+47 the surveys or maps mentioned in this section, or of making such other
+48 surveys, inspections or examinations of real and personal property and
+49 (b) inspect and make copies of the books and records of the issuer of
+50 such securities, all as the authority may deem necessary or convenient
+51 for the purposes of this title.
+52 8. Upon the acquisition of all the outstanding shares of stock of a
+53 corporate issuer representing all the voting rights and equity thereof,
+54 the authority shall as soon as reasonably practicable take all steps
+55 necessary to ensure that the rights and claims of all the holders of any
+56 other stock and debt securities and all other creditors thereof are as
+
+A. 2127--B 20
+1 secure as they were immediately prior to the acquisition by the authori-
+2 ty. Nothing herein shall prohibit the authority from taking any appro-
+3 priate and prudent action to renegotiate and restructure such debt or
+4 from purchasing the preferred stock and debt securities issued by such
+5 corporation at such prices as the authority may determine. The authority
+6 may also exchange its bonds for any outstanding preferred stock or debt
+7 securities with the consent of the holders of such preferred stock or
+8 debt securities.
+9 9. If the authority determines, in its sole discretion, that the total
+10 cost of acquisition will result in average electric rates in excess of
+11 the projected electric rates which would result from continued operation
+12 by such utility corporation, the authority shall abandon the acquisi-
+13 tion. In such event, the authority shall serve notice of such abandon-
+14 ment (a) in the case of a stock acquisition, by causing to be mailed by
+15 certified or registered mail a copy of such notice to each former owner
+16 of stock as shown on such utility corporation's stock transfer books
+17 immediately prior to such acquisition at the address shown on such stock
+18 transfer books and by causing to be published a copy of such notice in
+19 at least five successive issues of a daily newspaper of national circu-
+20 lation or (b) in the case of an asset acquisition, in the same manner as
+21 provided for the service of a petition for acquisition in paragraph (c)
+22 of subdivision six of this section. In addition, in the case of an
+23 asset acquisition the authority shall file a copy of the notice of aban-
+24 donment with the county clerk of the county in which is located any real
+25 property that was taken and with the clerk of the supreme court in which
+26 the proceeding was instituted.
+27 § 1022-i. Subsidiaries. 1. The authority shall have the right to exer-
+28 cise and perform all or part of its powers and functions through one or
+29 more wholly owned subsidiaries by operating as the sole member thereof,
+30 acquiring the voting shares or membership interests thereof, or by
+31 resolution of the board directing any of its trustees, officers or
+32 employees to organize a subsidiary pursuant to the business corporation
+33 law, the not-for-profit corporation law, the limited liability company
+34 law, or the transportation corporations law. Such resolution shall
+35 prescribe the purpose for which such subsidiary is to be formed.
+36 2. The authority may transfer to any subsidiary any moneys, property
+37 (real, personal or mixed) or facilities in order to carry out the
+38 purposes of this title. Each such subsidiary shall have all the privi-
+39 leges, immunities, tax exemptions and other exemptions of the authority
+40 to the extent the same are not inconsistent with the statute or statutes
+41 pursuant to which such subsidiary was established provided, however,
+42 that in any event any such subsidiary shall be entitled to exemptions
+43 from the public service law and any regulation by, or the jurisdiction
+44 of, the public service commission, and the state environmental quality
+45 review act to the extent provided in subdivision two of section one
+46 thousand twenty-two-u of this title.
+47 3. When the authority acquires either directly or through a subsidiary
+48 the private entity known as Central Hudson, the authority shall maintain
+49 the employment of the Central Hudson employees who are subject to the
+50 terms of any existing contract or contracts with any labor union, and
+51 shall assume such labor contracts. Upon acquisition of Central Hudson by
+52 the authority, such employees shall:
+53 (a) continue to be treated as private sector employees subject to the
+54 national labor relations act and exempt from the New York state public
+55 employees fair employment act;
+56 (b) not acquire civil service status;
+
+A. 2127--B 21
+1 (c) be entitled to continue to receive such salary and benefits as
+2 said employees receive as provided in the existing labor union contracts
+3 as of the date of the authority's acquisition of any membership interest
+4 in Central Hudson;
+5 (d) be entitled to all provisions of any existing contract or
+6 contracts with labor unions; and
+7 (e) have pension and other benefits, including retirement benefits,
+8 continued in plans that are operated and administered in compliance with
+9 the employee retirement income security act of 1974, as amended (herein-
+10 after "ERISA"), and the internal revenue code, to the fullest extent
+11 allowed by law. After acquisition of Central Hudson by the authority,
+12 the authority shall have an obligation to bargain in good faith with the
+13 collective bargaining representative of such employees pursuant to the
+14 national labor relations act. The authority may, in its discretion,
+15 utilize the services of a professional employer organization (PEO) as
+16 defined in section nine hundred sixteen of the labor law to maintain the
+17 employment and working conditions of the Central Hudson employees
+18 consistent with the requirements of this subdivision. Notwithstanding
+19 any provision of law which may or could be deemed to the contrary, such
+20 acquisition of Central Hudson by or for the authority and/or authority
+21 subsidiary, and the rights, obligations and undertakings of the authori-
+22 ty in connection therewith as hereinabove set forth, are hereby declared
+23 to be in furtherance of the authority's proprietary, marketplace func-
+24 tion of providing a safer, more efficient, reliable, and economical
+25 supply of electrical and gas energy within the service area, which will
+26 realize savings for the ratepayers and taxpayers in the service area and
+27 further protect the interests of ratepayers and the economy in the
+28 service area.
+29 § 1022-j. Deposit and investment of moneys of the authority. 1. All
+30 moneys of the authority, from whatever source derived, except as other-
+31 wise authorized or provided in this title, shall upon receipt be depos-
+32 ited forthwith in a bank or banks designated by the trustees, to be
+33 selected in accordance with such standards as the trustees shall set
+34 forth in the by-laws or investment guidelines of the authority, which
+35 standards shall take into account the creditworthiness and capital posi-
+36 tion of the depositary bank or banks. The moneys in such accounts may be
+37 invested in obligations of the state or the United States, or guaranteed
+38 by either in accordance with practices that the trustees shall set forth
+39 in the by-laws or investment guidelines of the authority. The moneys in
+40 such accounts shall be withdrawn on the order of such person or persons
+41 as the directors shall authorize in the by-laws of the authority and
+42 shall be applied to the use of the authority as the trustees shall
+43 authorize in the by-laws of the authority. All deposits of such moneys
+44 shall be secured in accordance with section twenty-nine hundred twenty-
+45 five of this chapter. The state comptroller and such comptroller's
+46 legally authorized representatives are authorized and empowered from
+47 time to time to examine the accounts and books of the authority, includ-
+48 ing its receipts, disbursements, contracts, leases, sinking funds,
+49 investments and any other records and papers relating to its financial
+50 standing; the authority shall not be required to pay a fee for any such
+51 examination.
+52 2. The authority shall have power to contract with holders of any of
+53 its bonds or notes or other obligations, or any trustee therefor, as to
+54 the custody, collection, securing, investment and payment of any moneys
+55 of the authority and of any moneys held in trust or otherwise for the
+56 payment of bonds or notes or other obligations, and to carry out any
+
+A. 2127--B 22
+1 such contract. Moneys held in trust or otherwise for the payment of
+2 bonds or notes or other obligations or in any way to secure bonds or
+3 notes or obligations and deposits of such moneys shall be secured in
+4 full in direct obligations of the federal government the payment of
+5 which is guaranteed by the United States of America. Such investments
+6 shall be held on deposit only in banks having a minimum credit rating
+7 and a minimum accumulated capital, as the trustees shall specify in the
+8 by-laws or investment guidelines of the authority.
+9 3. Subject to agreements with noteholders and bondholders or any trus-
+10 tee therefor, the authority shall prescribe a uniform system of accounts
+11 in accordance with generally accepted accounting principles.
+12 4. The trustees shall adopt investment guidelines and standards to
+13 implement the foregoing provisions of this section, which guidelines and
+14 standards shall be reviewed annually by the trustees and shall be made
+15 available to state and municipal officials and to the public.
+16 5. The Hudson Valley power authority is a public entity and the
+17 management of its financial resources shall be conducted by a bank that
+18 is accountable to the public in ways that are not possible with private
+19 financial institutions as soon as is practicable. Subsequent to the
+20 passage of the "New York public banking act" or similar legislation to
+21 allow for the creation of local public banks and the chartering of a
+22 public bank in the service territory, the Hudson Valley power authority
+23 shall transfer all financial assets into accounts held by such an insti-
+24 tution as soon as is practicable, including but not limited to demon-
+25 strating adequate capitalization, insurance coverage, compliance with
+26 state and federal banking laws, and the operational capacity to manage
+27 public-sector accounts.
+28 § 1022-k. Conflicts of interest. Eligibility for appointment as a
+29 trustee, officer or employee of the authority or community stakeholder
+30 board shall be subject to the provisions of section twenty-eight hundred
+31 twenty-five of this chapter. In addition to the requirements of such
+32 section:
+33 1. If any trustee, officer or employee of the authority or community
+34 stakeholder board shall have an interest, either direct or indirect, in
+35 any contract to which the authority or community stakeholder board is or
+36 is to be a party, such interest shall be disclosed to the authority and
+37 community stakeholder board in writing and shall be set forth in the
+38 minutes of the authority and community stakeholder board. The trustee,
+39 officer or employee having such interest shall not participate in any
+40 action by the authority or community stakeholder board with respect to
+41 such contract.
+42 2. No trustee, officer or employee of the authority or community
+43 stakeholder board shall be deemed to have such an interest solely by
+44 reason of the ownership of two percent or less of the securities of a
+45 corporation which is or is to be a party to a contract with the authori-
+46 ty or community stakeholder board, including without limitation the
+47 holding company of any banking institution in which the funds of the
+48 authority or community stakeholder board are, or are to be deposited, or
+49 which is or is to be acting as trustee or paying agent under any bond or
+50 note resolution, trust indenture or similar instrument to which the
+51 authority or community stakeholder board is a party.
+52 3. Nothing in this section shall be deemed or construed to limit the
+53 right of any trustee, officer or employee of the authority or community
+54 stakeholder board to acquire an interest in the securities of the
+55 authority.
+
+A. 2127--B 23
+1 § 1022-l. Sale of surplus power. Whenever any electric power which the
+2 authority may acquire creates a surplus over the amount of electric
+3 power required by the residents of the service area, the authority may
+4 sell such surplus in territory outside the service area to persons, or
+5 public or private corporations. In acquiring any facility or property
+6 which also serves any municipality or territory outside the service
+7 area, the authority, if it deems it advantageous and economical so to
+8 do, may, with the consent of the trustees, serve any such municipality
+9 or territory or sell electric power to persons, or public or private
+10 corporations in such territory or to such municipality.
+11 § 1022-m. Audit and annual reports. 1. The accounts of the authority
+12 shall be subject to the supervision of the comptroller and an annual
+13 audit shall be performed by an independent certified public accountant
+14 selected by the trustees and shall be made available to the munici-
+15 palities served by the authority and to the public.
+16 2. The authority shall submit a detailed annual report pursuant to and
+17 as specified in section twenty-eight hundred of this chapter, and a copy
+18 of such report shall be filed with the county executives of the counties
+19 within the service area, and with the mayors and supervisors of the
+20 municipalities within the service area and shall be made available to
+21 the municipalities served by the authority and to the public. Nothing in
+22 this section shall be deemed to exempt the authority from any rule or
+23 regulation, including this chapter.
+24 § 1022-n. Bonds, notes and other obligations of the authority. 1. The
+25 authority shall have power and is hereby authorized from time to time to
+26 issue its bonds, notes or other obligations for the purpose of financing
+27 any capital project authorized by this title, including but not limited
+28 to, the acquisition of any real or personal property or facilities
+29 deemed necessary by the authority, development and professional
+30 expenses, and funding any capital or other reserve funds established in
+31 connection with the authority's operations or issuances, in such princi-
+32 pal amount as the trustees shall determine necessary to perform its
+33 corporate duties and further its purposes as authorized in this title.
+34 The maximum maturity of any such bond shall not exceed thirty years from
+35 its date of issuance. The maximum maturity of any such note or other
+36 obligation shall not exceed five years from its date of issuance.
+37 2. Except as may be otherwise expressly provided by the authority, the
+38 issuance of bonds, notes or other obligations, shall be general obli-
+39 gations of the authority payable out of any moneys or revenues of the
+40 authority, subject only to any agreements with the holders of particular
+41 bonds, notes or other obligations pledging any particular moneys or
+42 revenues.
+43 3. The authority shall have power from time to time, whenever it deems
+44 refunding expedient, to refund any bonds, notes or other obligations by
+45 the issuance of new bonds, notes or other obligations, whether the
+46 bonds, notes or other obligations to be refunded have or have not
+47 matured, and may issue bonds, notes or other obligations partly to
+48 refund bonds, notes or other obligations then outstanding and partly for
+49 any other purpose described in this section. Refunding bonds, notes or
+50 other obligations may be exchanged for the bonds, notes or other obli-
+51 gations to be refunded, with such cash adjustments as may be agreed, or
+52 may be sold with the proceeds applied to the purchase or payment of the
+53 bonds to be refunded.
+54 4. Bonds may be issued either in a series with multiple discrete matu-
+55 rity dates or as term bonds with a single maturity date. The bonds,
+56 notes or other obligations shall be authorized by resolution of the
+
+A. 2127--B 24
+1 trustees and shall bear such date or dates, mature at such time or
+2 times, bear interest at such rate or rates, payable annually or semi-an-
+3 nually, be in such denominations, be in such form, carry such registra-
+4 tion privileges, be executed in such manner, be payable in lawful money
+5 of the United States of America at such place or places, and be subject
+6 to such terms of redemption, as such resolution or resolutions may
+7 provide. In the event that term bonds, notes or other obligations are
+8 issued, the resolution authorizing the same may make such provisions for
+9 the establishment and management of adequate sinking funds for the
+10 payment thereof, as the authority may deem necessary.
+11 5. The bonds, notes or other obligations of the authority may be sold
+12 at public or private sale for such price or prices as the authority
+13 shall determine. For a private sale of its securities, the authority
+14 shall obtain the written approval of the terms of such sale from the
+15 comptroller if such sale is to a party other than the comptroller, or
+16 from the director of the budget where such sale is to the comptroller,
+17 in either case prior to closing the issuance transaction.
+18 6. Any resolution authorizing any issuance of bonds, notes or other
+19 obligations may contain provisions, which shall be a part of the
+20 contract between the authority and the holders of the issued securities,
+21 as to:
+22 (a) pledging all or any part of the revenues of the authority or its
+23 projects or any revenue producing contract or contracts made by the
+24 authority with any individual, partnership, limited liability company,
+25 corporation or association to secure the payment of the bonds, notes or
+26 other obligations, subject to such agreements with holders of securities
+27 of the authority;
+28 (b) pledging, assigning or creating a lien on all or any part of
+29 assets of the authority, including mortgages and obligations security
+30 mortgages, to secure the payment of the bonds, subject to such agree-
+31 ments with holders of securities of the authority;
+32 (c) the setting aside of reserves or sinking funds, and the regulation
+33 and disposition thereof;
+34 (d) establishment of special funds for deposit of moneys received from
+35 the proceeds of the issuance of securities as the trustees shall deter-
+36 mine, consistent with the authorizing resolution and the provisions of
+37 this title;
+38 (e) limitations on the purpose to which the proceeds of sale of any
+39 issuance of bonds, notes or other obligations then or thereafter to be
+40 issued may be applied and pledging such proceeds to secure the payment
+41 of the bonds, notes or other obligations;
+42 (f) limitations of the issuance of additional bonds, notes or other
+43 obligations; the terms upon which additional bonds, notes or other obli-
+44 gations may be issued and secured; and the refunding of outstanding
+45 bonds, notes or other obligations;
+46 (g) the procedure, if any, by which the terms of any contract with
+47 bondholders may be amended or abrogated, the amount of bonds the holders
+48 of which must consent thereto, and the manner in which such consent may
+49 be given;
+50 (h) providing for the appointment and powers of a trustee for holders
+51 of securities, and the rights, powers and duties of such trustee as the
+52 directors may determine;
+53 (i) limitations on the amount of moneys derived from a project to be
+54 expended for operating, administrative or other expenses of the authori-
+55 ty;
+
+A. 2127--B 25
+1 (j) defining the acts or omissions to act which shall constitute a
+2 default in the duties of the authority to holders of its obligations and
+3 providing the rights and remedies of such holders in the event of a
+4 default, provided, however, that such rights and remedies shall not be
+5 inconsistent with the laws of the state and any other provisions of this
+6 title; and provided, further, however, that nothing contained in this
+7 title shall be deemed to restrict the right of the state or of any muni-
+8 cipality to amend, modify or otherwise alter statutes, local laws, ordi-
+9 nances, resolutions or agreements imposing or relating to taxes or fees
+10 or appropriations relating thereto; and there shall not be included in
+11 any resolution or contract or agreement with the holders of the bonds,
+12 notes or other obligations authorized by this title any provision which
+13 provides that a default shall occur as a result of the state or of a
+14 municipality exercising its right to amend, modify or otherwise alter
+15 laws, ordinances, resolutions or agreements imposing or relating to
+16 taxes or fees or appropriations relating thereto; and
+17 (k) any other provisions not inconsistent with those enumerated in
+18 this subdivision and necessary to effect its issuances of bonds, notes
+19 or other obligations and the rights of the holders of its securities, or
+20 otherwise in furtherance of its corporate purposes.
+21 7. Notwithstanding any other provision of this title, any such resol-
+22 ution or resolutions shall contain a covenant by the authority that it
+23 will at all times maintain rates, fees or charges sufficient to pay, and
+24 that any contracts entered into by the authority for the sale or
+25 distribution of power shall contain rates, fees or charges sufficient to
+26 pay the costs of operation and maintenance of the project, the principal
+27 of and interest on any obligations issued pursuant to such resolution as
+28 the same severally become due and payable, and to maintain any debt
+29 service coverage ratios and any reserves required by the terms of such
+30 resolution or resolutions.
+31 8. It is the intent of this title that any pledge of revenues or other
+32 moneys or of a revenue producing contract or contracts made by the
+33 authority shall be valid and binding from the time when the pledge is
+34 made; that the revenues or other moneys or proceeds of any contract or
+35 contracts so pledged and thereafter received by the authority shall
+36 immediately be subject to the lien of such pledge without any physical
+37 delivery thereof or further act; and that the lien of any such pledge
+38 shall be valid and binding as against all parties having claims of any
+39 kind in tort, contract or otherwise against the authority irrespective
+40 of whether such parties have notice thereof. Neither the resolution nor
+41 any other instrument by which a pledge is created need be recorded.
+42 9. Neither the trustees of the authority nor any person executing the
+43 bonds, notes or other obligations shall be liable personally on the
+44 bonds, notes or other obligations or be subject to any personal liabil-
+45 ity or accountability by reason of the issuance thereof.
+46 10. The authority shall have the power out of any funds available
+47 therefor to purchase bonds, notes or other obligations. The authority
+48 may hold, pledge, cancel or resell such bonds, notes or other obli-
+49 gations, subject to and in accordance with agreements with bondholders.
+50 11. Any bonds, notes or other obligations issued by the authority are
+51 hereby made securities in which all public officers and bodies of this
+52 state and all municipalities and municipal subdivisions, all insurance
+53 companies and associations and other persons carrying on an insurance
+54 business, all banks, bankers, trust companies, savings banks and savings
+55 associations, including savings and loan associations, building and loan
+56 associations, investment companies and other persons carrying on a bank-
+
+A. 2127--B 26
+1 ing business, and all other persons whatsoever who are authorized to
+2 invest in bonds, notes or other obligations of the state, may properly
+3 and legally invest funds including capital in their control or belonging
+4 to them; subject to the provisions of any other general or special law
+5 to the contrary.
+6 12. The authority is authorized to obtain from any department or agen-
+7 cy of the United States of America or the state or any nongovernmental
+8 insurer or financial institution any insurance, guaranty or other credit
+9 support device, to the extent available, as to, or for the payment or
+10 repayment of interest or principal, or both, or any part thereof, on any
+11 bonds, notes or other obligations issued by the authority and to enter
+12 into any agreement or contract with respect to any such insurance or
+13 guaranty, except to the extent that the same would in any way impair or
+14 interfere with the ability of the authority to perform and fulfill the
+15 terms of any agreement made with the holders of outstanding bonds, notes
+16 or other obligations of the authority.
+17 13. In addition to the powers conferred in this section upon the
+18 authority to secure its bonds, notes or other obligations, the authority
+19 shall have the power in connection with the issuance of bonds, notes or
+20 other obligations to enter into such agreements as the authority may
+21 deem necessary, convenient or desirable concerning the use or disposi-
+22 tion of its revenues or other moneys or property, and for the acquisi-
+23 tion, alteration or disposition of its property, real and personal,
+24 including the mortgaging of any of its properties and the entrusting,
+25 pledging or creation of any other security interest in any such reven-
+26 ues, moneys or properties and the doing of any act, including refraining
+27 from doing any act, which the authority would have the right to do in
+28 the absence of such agreements. The authority shall have the power to
+29 enter into amendments of any such agreements within the powers granted
+30 to the authority by this title and to perform such agreements. The
+31 provisions of any such agreements may be made a part of the contract
+32 with the holders of bonds, notes or other obligations of the authority.
+33 14. All bonds, notes and other obligations issued by the authority
+34 under the provisions of this title are hereby declared to have all the
+35 qualities and incidents of negotiable instruments under the applicable
+36 laws of the state.
+37 § 1022-o. State and municipalities not liable on bonds or notes or
+38 other obligations. The securities of the authority shall not be a debt
+39 of the state or of any municipality, and neither the state nor any muni-
+40 cipality shall be liable thereon. The authority shall not have the power
+41 to pledge or restrict the credit, the revenues or the taxing power of
+42 the state or of any municipality, and neither the credit, the revenues
+43 nor the taxing power of the state or of any municipality shall be or
+44 shall be deemed to be pledged to the payment of any securities of the
+45 authority. Each evidence of indebtedness of the authority, including the
+46 securities of the authority, shall contain a clear and explicit state-
+47 ment of the provisions of this section. Nothing in this title shall be
+48 deemed to obligate the state or any municipality to make any payments or
+49 impose any taxes to satisfy the debt service obligations of the authori-
+50 ty.
+51 § 1022-p. Agreement of the state. The state does hereby pledge to and
+52 agree with the holders of any bonds, notes or other obligations issued
+53 by the authority under this title, that the state will not limit or
+54 alter the rights hereby vested in the authority to establish and collect
+55 the revenues and other charges referred to in this title and to fulfill
+56 the terms of any agreements made with or for the benefit of the holders
+
+A. 2127--B 27
+1 of the securities, or in any way impair the rights and remedies of the
+2 bondholders until such securities are fully met and discharged. The
+3 authority is authorized to include this pledge of the state in all
+4 agreements by the authority with the holders of its securities. Nothing
+5 contained in this title shall be deemed to restrict any right of the
+6 state or municipality to amend, modify, repeal or otherwise alter stat-
+7 utes imposing or relating to taxes or fees, or appropriations relating
+8 thereto. The authority shall not include within any resolution, contract
+9 or agreement with holders of the bonds, notes or other obligations
+10 issued under this article any provision which provides that a default
+11 occurs as a result of the state or of a municipality exercising its
+12 right to amend, modify, repeal or otherwise alter any statute imposing
+13 or relating to taxes, fees, or appropriations relating thereto.
+14 § 1022-q. Exemption of the authority from taxation. 1. It is hereby
+15 found and declared that the operation of the authority is primarily for
+16 the benefit of the people of the participating municipalities, counties
+17 and the state, for the improvement of their health, welfare and prosper-
+18 ity, and is a public purpose, and the authority shall be regarded as
+19 performing an essential governmental function in carrying out the
+20 provisions of this title.
+21 2. The authority shall be required to pay no taxes nor assessments
+22 upon any of the property acquired or controlled by it or upon its activ-
+23 ities in the operation and maintenance thereof or upon income derived
+24 therefrom, provided that nothing herein shall prevent the authority from
+25 entering into agreements to make payments in lieu of taxes.
+26 3. The authority shall make payments in lieu of taxes to munici-
+27 palities and school districts equal to the taxes and assessments which
+28 would have been received from year to year by such jurisdiction. The
+29 HVPA shall have its property assessed regularly as though it were a
+30 private utility corporation. For the purposes of calculating the proper-
+31 ty tax cap, the Hudson Valley power authority's property shall be
+32 included in the tax base growth factor and the quantity change factor as
+33 though it were a private utility company, notwithstanding the exclusions
+34 listed in section three-c of the general municipal law and section two
+35 thousand twenty-three-a of the education law.
+36 4. The authority shall also make payments in lieu of taxes to cities
+37 and villages for those taxes which would otherwise be imposed upon a
+38 utility corporation pursuant to: (a) any taxes imposed by a city within
+39 the authority's service area pursuant to the authorization granted by
+40 section twenty-b of the general city law and (b) any taxes imposed by a
+41 village within the authority's service area pursuant to authorization
+42 granted by section 5-530 of the village law. For payments in lieu of
+43 taxes described in this subdivision, the payments in lieu of gross
+44 income taxes will not count toward the tax cap, notwithstanding the
+45 exclusions listed in section three-c of the general municipal law and
+46 section two thousand twenty-three-a of the education law.
+47 5. The securities issued by the authority, and the income therefrom
+48 shall, at all times, be free from taxation, except for estate and gift
+49 taxes.
+50 6. Nothing in this title shall relieve the authority from its obli-
+51 gations to register for sales tax purposes, collect local sales and
+52 compensating use taxes imposed by or pursuant to the authority of arti-
+53 cles twenty-eight and twenty-nine of the tax law, and otherwise comply
+54 with those articles on its sale of property or services. For payments
+55 in lieu of taxes described in this subdivision, the payments in lieu of
+56 gross income taxes will not count toward the tax cap, notwithstanding
+
+A. 2127--B 28
+1 the exclusions listed in section three-c of the general municipal law
+2 and section two thousand twenty-three-a of the education law. The
+3 authority shall be exempt from state sales and compensating use taxes
+4 imposed by or pursuant to the authority of articles twenty-eight and
+5 twenty-nine of the tax law.
+6 § 1022-r. Actions against the authority. 1. Any action, suit or
+7 proceeding to which the authority may be a party in which any question
+8 arises as to the validity of this title or the valuation of stock or
+9 assets acquired by the authority by the exercise of the power of eminent
+10 domain shall be preferred over all other civil causes in all courts of
+11 the state, except election matters, and shall be heard and determined in
+12 preference to all other civil business pending therein, except election
+13 matters, irrespective of position on the calendar. The same preference
+14 shall be granted upon application of counsel to the authority in any
+15 action or proceeding questioning the validity of this title or the valu-
+16 ation of stock or assets acquired by the authority by the exercise of
+17 the power of eminent domain in which such counsel may be allowed to
+18 intervene. The venue of any such action or proceeding shall be laid in
+19 the supreme court pursuant to article five of the civil practice law and
+20 rules.
+21 2. In the event any party shall appeal an award of compensation for
+22 the taking by the authority of stock or assets, such party shall post a
+23 bond in such amount, if any, as the supreme court shall deem appropriate
+24 to adequately protect the interests of the other party under all circum-
+25 stances.
+26 3. An action against the authority founded on tort shall be commenced
+27 in compliance with all the requirements of section fifty-e of the gener-
+28 al municipal law, except that an action against the authority for wrong-
+29 ful death shall be commenced in accordance with the provisions of title
+30 eleven of article nine of this chapter.
+31 § 1022-s. Equal employment opportunity. All contracts entered into by
+32 the authority pursuant to this title of whatever nature and all docu-
+33 ments soliciting bids or proposals therefor shall contain or make refer-
+34 ence to the following provision:
+35 The contractor shall not discriminate against employees or applicants
+36 for employment because of race, creed, color, national origin, sex, age,
+37 disability or marital status, and will undertake or continue existing
+38 programs of affirmative action to ensure that minority group persons and
+39 women are afforded equal opportunity without discrimination. Such
+40 programs shall include, but not be limited to, recruitment, employment,
+41 job assignment, promotion, upgrading, demotion, transfer, layoff, termi-
+42 nation, rates of pay or other forms of compensation, and selection for
+43 training and retraining, including apprenticeship and on-the-job train-
+44 ing.
+45 The HVPA shall diligently follow article fifteen-A of the executive
+46 law to promote contracting with minority- and women-owned business
+47 enterprises (MWBE).
+48 § 1022-t. Limitation of liability; indemnification. 1. The trustees,
+49 officers and employees of the authority, while acting within the scope
+50 of their authority as trustees, officers or employees, shall not be
+51 subject to any personal or civil liability resulting from the exercise,
+52 carrying out or advocacy of any of the authority's purposes or power
+53 unless the conduct of the trustees, officers or employees is finally
+54 determined by a court of competent jurisdiction to constitute inten-
+55 tional wrongdoing or recklessness.
+
+A. 2127--B 29
+1 2. The provisions of section eighteen of the public officers law shall
+2 apply to trustees, officers and employees of the authority in connection
+3 with any and all claims, demands, suits, actions or proceedings which
+4 may be made or brought against any of them arising out of any determi-
+5 nations made or actions taken or omitted to be taken in compliance with
+6 any actions taken pursuant to the powers of this title.
+7 3. As used in this section, the terms "trustee", "officer" and
+8 "employee" shall include a former trustee, officer or employee and such
+9 trustee's, officer's or employee's estate or judicially appointed
+10 personal representative.
+11 4. Nothing in this section shall limit the obligations of a "trustee",
+12 "officer", or "employee" of the authority or of a subsidiary of the
+13 authority as a "person required to collect tax", as such term is defined
+14 in article twenty-eight of the tax law, if such trustee, officer or
+15 employee is, or was, under a duty to act for the authority or subsid-
+16 iary, or both, as the case may be, in complying with any requirement of
+17 article twenty-eight or related provision of article twenty-nine of the
+18 tax law.
+19 § 1022-u. Public service law generally not applicable to the authori-
+20 ty; inconsistent provisions in certain other acts superseded. 1. The
+21 rates, services and practices relating to the electricity generated by
+22 facilities owned or operated by the authority shall not be subject to
+23 the provisions of the public service law or to regulation by, or the
+24 jurisdiction of, the public service commission or the office of renewa-
+25 ble energy siting, except to the extent that:
+26 (a) the commission has promulgated regulations to contribute to
+27 achieving the statewide greenhouse gas emissions limits established in
+28 article seventy-five of the environmental conservation law;
+29 (b) article seven of the public service law applies to the siting and
+30 operation of a major utility transmission facility as defined therein;
+31 and
+32 (c) the authority shall file with the commission a copy of the annual
+33 report required by section one thousand twenty-two-m of this title,
+34 together with such supplemental information concerning the operation and
+35 maintenance of its plant and system as the commission requires in annual
+36 reports filed pursuant to subdivision six of section sixty-six of the
+37 public service law, and other such periodic reports, data, and informa-
+38 tion as the commission requires of electric and gas corporations pursu-
+39 ant to subdivision ten of such section in the form prescribed by the
+40 commission.
+41 (d) the authority shall keep its accounts, records, and books in
+42 accordance with the uniform methods prescribed by the commission pursu-
+43 ant to subdivision four of section sixty-six of the public service law.
+44 The commission may examine such accounts, records, and books pursuant to
+45 subdivision nine of such section for the purpose of verifying any report
+46 filed pursuant to this paragraph.
+47 2. Nothing in paragraph (c) or (d) of subdivision one of this section
+48 shall be construed to subject the rates and charges of the authority to
+49 the approval of the commission.
+50 3. The issuance by the authority of its obligations to acquire securi-
+51 ties or assets of a utility shall be deemed not to be "state action"
+52 within the meaning of the state environmental quality review act, and
+53 such act shall not be applicable in any respect to such acquisition or
+54 any action of the authority to effect such acquisition.
+55 4. In the event that an audit indicates a finding of fraud, abuse, or
+56 mismanagement by a former service provider of the authority, and upon a
+
+A. 2127--B 30
+1 finding by the public service commission that reasonable cause exists
+2 for the basis of such indication, the commission may order that any
+3 recommendations contained in the audit be implemented. The public
+4 service commission may also provide in their order, the date in which
+5 any recommendation must be fully implemented. Failure to comply with any
+6 such order can result in the imposition of a civil penalty by the public
+7 service commission against the former service provider or revocation of
+8 the former service provider's authority to operate within the state.
+9 § 1022-v. Authority subject to certain provisions contained in the
+10 state finance law, the public service law, the social services law and
+11 the general municipal law. All contracts of the authority shall be
+12 subject to the provisions of the state finance law relating to contracts
+13 made by the state. The authority shall also establish rules and regu-
+14 lations with respect to providing to its residential gas and electric
+15 utility customers those rights and protections provided in article two
+16 and sections one hundred seventeen and one hundred eighteen of the
+17 public service law and section one hundred thirty-one-s of the social
+18 services law. The authority shall conform to any safety standards
+19 regarding manual lockable disconnect switches for solar electric gener-
+20 ating equipment established by the public service commission pursuant to
+21 subparagraph (ii) of paragraph (a) of subdivision five and subparagraph
+22 (ii) of paragraph (a) of subdivision five-a of section sixty-six-j of
+23 the public service law. The authority shall let contracts for
+24 construction or purchase of supplies, materials, or equipment pursuant
+25 to section one hundred three and paragraph (e) of subdivision four of
+26 section one hundred twenty-w of the general municipal law.
+27 § 1022-w. Website. The authority shall make accessible to the public,
+28 via its official or shared internet website, documentation pertaining to
+29 its mission, current activities, most recent annual financial reports,
+30 current year budget and its most recent independent audit report unless
+31 such information is covered by subdivision two of section eighty-seven
+32 of the public officers law.
+33 § 1022-x. Periodic review by the legislature. Beginning two years
+34 after the effective date of this section, and not more than every ten
+35 years thereafter, the legislature of the state of New York shall conduct
+36 a comprehensive review, of the structure, activities and operations of
+37 the authority, and the authority shall provide such records, reports and
+38 testimony as the legislature may request to assist in the conduct of
+39 this review.
+40 § 1022-y. Hudson Valley power authority observatory community stake-
+41 holder board. 1. The community stakeholder board "CSB" shall be a
+42 committee designed to supplement the expertise and experience of the
+43 board to promote citizen involvement and ensure balanced representation
+44 from its service area. The community stakeholder board shall be estab-
+45 lished within ninety days of the authority commencing operations.
+46 2. The CSB shall be composed of fifteen members all of whom shall be
+47 residents of the service area. Jointly, the temporary president of the
+48 senate and the speaker of the assembly, after consultation with state
+49 legislators representing the HVPA service area and elected county and
+50 municipal leaders shall appoint thirteen members (members one through
+51 thirteen). Five of these thirteen members shall have one of the follow-
+52 ing areas of focus or expertise: environmental justice, consumer
+53 protection, electrification, energy efficiency, and local governments.
+54 The remaining eight members shall have expertise from one of the areas
+55 of focus listed above or in indigenous nation rights, community renewa-
+56 ble energy, or workplace issues. In selecting between similarly quali-
+
+A. 2127--B 31
+1 fied potential members, preference shall be given to potential members
+2 from counties that are not yet represented on the CSB. If the temporary
+3 president of the senate and the speaker of the assembly are unable to
+4 fill a vacancy after ninety days, the existing CSB may appoint a member.
+5 The labor organization representing the majority of the frontline work-
+6 ers of the HVPA will select two labor member representatives (members
+7 fourteen and fifteen). Members shall serve staggered four-year terms,
+8 except during the first term of appointments upon the effective date of
+9 this title. Members one, five, and nine shall be appointed for one
+10 year; members two, six, ten, and thirteen shall be appointed for two
+11 years; members three, seven, eleven, and fourteen shall be appointed
+12 for three years; and members four, eight, twelve, and fifteen shall
+13 be appointed for four years. This will allow for staggered appointments
+14 to ensure a degree of continuity of committee membership. The chair of
+15 the CSB shall be selected by a vote of the members of the CSB.
+16 3. The members shall serve with compensation and shall be entitled to
+17 reimbursement of their actual and necessary expenses incurred in the
+18 performance of their official duties, as may be authorized by the
+19 members, in each case upon appropriate documentation by the submitting
+20 member. The level of compensation will be the median salary of incoming
+21 city councilmembers for the service territory as determined on January
+22 first of each year. No member or any entity, the majority of which is
+23 owned or controlled by any member, shall receive any additional compen-
+24 sation from the authority or be employed by the authority in any other
+25 capacity by whatever means, with the sole exception of members who also
+26 serve as trustees of the HVPA board of trustees.
+27 4. (a) The members may make and alter by-laws for the regulation of
+28 CSB affairs and the conduct of its activities.
+29 (b) A majority of the appointed voting membership shall constitute a
+30 quorum for the transaction of business, and the affirmative vote of a
+31 majority of members at a meeting shall be necessary to the validity of
+32 any resolution, order or determination.
+33 (c) The members, in by-laws or by resolution, may allow for attendance
+34 at a meeting of the CSB by speaker phone or any other electronic means
+35 by which all meeting participants can hear one another.
+36 (d) Upon three consecutive unexcused absences, a CSB member shall be
+37 dismissed and their seat shall be considered vacant by operation of law.
+38 (e) The minutes of CSB meetings and proceedings and CSB findings and
+39 recommendations shall be made public, subject to the freedom of informa-
+40 tion law.
+41 5. The members shall appoint an executive committee of not less than
+42 five members and shall delegate such duties and responsibilities of the
+43 members to the executive committee as it may determine from time to
+44 time. The CSB shall:
+45 (a) review and assess the authority's and board of trustees' opera-
+46 tional plans and provide an opinion on the merits of the plan and future
+47 revisions to it to the authority. The CSB anticipates that the opera-
+48 tional plans will at a minimum consider long term strategies to rehabil-
+49 itate and maintain the authority's infrastructure, provide for labor-
+50 force continuity, maintain a portfolio of adequate resources to meet the
+51 needs of its customers, and ensure continued regulatory compliance. The
+52 CSB will advise the authority and board of trustees to include other
+53 issues that should be part of the authority's planning framework;
+54 (b) consult the PSC to set appropriate metrics for monitoring the
+55 HVPA. The CSB may consult the PSC for institutional or statutory recom-
+
+A. 2127--B 32
+1 mendations if the CSB finds an issue or makes a recommendation and the
+2 trustees do not act;
+3 (c) assist the authority and board of trustees in engaging ratepayers
+4 in discussions of the merits and implications of the operation plans and
+5 revisions thereto;
+6 (d) provide an assessment to the authority and board of trustees of
+7 the adequacy of financial policies to protect the financial integrity of
+8 the utility and the sufficiency of the policies to support implementa-
+9 tion of the adopted strategic plan;
+10 (e) review changes to the authority's rates and provide an opinion to
+11 the authority on the adequacy and prudence of such rate changes in light
+12 of adopted planning assumptions and financial policies;
+13 (f) after the adoption of each update to the strategic plan, work
+14 closely with authority staff designated by the authority to propose, in
+15 writing, a biennial work program to the authority, which may focus on
+16 issues including, but not limited to, financial policies, cost allo-
+17 cation, rate design, operational efficiency, issues requested by the
+18 authority, and issues the CSB believes the authority should consider;
+19 and
+20 (g) provide the authority and board of trustees with analyses and
+21 recommendations on significant elements of the operational plans includ-
+22 ing, but not limited to, financial policies, cost allocation, rate
+23 design, operational efficiency, and to submit its recommendations to the
+24 authority or, if a collective recommendation cannot be reached, a recom-
+25 mendation indicating the majority and minority positions and the ration-
+26 ales for those positions.
+27 6. The CSB will support communities in their own efforts to implement
+28 energy projects and partnerships, and the authority will seek the advice
+29 of the CSB and local elected officials in determining how to financially
+30 support community benefit projects.
+31 7. The CSB will hear disputes related to those rights and protections
+32 provided in article two and sections one hundred seventeen and one
+33 hundred eighteen of the public service law and section one hundred thir-
+34 ty-one-s of the social services law for residential gas and electric
+35 utility customers.
+36 8. There shall be a minimum four dedicated HVPA staff members hired
+37 with the consent of the CSB to provide the CSB with administrative,
+38 research, and other support necessary for the CSB to fulfill its respon-
+39 sibilities. The HVPA shall provide the CSB with information and data as
+40 requested within a reasonable amount of time.
+41 § 1022-z. Severability. The provisions of this title are severable,
+42 and if any clause, sentence, paragraph, section or part of this title,
+43 or the application thereof to any person or circumstance, shall be
+44 adjudged by any court of competent jurisdiction to be invalid or unen-
+45 forceable, such judgment shall not affect, impair or invalidate the
+46 remainder of this title or the application of such provision to any
+47 other person or circumstance, but shall be confined in its operation to
+48 the clause, sentence, paragraph, section or part thereof or person or
+49 circumstance directly involved in the controversy in which such judgment
+50 shall have been rendered.
+51 § 2. Subdivision 1 of section 51 of the public authorities law is
+52 amended by adding a new paragraph o to read as follows:
+53 o. Hudson Valley Power Authority
+54 § 3. Subdivision 6 of section 1005 of the public authorities law, as
+55 amended by chapter 294 of the laws of 1968, the opening paragraph as
+56 amended by section 18 of part CC of chapter 60 of the laws of 2011,
+
+A. 2127--B 33
+1 paragraph d as amended, paragraph e as added and paragraph f as relet-
+2 tered by chapter 369 of the laws of 1974, is amended to read as follows:
+3 6. To develop, maintain, manage and operate its projects other than
+4 the Niagara and Saint Lawrence hydroelectric projects so as (i) to
+5 provide an adequate supply of energy for optimum utilization of its
+6 hydroelectric projects, (ii) to attract and expand high load factor
+7 industry, (iii) to [provide for the additional needs of its municipal
+8 electric and rural electric cooperative customers] operate for the bene-
+9 fit of the general public and, in disposing of electric energy generated
+10 at these facilities, to give preference at all times to municipalities,
+11 other political subdivisions of the state, and cooperatives, (iv) to
+12 provide a supply of power and energy for use in the recharge New York
+13 power program as recharge New York market power, and (v) to assist in
+14 maintaining an adequate, dependable electric power supply for the state.
+15 An application by any municipality, other political subdivision of the
+16 state, or cooperative for an allocation of electric energy shall not be
+17 denied, or another application competing or in conflict therewith be
+18 granted, to any private corporation, company, agency, or person, on the
+19 ground that any proposed bond or other security issue of any such public
+20 body or cooperative, the sale of which is necessary to enable such
+21 prospective purchaser to enter into the public business of selling and
+22 distributing the electric energy proposed to be purchased, has not been
+23 authorized or marketed, until after a reasonable time, to be determined
+24 by the administrator, has been afforded such public body or cooperative
+25 to have such bond or other security issue authorized or marketed.
+26 It is declared to be the policy of the legislature, as expressed in
+27 this chapter, to preserve the said preferential status of munici-
+28 palities, other political subdivisions of the state, and cooperatives
+29 herein referred to, and to give to the people of the state within
+30 economic transmission distance of the authority's facilities reasonable
+31 opportunity and time to hold any election or elections or take any
+32 action necessary to create such political subdivisions of the state and
+33 cooperatives as the laws of the state authorize and permit, and to
+34 afford such political subdivisions of the state or cooperatives reason-
+35 able time and opportunity to take any action necessary to authorize the
+36 issuance of bonds or to arrange other financing necessary to construct
+37 or acquire necessary and desirable electric distribution facilities, and
+38 in all other respects legally to become qualified purchasers and
+39 distributors of electric energy available under this chapter.
+40 Contracts for the sale, transmission and distribution of power and
+41 energy generated by such projects shall provide for the effectuation of
+42 the policy set forth in this title relating to such projects and shall
+43 provide:
+44 a. Payment of all operating and maintenance expenses of the projects.
+45 b. Interest on and amortization and reserve charges sufficient within
+46 fifty years of the date of issuance to retire the bonds of the authority
+47 issued for the projects.
+48 c. For the cancellation and termination of any such contract upon
+49 violation of the terms thereof by the purchasing, transmitting or
+50 distributing public agency or company, or any subsidiary thereof.
+51 d. That the rates, services and practices of the purchasing, transmit-
+52 ting and/or distributing public agencies and rural electric cooperatives
+53 in respect to the power and energy from such projects shall be governed
+54 by the provisions and principles established in the contract, and not by
+55 regulations of the public service commission or by general principles of
+56 public service law regulating rates, services and practices and that in
+
+A. 2127--B 34
+1 the event any such public agencies or cooperatives which purchase power
+2 from the authority shall sell any such power for resale, such sale for
+3 resale shall be made at rates no higher than those at which the power
+4 was purchased from the authority.
+5 e. In the case of a contract with an electric corporation entered into
+6 on or after May first, nineteen hundred seventy-four (i) for assurances
+7 by the electric corporation of prompt and timely payment of all bills
+8 rendered by the authority and that failure to make such prompt and time-
+9 ly payment shall be grounds for immediate termination of the contract,
+10 and (ii) that in the event the contract is so terminated, the electric
+11 company will wheel to such purchasers as the authority may direct the
+12 power and energy that would have been sold to the electric company had
+13 the contract not been terminated.
+14 f. Grant reasonable rate discounts to municipalities, other political
+15 subdivisions of the state, and cooperatives in a manner not inconsistent
+16 with the provisions and policy of this title.
+17 g. In order to foster a close relationship between public power enti-
+18 ties, specifically between the Hudson Valley power authority and the New
+19 York power authority, the latter is tasked with building, owning, and
+20 operating new transmission for the former under certain circumstances.
+21 Specifically, if the Hudson Valley power authority requests that new
+22 transmission be built by the New York power authority because it would
+23 be cheaper or more efficient than building it itself, the New York power
+24 authority shall not deny any reasonable request.
+25 h. Such other terms not inconsistent with the provisions and policy of
+26 this title as the authority may deem advisable.
+27 § 4. This act shall take effect on the one hundred eightieth day after
+28 it shall have become a law. Effective immediately, the addition, amend-
+29 ment and/or repeal of any rule or regulation necessary for the implemen-
+30 tation of this act on its effective date are authorized to be made and
+31 completed on or before such effective date.

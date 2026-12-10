@@ -1,0 +1,986 @@
+Title: 
+Official Title: 
+Source: versions - S10706A
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+10706--A
+IN SENATE
+September 23, 2026
+___________
+Introduced by Sen. FERNANDEZ -- read twice and ordered printed, and when
+printed to be committed to the Committee on Rules -- committee
+discharged, bill amended, ordered reprinted as amended and recommitted
+to said committee
+AN ACT to amend the criminal procedure law and the judiciary law, in
+relation to judicial diversion programs; and to repeal certain
+provisions of the criminal procedure law relating thereto
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. The article heading of article 216 of the criminal proce-
+2 dure law, as added by section 4 of part AAA of chapter 56 of the laws of
+3 2009, is amended to read as follows:
+4 JUDICIAL DIVERSION [PROGRAM FOR CERTAIN FELONY OFFENDERS]
+5 PROGRAMS
+6 § 2. The opening paragraph of subdivision 1 of section 216.00 of the
+7 criminal procedure law, as amended by section 1 of chapter 435 of the
+8 laws of 2021, is amended to read as follows:
+9 "Eligible defendant" means any person who stands charged in an indict-
+10 ment [or a], superior court information [with a class B, C, D or E felo-
+11 ny offense defined in article one hundred seventy-nine, two hundred
+12 twenty or two hundred twenty-two of the penal law, an offense defined in
+13 sections 105.10 and 105.13 of the penal law provided that the underlying
+14 crime for the conspiracy charge is a class B, C, D or E felony offense
+15 defined in article one hundred seventy-nine, two hundred twenty or two
+16 hundred twenty-two of the penal law, auto stripping in the second degree
+17 as defined in section 165.10 of the penal law, auto stripping in the
+18 first degree as defined in section 165.11 of the penal law, identity
+19 theft in the second degree as defined in section 190.79 of the penal
+20 law, identity theft in the first degree as defined in section 190.80 of
+21 the penal law, or any other specified offense as defined in subdivision
+22 five of section 410.91 of this chapter, provided, however, a defendant
+23 is not an "eligible defendant" if he or she:], information, misdemeanor
+24 complaint or felony complaint with any offense and has a qualifying
+25 diagnosis. Provided, however, that a defendant is not an "eligible
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD07017-09-6
+
+S. 10706--A 2
+1 defendant" if they are charged with: (a) a class A felony offense
+2 defined in the penal law, other than a class A felony offense pursuant
+3 to article two hundred twenty of the penal law; or (b) a class B felony
+4 offense pursuant to article one hundred thirty of the penal law;
+5 provided further, however, that upon individualized consideration, and
+6 with consent of the prosecutor, the court may deem an individual an
+7 eligible defendant who otherwise does not meet the above-listed crite-
+8 ria.
+9 § 3. The opening paragraph of subdivision 1 of section 216.00 of the
+10 criminal procedure law, as amended by section 2 of chapter 435 of the
+11 laws of 2021, is amended to read as follows:
+12 "Eligible defendant" means any person who stands charged in an indict-
+13 ment [or a], superior court information [with a class B, C, D or E felo-
+14 ny offense defined in article two hundred twenty or two hundred twenty-
+15 two of the penal law, an offense defined in sections 105.10 and 105.13
+16 of the penal law provided that the underlying crime for the conspiracy
+17 charge is a class B, C, D or E felony offense defined in article two
+18 hundred twenty or two hundred twenty-two of the penal law, auto strip-
+19 ping in the second degree as defined in section 165.10 of the penal law,
+20 auto stripping in the first degree as defined in section 165.11 of the
+21 penal law, identity theft in the second degree as defined in section
+22 190.79 of the penal law, identity theft in the first degree as defined
+23 in section 190.80 of the penal law, or any other specified offense as
+24 defined in subdivision five of section 410.91 of this chapter, provided,
+25 however, a defendant is not an "eligible defendant" if he or she:],
+26 information, misdemeanor complaint or felony complaint with any offense
+27 and has a qualifying diagnosis. Provided, however, that a defendant is
+28 not an "eligible defendant" if they are charged with: (a) a class A
+29 felony offense defined in the penal law, other than a class A felony
+30 offense pursuant to article two hundred twenty of the penal law; or (b)
+31 a class B felony offense pursuant to article one hundred thirty of the
+32 penal law; provided further, however, that upon individualized consider-
+33 ation, and with consent of the prosecutor, the court may deem an indi-
+34 vidual an eligible defendant who otherwise does not meet the above-list-
+35 ed criteria.
+36 § 4. Paragraphs (a) and (b) and the closing paragraph of subdivision 1
+37 of section 216.00 of the criminal procedure law are REPEALED.
+38 § 5. Subdivision 2 of section 216.00 of the criminal procedure law, as
+39 amended by chapter 435 of the laws of 2021, is amended and ten new
+40 subdivisions 3, 4, 6, 7, 8, 9, 10, 11, 12 and 13 are added to read as
+41 follows:
+42 2. ["Alcohol and substance use evaluation"] "Participant" means an
+43 eligible defendant who has been admitted into judicial diversion pursu-
+44 ant to this article.
+45 3. "Licensed mental health care professional" means a clinician with
+46 professional experience, training and licensure pursuant to title eight
+47 of the education law who is qualified to diagnose or treat people with
+48 mental health disorders, including substance-related and addictive
+49 disorders.
+50 4. "Qualifying diagnosis" means a mental health diagnosis or more than
+51 one mental health diagnoses that qualifies an individual for admission
+52 to judicial diversion. This is a diagnosis-based categorization consist-
+53 ing of the following mental health disorders described in the most
+54 recent version of the diagnostic and statistical manual of mental disor-
+55 ders:
+
+S. 10706--A 3
+1 (a) serious mental disorders such as: schizophrenia spectrum and other
+2 psychotic disorders, bipolar and related disorders, depressive disor-
+3 ders, and post-traumatic stress disorder; or
+4 (b) other mental health disorders, including but not limited to neuro-
+5 developmental or neurocognitive disorders, where associated symptoms
+6 lead to severe functional impairment; or
+7 (c) Substance use disorders and substance-induced disorders.
+8 5. "Clinical evaluation" means a written assessment and report by a
+9 court-approved entity or licensed mental health care professional [expe-
+10 rienced in the treatment of alcohol and substance use disorder, or] as
+11 defined in subdivision three of this section or an evaluation conducted
+12 by an addiction and substance [abuse] use disorder counselor creden-
+13 tialed by the office of addiction services and supports pursuant to
+14 section 19.07 of the mental hygiene law[, which]. Such evaluation may be
+15 conducted through telehealth when practicable and when delay would
+16 otherwise occur. The evaluation shall include:
+17 (a) an evaluation as to whether the defendant currently has [a history
+18 of alcohol or substance use disorder, as such terms are defined in the
+19 diagnostic and statistical manual of mental disorders, fifth edition,
+20 and a co-occurring mental disorder or mental illness and the relation-
+21 ship between such use and mental disorder or mental illness,] one or
+22 more qualifying diagnoses, if any;
+23 (b) a recommendation as to whether the defendant's [alcohol or
+24 substance use] qualifying diagnosis, if any, could be effectively
+25 addressed by judicial diversion in accordance with this article;
+26 (c) a recommendation as to the treatment modality, level of care and
+27 length of any proposed treatment to effectively address the defendant's
+28 [alcohol or substance use and any co-occurring mental disorder or
+29 illness] qualifying diagnosis; and
+30 (d) any other information, factor, circumstance, or recommendation
+31 deemed relevant by the assessing entity or specifically requested by the
+32 court.
+33 6. "Treatment" means one or more evidence-based interventions includ-
+34 ing, but not limited to, counseling, psychotherapy, psychotropic medica-
+35 tion or medications for addiction or substance use disorder treatment,
+36 health promotion, and overdose prevention education. Treatment for the
+37 purposes of this article does not include treatment in a carceral
+38 setting or in a forensic hospital pursuant to article seven hundred
+39 thirty of this chapter. For substance use disorders, treatment includes
+40 any clinical service or intervention that assists individuals in their
+41 recovery in accordance with harm reduction principles.
+42 7. "Treatment provider" means a person or organization qualified to
+43 provide interventions responsive to the needs identified in the clinical
+44 evaluation or after a person has been admitted to treatment.
+45 8. "Harm reduction" means a set of proven-effective substance use
+46 intervention strategies that offer low-threshold access to treatment
+47 with the goal of reducing the negative consequences of substance use,
+48 preventing overdose and the transmission of infectious diseases, and/or
+49 improving the physical, mental, and social well-being of those served.
+50 9. "Certified peers" means professionals who have the lived experience
+51 of successfully navigating recovery-oriented systems of care who are
+52 certified by the office of mental health or by the office of addiction
+53 services and supports to provide peer support services. The peer model
+54 should be integrated into every stage of the judicial diversion process.
+55 10. "Treatment plan" means an individualized plan developed by a
+56 licensed mental health care professional or a treatment provider in
+
+S. 10706--A 4
+1 conjunction with an eligible defendant and approved by the court, which
+2 may include any combination of treatment interventions identified in
+3 subdivision six of this section. Provided that:
+4 (a) treatment should occur in the setting or settings that are most
+5 appropriate to the individual's medical needs and taking into consider-
+6 ation possible employment, family, social, and housing disruptions.
+7 (b) such treatment plan shall take into consideration the best prac-
+8 tices for addressing any qualifying diagnosis identified during the
+9 clinical evaluation and any evidence-based and peer-reviewed clinical
+10 review criteria that is relevant to the identified qualifying diagnosis,
+11 appropriate to the age of the patient and has been designated or
+12 approved by the appropriate state agency or agencies, including but not
+13 limited to, the office of mental health, the office of addiction
+14 services and supports, and the office for people with developmental
+15 disabilities.
+16 (c) a treatment plan may include treatment through telehealth when
+17 deemed appropriate by a licensed mental health care professional or a
+18 treatment provider.
+19 (d) a licensed mental health care professional or a treatment provider
+20 may modify a treatment plan after the participant has been admitted to
+21 the judicial diversion program with the input of the participant and the
+22 court where the licensed mental health care professional or treatment
+23 provider deems such modification to be clinically appropriate.
+24 11. "Protected health information" means information protected by
+25 federal and state laws and regulations governing the privacy of person-
+26 ally-identifiable medical information, in accordance with federal Health
+27 Insurance Portability and Accountability Act Privacy Rule (45 Code of
+28 Federal Regulations Parts 160 and 164), 42 United States Code § 290dd-2
+29 (42 Code of Federal Regulations Part 2), section 33.13 of the mental
+30 hygiene law, article twenty-seven-F of the public health law ("HIV and
+31 AIDS Related Information"), and any other relevant health privacy laws
+32 and regulations.
+33 12. "Certified county" means a county designated and certified by the
+34 chief administrator of the courts or their designee as appropriate for
+35 the establishment of a judicial diversion program in accordance with
+36 this article. Such certification may be granted where the clinical eval-
+37 uation and mental health and substance use treatment provider resources
+38 available in a county would allow for the prompt and effective evalu-
+39 ation and diversion of eligible defendants. Such certification may only
+40 be given after consultation with: the administrative judge for the judi-
+41 cial district; all criminal defense provider offices and/or organiza-
+42 tions in the county that represented twenty-five percent or more of the
+43 persons represented by public defense providers pursuant to section
+44 seven hundred twenty-two of the county law, as shown in the most recent
+45 annual reports filed pursuant to subdivision one of section seven
+46 hundred twenty-two-f of the county law; the district attorney; and local
+47 governmental offices, entities, or organizations that are responsible
+48 for and/or provide mental health and substance use treatment services in
+49 such county, as determined by the chief administrator of the courts or
+50 their designee. The chief administrator of the courts shall submit an
+51 annual report to the governor, the temporary president of the senate and
+52 the speaker of the assembly on the unified court system's progress
+53 toward so certifying all counties and maintain on the publicly accessi-
+54 ble website of the unified court system a list of such certified coun-
+55 ties.
+
+S. 10706--A 5
+1 13. "Treatment court team" means a group of professionals who work
+2 together to support individuals admitted to a judicial diversion
+3 program, including court staff, public defenders, district attorneys,
+4 peer advocates, case managers, and clinical providers.
+5 § 6. Section 216.05 of the criminal procedure law, as amended by chap-
+6 ter 435 of the laws of 2021, is amended to read as follows:
+7 § 216.05 Judicial diversion program; court procedures.
+8 1. [At] In a certified county, at any time after the local criminal
+9 court or superior court arraignment of [an eligible] a defendant, but
+10 prior to the entry of a plea of guilty or the commencement of trial, the
+11 court, at the request of [the eligible] a defendant, shall refer the
+12 case to the appropriate judicial diversion part. Where the judicial
+13 diversion judge has reasonable grounds to believe the defendant may meet
+14 the admissions criteria listed in paragraph (b) of subdivision three of
+15 this section, [may] the court shall order [an alcohol and substance use]
+16 a clinical evaluation for all known qualifying diagnoses, provided that
+17 a court may, in its discretion, adopt an evaluation that has already
+18 been completed in lieu of ordering a clinical evaluation. If the court
+19 fails to find reasonable grounds to believe that the defendant may meet
+20 the admissions criteria, the court shall make a record explaining the
+21 basis of its decision and shall transfer the case to the appropriate
+22 part. A defendant whose request has been denied may seek reconsideration
+23 upon a showing of new information or a changed circumstance relevant to
+24 eligibility. A request by a defendant to be evaluated shall be made as
+25 soon as practicable. Such evaluations shall take place without undue
+26 delay.
+27 [An eligible] (a) A defendant may decline to [participate in] undergo
+28 such an evaluation at any time.
+29 [The defendant shall provide a written authorization, in compliance
+30 with the requirements of any applicable state or federal laws, rules or
+31 regulations authorizing disclosure of the results of the assessment to
+32 the defendant's attorney, the prosecutor, the local probation depart-
+33 ment, the court, authorized court personnel and other individuals speci-
+34 fied in such authorization for the sole purpose of determining whether
+35 the defendant should be offered judicial diversion for treatment for
+36 substance use, alcohol use and any co-occurring mental disorder or
+37 mental illness]
+38 (b) No statement, disclosure, or representation made by the defense
+39 for the purpose of providing relevant information to the court in the
+40 application process shall be used by the prosecution to prove any crime
+41 or offense alleged in the pending case.
+42 (c) No statement or other disclosure, written or otherwise, made by a
+43 defendant to a licensed mental health care professional or treatment
+44 provider may be used by the prosecution to prove any crime or offense
+45 alleged in the pending case.
+46 2. Upon [receipt of the completed alcohol and substance use]
+47 completion of the clinical evaluation [report], the [court] clinician
+48 shall provide a copy of the report to the [eligible] defendant and the
+49 [prosecutor] defendant's counsel. The court and the prosecutor shall
+50 receive a copy of the clinical evaluation only if the defendant decides
+51 to proceed in requesting judicial diversion. Where the defendant
+52 decides to proceed in requesting judicial diversion, they shall consent
+53 to disclosure of their protected health information with the court and
+54 prosecutor.
+55 3. (a) [Upon receipt of the evaluation report either] In a certified
+56 county, either party may request a hearing on the issue of whether the
+
+S. 10706--A 6
+1 [eligible] defendant is an eligible defendant and should be offered
+2 [alcohol or substance use treatment] judicial diversion pursuant to this
+3 article. At such a proceeding, which shall be held as soon as practica-
+4 ble so as to facilitate early intervention in the event that the defend-
+5 ant is found to need [alcohol or substance use] treatment, the court may
+6 consider oral and written arguments, [may] take testimony from witnesses
+7 offered by either party, and [may] consider any relevant evidence
+8 [including, but not limited to, evidence that:
+9 (i) the defendant had within the preceding ten years (excluding any
+10 time during which the offender was incarcerated for any reason between
+11 the time of the acts that led to the youthful offender adjudication and
+12 the time of commission of the present offense) been adjudicated a youth-
+13 ful offender for: (A) a violent felony offense as defined in section
+14 70.02 of the penal law; or (B) any offense for which a merit time allow-
+15 ance is not available pursuant to subparagraph (ii) of paragraph (d) of
+16 subdivision one of section eight hundred three of the correction law;
+17 and
+18 (ii) in the case of a felony offense defined in subdivision five of
+19 section 410.91 of this chapter, or section 165.10, 165.11, 190.79 or
+20 190.80 of the penal law, any statement of or submitted by the victim, as
+21 defined in paragraph (a) of subdivision two of section 380.50 of this
+22 chapter] except sealed cases defined in section 160.50, 160.55, or
+23 160.57 of this chapter. Reliable hearsay shall be admissible at such
+24 hearings. The court shall explain its decision on the record or in writ-
+25 ing.
+26 (b) Upon completion of such a proceeding, the court shall consider and
+27 make findings of fact with respect to whether:
+28 (i) the defendant is an eligible defendant as defined in subdivision
+29 one of section 216.00 of this article;
+30 (ii) [the defendant has a history of alcohol or substance use;
+31 (iii) such alcohol or substance use] the defendant's qualifying diag-
+32 nosis is likely a contributing factor to [the defendant's criminal
+33 behavior] their current or future involvement in the criminal legal
+34 system;
+35 [(iv)] (iii) the defendant's participation in judicial diversion could
+36 effectively address such [use] qualifying diagnosis; [and]
+37 (iv) the defendant's qualifying diagnosis can be effectively treated
+38 by existing treatment providers;
+39 (v) institutional confinement of the defendant is or may not be neces-
+40 sary for the protection of the public; and
+41 (vi) the defendant's access to treatment through this article would
+42 benefit the public and the defendant.
+43 4. [When] (a) In a certified county, when an authorized court deter-
+44 mines, pursuant to paragraph (b) of subdivision three of this section,
+45 that an eligible defendant should be offered [alcohol or substance use]
+46 treatment, or when the parties and the court agree to [an eligible
+47 defendant's participation in alcohol or substance use] treatment, [an]
+48 such eligible defendant [may] shall be allowed to participate in the
+49 judicial diversion program offered by this article. [Prior to the
+50 court's issuing an order granting judicial diversion, the eligible
+51 defendant shall be required to enter a plea of guilty to the charge or
+52 charges; provided, however, that no such guilty plea shall be required
+53 when:
+54 (a) the people and the court consent to the entry of such an order
+55 without a plea of guilty; or
+
+S. 10706--A 7
+1 (b) based on a finding of exceptional circumstances, the court deter-
+2 mines that a plea of guilty shall not be required. For purposes of this
+3 subdivision, exceptional circumstances exist when, regardless of the
+4 ultimate disposition of the case, the entry of a plea of guilty is like-
+5 ly to result in severe collateral consequences.]
+6 (b) Eligible defendants who are charged with a felony may, in the
+7 court's discretion, after hearing from the defense and the prosecution,
+8 be required to enter a plea of guilty to participate in judicial diver-
+9 sion. In making such a determination, the court shall consider any
+10 factor bearing on the appropriateness of such a plea requirement,
+11 including, but not limited to:
+12 (i) whether such plea is likely to result in significant collateral
+13 consequences, including, but not limited to, adverse effects upon the
+14 defendant's employment, professional licensing, housing, immigration
+15 status, education, public benefits, military service, or timely access
+16 to medical services, mental health, substance use, treatment or other
+17 rehabilitative services;
+18 (ii) any relevant prior history of participation in treatment programs
+19 either independent from or related to court proceedings;
+20 (iii) criminal history, if any, including any history of appearing as
+21 directed and/or abiding by other court orders;
+22 (iv) the current charges;
+23 (v) the anticipated length and nature of the treatment plan;
+24 (vi) whether a plea would motivate or other support a defendant's
+25 engagement in treatment or other court-directed programming;
+26 (vii) whether the absence of a plea would cause significant case
+27 management or other operational issues; and
+28 (viii) whether the pleas would otherwise be consistent with the inter-
+29 ests of justice.
+30 (c) Notwithstanding the plea restrictions stated in article two
+31 hundred twenty of this part, a plea of guilty under this subdivision
+32 shall be accompanied by an agreement between all parties that clearly
+33 outlines the following:
+34 (i) the charge or charges and final disposition and sentence that the
+35 participant could face if they fail to complete judicial diversion; and
+36 (ii) the charge or charges and final disposition and sentence the
+37 participant is entitled to receive upon successful completion of judi-
+38 cial diversion in accordance with paragraph (d) of this subdivision.
+39 (d) Notwithstanding the plea restrictions stated in article two
+40 hundred twenty of this part, where a plea of guilty is required under
+41 this subdivision, the court may require a plea to one or more counts in
+42 the accusatory instrument and any added felony, misdemeanor or violation
+43 offense not included in the accusatory instrument if those charges have
+44 been agreed upon pursuant to subparagraphs (i) and (ii) of paragraph (c)
+45 of this subdivision. Upon successful completion of the treatment plan,
+46 the court shall execute the agreement pursuant to paragraph (c) of this
+47 subdivision including, where applicable, by allowing the participant to
+48 withdraw a guilty plea to a particular charge or charges and then
+49 dismissing that charge or charges; provided, however, that in the inter-
+50 est of justice, the court may also dismiss any remaining charges in
+51 accordance with the agreement. Under no circumstances shall a partic-
+52 ipant who successfully completes judicial diversion receive a sentence
+53 of incarceration.
+54 (e) Where a guilty plea is required pursuant to this subdivision, the
+55 court shall order treatment to begin and defer the entry of the plea
+
+S. 10706--A 8
+1 until the court is satisfied that the participant is able to enter a
+2 plea knowingly, intelligently and voluntarily.
+3 (f) A participant's engagement in programming and treatment partic-
+4 ipation after the arrest on the instant offense but prior to the entry
+5 of a guilty plea shall count toward the satisfaction of the requirements
+6 of judicial diversion if consistent with the court-approved treatment
+7 plan.
+8 (g) Prior participation in treatment or court-mandated treatment shall
+9 not preclude future treatment participation.
+10 (h) An eligible defendant shall not be precluded from diversion
+11 because of their gender identity.
+12 5. The [defendant] participant shall agree on the record or in writing
+13 to abide by the [release] judicial diversion program conditions set by
+14 the court, which[, shall] may include, but are not limited to: [partic-
+15 ipation in a specified period of alcohol or substance use treatment at a
+16 specified program or programs identified by the court, which may include
+17 periods of detoxification, residential or outpatient treatment, or both,
+18 as determined after taking into account the views of the health care
+19 professional who conducted the alcohol and substance use evaluation and
+20 any health care professionals responsible for providing such treatment
+21 or monitoring the defendant's progress in such treatment; and may
+22 include: (i)]
+23 (a) participation in the treatment plan;
+24 (b) periodic court appearances[, which may include periodic urinaly-
+25 sis; (ii)]. When scheduling court appearances and determining the type
+26 of appearance required, the court shall consider the participant's
+27 treatment progress and shall attempt to avoid undue hardship, including
+28 but not limited to, treatment interruptions, the cost of transportation,
+29 mobility issues, childcare and employment disruptions. Upon application
+30 by defense counsel and with the consent of the participant, the court
+31 shall consider waiving the appearance of the participant;
+32 (c) periodic drug screening as needed, when recommended by the treat-
+33 ment provider as part of a participant's treatment plan. Drug screening
+34 shall comport with the office of addiction services and supports' guid-
+35 ance on toxicology use;
+36 (d) a requirement that the [defendant] participant refrain from engag-
+37 ing in criminal behaviors[; (iii) if the defendant needs treatment for
+38 opioid use, that he or she];
+39 (e) a requirement that participation in the treatment plan may be
+40 facilitated by members of the treatment court team; provided, however,
+41 that, where community supervision is required, the court will consider
+42 whether any non-law-enforcement governmental or not-for-profit entities
+43 are available to provide support and supervision of the defendant during
+44 diversion as an alternative to law enforcement personnel as defined by
+45 sections 1.20 and 2.10 of this chapter.
+46 5-a. The court shall not disclose a participant's protected health
+47 information without the participant's consent or authorization;
+48 provided, however, that a court may require a participant to consent to
+49 share the following protected health information as a condition of
+50 participating in judicial diversion:
+51 (a) record of attendance and relevant barriers to attendance;
+52 (b) treatment plan and any recommended changes to the plan during
+53 participation in judicial diversion;
+54 (c) drug toxicology results, when part of the treatment plan; and
+55 (d) relevant updates regarding engagement in the treatment plan.
+
+S. 10706--A 9
+1 5-b. If a participant has one or more conditions requiring
+2 prescription medication or certified drug treatments they may partic-
+3 ipate in and receive [medically prescribed] such medication or drug
+4 treatments under the care of a health care professional licensed or
+5 certified under title eight of the education law, acting within [his or
+6 her] their lawful scope of practice[, provided that no].
+7 (a) No court shall limit the medications that a licensed health care
+8 professional has prescribed or certified for a participant;
+9 (b) No court shall require the use of any specified type or brand of
+10 drug during the course of medically prescribed [drug] treatments[.]; and
+11 (c) No court shall penalize or sanction a participant for periods of
+12 voluntary hospitalization, respite care, or other forms of supportive
+13 care.
+14 5-c. Every effort should be made to maximize the use of certified
+15 peers in every stage of the judicial diversion process.
+16 5-d. Upon request by the defense, the court shall allow participants
+17 to consult a different mental health care professional for a second
+18 opinion and propose an alternative treatment plan. Any alternative opin-
+19 ion or alternative treatment plan shall be considered by the court when
+20 determining the treatment plan.
+21 6. Upon [an eligible defendant's] a participant's agreement to abide
+22 by the conditions set by the court, the court shall issue a securing
+23 order providing for bail or release on the [defendant's] participant's
+24 own recognizance and conditioning any release upon the agreed upon
+25 conditions pursuant to article five hundred ten of this chapter. The
+26 period of [alcohol or substance use] treatment shall begin as specified
+27 by the court and as soon as practicable after the [defendant's] partic-
+28 ipant's release, taking into account the availability of treatment, so
+29 as to facilitate early intervention with respect to the [defendant's
+30 substance use or condition] participant's qualifying diagnosis and the
+31 effectiveness of the treatment program. In the event that a treatment
+32 program is not immediately available or becomes unavailable during the
+33 course of the [defendant's participation] participant's involvement in
+34 the judicial diversion program, the court may release the [defendant]
+35 participant pursuant to the securing order.
+36 7. When participating in judicial diversion treatment pursuant to this
+37 article, any resident of this state who is covered under a private
+38 health insurance policy or contract issued for delivery in this state
+39 pursuant to article thirty-two, forty-three or forty-seven of the insur-
+40 ance law or article forty-four of the public health law, or who is
+41 covered by a self-funded plan which provides coverage for the diagnosis
+42 and treatment of [chemical abuse and chemical dependence] mental health
+43 disorders including substance use disorders, however defined in such
+44 policy; shall first seek reimbursement for such treatment in accordance
+45 with the provisions of such policy or contract. The court in its
+46 discretion may order the participant to apply for public insurance if
+47 they so qualify. The court shall not deny access to treatment for
+48 inability to pay.
+49 8. (a) During the period of a [defendant's participation] partic-
+50 ipant's involvement in the judicial diversion program, the treatment
+51 court shall retain jurisdiction of the [defendant] participant,
+52 provided, however, that the court [may] shall allow such [defendant]
+53 participant to (i) reside in another jurisdiction, [or] and/or (ii)
+54 participate in [alcohol and substance use] treatment and other programs
+55 in the jurisdiction where the [defendant] participant resides or in any
+56 other jurisdiction, while participating in a judicial diversion program
+
+S. 10706--A 10
+1 under conditions set by the court and agreed to by the [defendant]
+2 participant pursuant to subdivisions five and six of this section. In
+3 cases where the participant has entered a plea of guilty, the court may
+4 transfer the participant's case to the judicial diversion court in the
+5 county in which the participant resides or an adjourning county pursuant
+6 to subdivision five of section 170.15 of this part, subdivision four of
+7 section 180.20 of this part, or section 230.21 of this part to ensure
+8 continuity of treatment. Notwithstanding the restrictions outlined in
+9 paragraph (b) of subdivision four of this section, the court may require
+10 the participant to plead guilty prior to the transfer of the case to
+11 another county.
+12 (b) The court may require the [defendant] participant to appear in
+13 court [at any time] or, upon the request of the participant, make audio
+14 or video appearances pursuant to paragraph (b) of subdivision five of
+15 this section to enable the court to [monitor] promote the [defendant's]
+16 participant's progress in [alcohol or substance use] treatment. The
+17 court shall provide notice, reasonable under the circumstances, to the
+18 people, the treatment provider, the [defendant] participant and the
+19 [defendant's] participant's counsel whenever it orders or otherwise
+20 requires the appearance of the [defendant in] participation for court
+21 appearances. Failure to appear as required without reasonable cause
+22 therefor shall constitute a violation of the conditions of the court's
+23 agreement with the [defendant] participant.
+24 9. (a) If at any time during the [defendant's participation] partic-
+25 ipant's engagement in the judicial diversion program, the court has
+26 reasonable grounds to believe that the [defendant] participant has
+27 violated a [release] program condition in an important respect or has
+28 willfully failed to appear before the court as requested, the court
+29 except as provided in subdivision two of section 510.50 of this chapter
+30 regarding a failure to appear, shall direct the [defendant] participant
+31 to appear or issue a bench warrant to a police officer or an appropriate
+32 peace officer directing [him or her] them to take the [defendant]
+33 participant into custody and bring the [defendant] participant before
+34 the court without unnecessary delay; provided, however, that under no
+35 circumstances shall a [defendant] participant who requires treatment for
+36 opioid use be deemed to have violated a release condition on the basis
+37 of [his or her] their participation in medically prescribed drug treat-
+38 ments under the care of a health care professional licensed or certified
+39 under title eight of the education law, acting within [his or her] their
+40 lawful scope of practice. Where a court intends to impose a response
+41 that would result in incarceration or termination from judicial diver-
+42 sion, the court shall conduct a hearing on the alleged violation pursu-
+43 ant to paragraph (b) of this subdivision with at least forty-eight hours
+44 notice to the participant or the participant's counsel, unless notice is
+45 waived by the participant. In violations that may result in other
+46 possible responses, a court may grant such hearing as a matter of
+47 discretion. The relevant provisions of section 530.60 of this chapter
+48 relating to issuance of securing orders shall apply to such proceedings
+49 under this subdivision.
+50 (b) [In determining whether a defendant violated a condition of his or
+51 her release under the judicial diversion program, the court may conduct
+52 a summary hearing consistent with due process and sufficient to satisfy
+53 the court that the defendant has, in fact, violated the condition.]
+54 Where a hearing is conducted pursuant to paragraph (a) of this subdivi-
+55 sion:
+
+S. 10706--A 11
+1 (i) The people shall bear the burden of proving by clear and convinc-
+2 ing evidence that the participant has violated a condition of the judi-
+3 cial diversion program in an important respect or has willfully failed
+4 to appear. The participant may cross-examine witnesses and may present
+5 relevant, admissible evidence on their own behalf.
+6 (ii) The court shall consider oral and written arguments, testimony
+7 from witnesses offered by either party, and relevant evidence to assist
+8 in making its determination. Reliable hearsay shall be admissible at
+9 such hearings.
+10 (iii) The court shall explain its findings and sentence, if so
+11 imposed, on the record or in writing.
+12 (iv) At the request of the participant or the participant's counsel,
+13 the court may, after hearing from the parties, seal portions of the
+14 proceedings that will likely result in adverse collateral consequences,
+15 including immigration consequences.
+16 (c) If the court determines by clear and convincing evidence that the
+17 [defendant] participant has violated a program condition [of his or her
+18 release under the judicial diversion program, the] in an important
+19 respect or willfully failed to appear, the court shall respond by using
+20 a system of graduated and appropriate responses designed to address such
+21 inappropriate behaviors and facilitate, where possible, successful
+22 completion of the treatment program. The court may permit the partic-
+23 ipant to continue their treatment mandate as previously ordered; modify
+24 the [conditions thereof, reconsider the order of recognizance or bail
+25 pursuant to subdivision two of section 510.30 of this chapter,] treat-
+26 ment plan according to the recommendation of the treatment provider; or
+27 terminate the [defendant's] participant's participation in the judicial
+28 diversion program[; and when applicable proceed with the defendant's
+29 sentencing in accordance with the agreement. Notwithstanding any
+30 provision of law to the contrary, the court may impose any sentence
+31 authorized for the crime of conviction in accordance with the plea
+32 agreement, or any lesser sentence authorized to be imposed on a felony
+33 drug offender pursuant to paragraph (b) or (c) of subdivision two of
+34 section 70.70 of the penal law taking into account] if no other treat-
+35 ment option is available. If the court finds a reasonable explanation or
+36 mitigation for any alleged violation or alleged willful failure to
+37 appear, the securing order shall not be modified. The court shall
+38 consider:
+39 (i) the length of time the [defendant] participant has spent in [resi-
+40 dential] treatment and how best to continue treatment [while the defend-
+41 ant is serving that sentence. In determining what action to take for a
+42 violation of a release condition, the court shall consider];
+43 (ii) all relevant circumstances, including the views of the prosecu-
+44 tor, the defense and the [alcohol or substance use] participant's inter-
+45 est in continuing treatment [provider, and the extent to which persons
+46 who ultimately successfully complete a drug treatment regimen sometimes]
+47 or the program;
+48 (iii) the role of relapse [by not abstaining from alcohol or substance
+49 use or by failing to comply fully with all requirements imposed by a
+50 treatment program. The court shall also consider using a system of
+51 graduated and appropriate responses or sanctions designed to address
+52 such inappropriate behaviors, protect public safety and facilitate,
+53 where possible, successful completion of the alcohol or substance use
+54 treatment program] in recovery and treatment; and
+55 (iv) any other mitigating factors that may have impacted the alleged
+56 violation or willful failure to appear.
+
+S. 10706--A 12
+1 (d) In the event of termination from the judicial diversion program,
+2 all participants, except those who entered a guilty plea pursuant to
+3 paragraph (b) of subdivision four of this section, shall resume
+4 proceedings in criminal or supreme court. Those who previously entered a
+5 guilty plea shall be sentenced according to the following provisions:
+6 (i) Upon individualized consideration, the court in its discretion may
+7 downwardly depart from the disposition and sentence outlined in the
+8 agreement under paragraph (c) of subdivision four of this section.
+9 (ii) Notwithstanding the sentencing restrictions outlined in section
+10 70.00, 70.02, 70.04, 70.06, 70.08, or 70.10 of the penal law, where the
+11 court determines that the individual made a good faith effort to partic-
+12 ipate in the judicial diversion program, the court may, in its
+13 discretion, impose a definite sentence of imprisonment of three hundred
+14 sixty-four days or less, probation, a conditional discharge, or a deter-
+15 minate term of imprisonment as follows:
+16 (1) For a class B felony, the term must not exceed five years;
+17 (2) For a class C felony, the term must not exceed three and one-half
+18 years;
+19 (3) For a class D felony, the term must not exceed two years; and
+20 (4) For a class E felony, the term must not exceed one and one-half
+21 years.
+22 (iii) Prior to imposing any sentence of incarceration, the court may
+23 hold a hearing to consider all relevant factors regarding the appropri-
+24 ateness of such a sentence, including, but not limited to, the nature
+25 and circumstances of the underlying charges and the history, character
+26 and condition of the defendant.
+27 (iv) At a hearing to determine whether the defendant should be
+28 sentenced to a term of incarceration, the court may consider oral and
+29 written arguments, take testimony from witnesses offered by either
+30 party, and consider relevant evidence to assist in making its determi-
+31 nation. Reliable hearsay shall be admissible at such hearings. The
+32 court shall explain its sentence on the record or in writing.
+33 (e) Nothing in this subdivision shall be construed [as preventing a
+34 court from terminating a defendant's participation in the judicial
+35 diversion program for violating a release condition when such a termi-
+36 nation is necessary to preserve public safety. Nor shall anything in
+37 this subdivision be construed] as precluding the prosecution of a
+38 [defendant] participant for the commission of a different offense while
+39 participating in the judicial diversion program.
+40 [(e)] (f) A [defendant] participant who has not pleaded guilty may at
+41 any time advise the court that [he or she wishes] they wish to terminate
+42 participation in the judicial diversion program, at which time the court
+43 shall [proceed with the case and, where applicable, shall impose
+44 sentence in accordance with the plea agreement. Notwithstanding any
+45 provision of law to the contrary, the court may impose any sentence
+46 authorized for the crime of conviction in accordance with the plea
+47 agreement, or any lesser sentence authorized to be imposed on a felony
+48 drug offender pursuant to paragraph (b) or (c) of subdivision two of
+49 section 70.70 of the penal law taking into account the length of time
+50 the defendant spent in residential treatment and how best to continue
+51 treatment while the defendant is serving that sentence] transfer the
+52 case back to the appropriate trial part.
+53 10. Upon the court's determination that the [defendant] participant
+54 has successfully completed the required period of [alcohol or substance
+55 use] treatment and has otherwise satisfied the conditions required for
+56 successful completion of the judicial diversion program, the court shall
+
+S. 10706--A 13
+1 comply with the terms and conditions it set for final disposition when
+2 it accepted the defendant's agreement to participate in the judicial
+3 diversion program. [Such disposition may include, but is not limited to:
+4 (a) requiring the defendant to undergo a period of interim probation
+5 supervision and, upon the defendant's successful completion of the
+6 interim probation supervision term, notwithstanding the provision of any
+7 other law, permitting the defendant to withdraw his or her guilty plea
+8 and dismissing the indictment; or (b) requiring the defendant to undergo
+9 a period of interim probation supervision and, upon successful
+10 completion of the interim probation supervision term, notwithstanding
+11 the provision of any other law, permitting the defendant to withdraw his
+12 or her guilty plea, enter a guilty plea to a misdemeanor offense and
+13 sentencing the defendant as promised in the plea agreement, which may
+14 include a period of probation supervision pursuant to section 65.00 of
+15 the penal law; or (c) allowing the defendant to withdraw his or her
+16 guilty plea and dismissing] Where the participant was required to enter
+17 a plea of guilty pursuant to paragraph (b) of subdivision four of this
+18 section, the court shall apply the disposition and sentence outlined in
+19 the agreement under subparagraph (ii) of paragraph (c) of subdivision
+20 four of this section. Where the participant did not enter a plea of
+21 guilty pursuant to paragraph (b) of subdivision four of this section,
+22 the court shall dismiss the indictment or superior court information,
+23 felony complaint, misdemeanor complaint, information, simplified infor-
+24 mation, or prosecutor's information and seal the case pursuant to
+25 section 160.50 of this part.
+26 (a) Participants who successfully complete judicial diversion shall be
+27 eligible to apply for sealing pursuant to section 160.58 of this part.
+28 (b) Upon successful completion of judicial diversion, the court shall
+29 notify the participant of their potential eligibility for sealing pursu-
+30 ant to subdivision two of section 160.58 of this part. No participant
+31 shall be required or permitted to waive eligibility for sealing as a
+32 condition of participation in judicial diversion.
+33 (c) Where necessary, the court may issue a final order of protection
+34 as outlined in subdivision five of section 530.12 or subdivision four of
+35 530.13 of this chapter even where the final disposition is a dismissal.
+36 Notwithstanding the restrictions of section 160.50 of this chapter, such
+37 order of protection and any documents necessary to establish proof of
+38 service may be made available to qualified agencies, as defined in
+39 subdivision nine of section eight hundred thirty-five of the executive
+40 law. The duration of such final order of protection shall not exceed
+41 five years.
+42 10-a. Treatment providers shall collaborate with the participant and
+43 the court to create a post-graduation plan prior to completion of judi-
+44 cial diversion. Such plan shall make every effort to assist the partic-
+45 ipant in obtaining stable housing and meeting their self-identified
+46 long-term goals after graduation. However, when a participant finishes
+47 their treatment plan, they shall be considered to have successfully
+48 completed their obligation to the court, regardless of their ability to
+49 secure housing, employment, or other personal goals identified.
+50 11. Nothing in this article shall be construed as restricting or
+51 prohibiting courts or district attorneys from using other lawful proce-
+52 dures or models for placing appropriate persons into [alcohol or
+53 substance use] treatment.
+54 § 7. The criminal procedure law is amended by adding a new section
+55 216.10 to read as follows:
+56 § 216.10 Diversion part established.
+
+S. 10706--A 14
+1 1. The chief administrator of the courts is hereby directed to estab-
+2 lish, in each certified county of the state, a part of the court to be
+3 known as the diversion part for the county in which such court presides.
+4 To aid in their work, such judges and diversion court personnel shall
+5 receive annual training in specialized areas, including, but not limited
+6 to disability, mental illness, and substance use disorder needs, includ-
+7 ing co-occurring disorders, evidence-based practices, trauma-informed
+8 care, the immigration consequences of participation in judicial diver-
+9 sion for individuals who are not United States citizens, certified peer
+10 programs, harm reduction principles, and protected health information,
+11 as well as training in procedural justice and cultural competency and
+12 medicaid or medicare eligibility. The chief administrator of the courts
+13 shall ensure that all employees who staff the diversion parts receive
+14 specialized training in procedural justice and working with people with
+15 complex needs.
+16 2. Each chief administrator of the courts shall at the end of each
+17 year prepare and file an annual report, which the office shall compile,
+18 publish on its website and make available upon request to members of the
+19 public. Such reports shall not include any personal identifying informa-
+20 tion for any individual participants. Each such report, in addition to
+21 other relevant information, shall to the extent practicable set forth
+22 the following, disaggregated by each certified county:
+23 (a) the number of people with cases in the diversion part for each of
+24 the following categories, broken down by gender, sex, race and ethnici-
+25 ty:
+26 (i) the number of people who make an application for evaluation;
+27 (ii) the number of people who are accepted into judicial diversion;
+28 and
+29 (iii) the number of people who successfully complete the program;
+30 (b) the length of time, in months, each case remained in the diversion
+31 part;
+32 (c) the crimes with which each participant was charged;
+33 (d) the specific qualifying diagnosis or diagnoses for which the
+34 participant received treatment while participating in the judicial
+35 diversion program;
+36 (e) the final disposition, including the sentence, of each case
+37 considered for judicial diversion;
+38 (f) a list of service providers, including contact information, that
+39 the diversion part in the superior court of the county partners with to
+40 serve participants; and
+41 (g) the average amount of time that an eligible defendant must wait
+42 for a clinical evaluation.
+43 § 8. Subdivision 5 of section 170.15 of the criminal procedure law, as
+44 amended by chapter 91 of the laws of 2021, is amended to read as
+45 follows:
+46 5. (a) Notwithstanding any provision of this section to the contrary,
+47 in any county [outside a city having a population of one million or
+48 more], upon or after arraignment of a defendant on an information, a
+49 simplified information, a prosecutor's information or a misdemeanor
+50 complaint pending in a local criminal court, such court [may] shall,
+51 upon motion of the defendant and after giving the district attorney an
+52 opportunity to be heard, order that the action be removed from the court
+53 in which the matter is pending to another local criminal court in the
+54 same county, or with consent of the district attorney and the district
+55 attorney of the adjoining county to another court in [such] an adjoining
+56 county, or to a court in the county in which the defendant resides that
+
+S. 10706--A 15
+1 has been designated as a judicial diversion, human trafficking [court],
+2 or veterans treatment court by the chief administrator of the courts,
+3 and such judicial diversion, human trafficking [court], or veterans
+4 treatment court [may] shall then conduct such action to judgment or
+5 other final deposition; provided, however, that no court may order
+6 removal pursuant to this subdivision to a veterans treatment court of a
+7 family offense charge described in subdivision one of section 530.11 of
+8 this chapter where the accused and the person alleged to be the victim
+9 of such offense charged are members of the same family or household as
+10 defined in such subdivision one of section 530.11; and provided further
+11 that an order of removal issued under this subdivision shall not take
+12 effect until five days after the date the order is issued unless, prior
+13 to such effective date, the human trafficking court or veterans treat-
+14 ment court notifies the court that issued the order that:
+15 i. it will not accept the action, in which event the order shall not
+16 take effect; or
+17 ii. it will accept the action on a date prior to such effective date,
+18 in which event the order shall take effect upon such prior date.
+19 (b) Upon providing notification pursuant to subparagraph i or ii of
+20 paragraph (a) of this subdivision, the human trafficking court or veter-
+21 ans treatment court shall promptly give notice to the defendant, [his or
+22 her] the defendant's counsel, and the district attorney.
+23 § 9. Subdivision 4 of section 180.20 of the criminal procedure law, as
+24 amended by chapter 91 of the laws of 2021, is amended to read as
+25 follows:
+26 4. (a) Notwithstanding any provision of this section to the contrary,
+27 [in any county outside a city having a population of one million or
+28 more,] upon or after arraignment of a defendant on a felony complaint
+29 pending in a local criminal court having preliminary jurisdiction there-
+30 of, such court [may] shall, upon motion of the defendant and after
+31 giving the district attorney an opportunity to be heard, order that the
+32 action be removed from the court in which the matter is pending to
+33 another local criminal court in the same county, or with consent of the
+34 district attorney and the district attorney of the adjoining county to
+35 another court in such adjoining county, or to a court in the county in
+36 which the defendant resides, that has been designated as a judicial
+37 diversion, human trafficking [court], or veterans treatment court by the
+38 chief administrator of the courts, and such judicial diversion, human
+39 trafficking [court], or veterans treatment court may then conduct such
+40 action to judgment or other final disposition; provided, however, that
+41 no court may order removal pursuant to this subdivision to a veterans
+42 treatment court of a family offense charge described in subdivision one
+43 of section 530.11 of this chapter where the accused and the person
+44 alleged to be the victim of such offense charged are members of the same
+45 family or household as defined in such subdivision one of section
+46 530.11; and provided further an order of removal issued under this
+47 subdivision shall not take effect until five days after the date the
+48 order is issued unless, prior to such effective date, the human traf-
+49 ficking court or veterans treatment court notifies the court that issued
+50 the order that:
+51 i. it will not accept the action, in which event the order shall not
+52 take effect; or
+53 ii. it will accept the action on a date prior to such effective date,
+54 in which event the order shall take effect upon such prior date.
+55 (b) Upon providing notification pursuant to subparagraph i or ii of
+56 paragraph (a) of this subdivision, the human trafficking court or veter-
+
+S. 10706--A 16
+1 ans treatment court shall promptly give notice to the defendant, [his or
+2 her] the defendant's counsel and the district attorney.
+3 § 10. Section 230.21 of the criminal procedure law, as amended by
+4 chapter 45 of the laws of 2026, is amended to read as follows:
+5 § 230.21 Removal of action to certain courts in an adjoining county or
+6 county in which the defendant resides.
+7 1. In any county [outside a city having a population of one million or
+8 more, the court may], upon or after arraignment of a defendant on an
+9 indictment pending in a superior court having jurisdiction thereof, such
+10 court shall, upon motion of the defendant and with consent of the
+11 district attorney and the district attorney of the adjoining county that
+12 has a superior court designated a human trafficking court, veterans
+13 treatment court, or mental health court by the chief administrator of
+14 the courts or the district attorney of the county in which the defendant
+15 resides and which has a judicial diversion program, as applicable, order
+16 that the indictment and action be removed from the court in which the
+17 matter is pending to [such] superior court in an adjoining county or in
+18 the county in which the defendant resides that has been designated a
+19 judicial diversion, human trafficking [court], veterans treatment
+20 [court], or mental health court, whereupon such court may then conduct
+21 such action to judgment or other final disposition; provided, however,
+22 that no court may order removal to a veterans treatment court of a fami-
+23 ly offense charge described in subdivision one of section 530.11 of this
+24 chapter pursuant to this section where the accused and the person
+25 alleged to be the victim of such offense charged are members of the same
+26 family or household as defined in such subdivision one of section
+27 530.11; provided further that an order of removal issued under this
+28 subdivision shall not take effect until five days after the date the
+29 order is issued unless, prior to such effective date, the human traf-
+30 ficking court, veterans treatment court, or mental health court notifies
+31 the court that issued the order that: (a) it will not accept the action,
+32 in which event the order shall not take effect, or (b) it will accept
+33 the action on a date prior to such effective date, in which event the
+34 order shall take effect upon such prior date; and provided further that,
+35 for mental health court transfers, the receiving court shall coordinate
+36 with the local governmental unit, as the term is defined in section
+37 41.03 of the mental hygiene law, of the defendant's county of residence
+38 for the planning and delivery of treatment services.
+39 2. Upon providing notification pursuant to paragraph (a) or (b) of
+40 subdivision one of this section, the human trafficking court, veterans
+41 treatment court, or mental health court shall promptly give notice to
+42 the defendant, the defendant's counsel and the district attorney of both
+43 counties.
+44 § 11. Paragraph (r) of subdivision 2 of section 212 of the judiciary
+45 law, as added by section 15 of part AAA of chapter 56 of the laws of
+46 2009, is amended to read as follows:
+47 (r) Ensure that cases eligible for judicial diversion pursuant to
+48 article two hundred sixteen of the criminal procedure law shall be
+49 assigned to court parts in the manner provided by the chief administra-
+50 tor and that, to the extent practicable, such cases are presided over by
+51 judges who, by virtue of the structure, caseload and resources of the
+52 parts and the judges' training, are in the best position to provide
+53 effective supervision over such cases, such as the [drug] treatment
+54 courts. In compliance with these provisions, the chief administrator
+55 shall [give due weight to] individually assess the need for diverted
+56 defendants to make regular court appearances, and be closely supervised
+
+S. 10706--A 17
+1 by the court, for the duration of [drug] treatment and the pendency of
+2 the criminal charge.
+3 § 12. The section heading, subdivision 1, and the opening paragraph of
+4 subdivision 2 of section 160.58 of the criminal procedure law, as added
+5 by section 3 of part AAA of chapter 56 of the laws of 2009, are amended
+6 to read as follows:
+7 Conditional sealing of certain [controlled substance, marihuana or
+8 specified offense] convictions for people who complete judicial diver-
+9 sion or a judicially sanctioned drug treatment program.
+10 1. A [defendant convicted of any offense defined in article two
+11 hundred twenty or two hundred twenty-one of the penal law or a specified
+12 offense defined in subdivision five of section 410.91 of this chapter]
+13 person who has successfully completed a judicial diversion program under
+14 article two hundred sixteen of this chapter, or one of the programs
+15 heretofore known as drug treatment alternative to prison or another
+16 judicially sanctioned drug treatment program of similar duration,
+17 requirements and level of supervision, and [has completed the sentence
+18 imposed for the offense or offenses,] was sentenced for an offense or
+19 offenses upon completion of such program is eligible to have such
+20 offense or offenses conditionally sealed pursuant to this section. For
+21 such offenses, the court that sentenced the defendant to a judicially
+22 sanctioned drug treatment program may, on its own motion or on the
+23 defendant's motion, order that all official records and papers relating
+24 to the arrest, prosecution and conviction which resulted in the defend-
+25 ant's participation in the judicially sanctioned drug treatment program
+26 be conditionally sealed.
+27 [The court that sentenced the defendant to a judicially sanctioned
+28 drug treatment program may on its own motion, or on the defendant's
+29 motion, order that all official records and papers relating to the
+30 arrest, prosecution and conviction which resulted in the defendant's
+31 participation in the judicially sanctioned drug treatment program be
+32 conditionally sealed. In such case, the court may also]
+33 Where a person has completed a judicial diversion program pursuant to
+34 article two hundred sixteen of this chapter or a drug treatment alterna-
+35 tive to prison program or another judicially sanctioned drug treatment
+36 program, the court that supervised the person's participation in the
+37 program may, on its own motion or on the defendant's motion, condi-
+38 tionally seal the arrest, prosecution and conviction records for no more
+39 than three of the [defendant's] person's prior eligible misdemeanors,
+40 which for purposes of this subdivision shall be limited to misdemeanor
+41 offenses defined in article two hundred twenty [or], two hundred twen-
+42 ty-one, or two hundred twenty-two of the penal law. The court may only
+43 seal the records of the defendant's arrests, prosecutions and
+44 convictions when:
+45 § 13. Paragraph (j) of subdivision 1 of section 210.40 of the criminal
+46 procedure law, as added by chapter 216 of the laws of 1979, is amended
+47 to read as follows:
+48 (j) any other relevant fact indicating that a judgment of conviction
+49 would serve no useful purpose, including but not limited to, whether the
+50 defendant was denied admission to judicial diversion due to the unavail-
+51 ability of adequate treatment services pursuant to subparagraph (iv) of
+52 paragraph (b) of subdivision three of section 216.05 of this chapter.
+53 § 14. Paragraph (j) of subdivision 1 of section 170.40 of the criminal
+54 procedure law, as added by chapter 216 of the laws of 1979, is amended
+55 to read as follows:
+
+S. 10706--A 18
+1 (j) any other relevant fact indicating that a judgment of conviction
+2 would serve no useful purpose, including but not limited to, whether the
+3 defendant was denied admission to judicial diversion due to the unavail-
+4 ability of adequate treatment services pursuant to subparagraph (iv) of
+5 paragraph (b) of subdivision three of section 216.05 of this chapter.
+6 § 15. This act shall take effect one year after it shall have become a
+7 law; provided, however that the amendments to the opening paragraph of
+8 subdivision 1 of section 216.00 of the criminal procedure law made by
+9 section two of this act shall be subject to the expiration and reversion
+10 of such paragraph pursuant to section 12 of chapter 90 of the laws of
+11 2014, as amended, when upon such date the provisions of section three of
+12 this act shall take effect.

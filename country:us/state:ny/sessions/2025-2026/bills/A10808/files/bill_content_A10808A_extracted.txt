@@ -1,0 +1,263 @@
+Title: 
+Official Title: 
+Source: versions - A10808A
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+10808--A
+IN ASSEMBLY
+April 1, 2026
+___________
+Introduced by M. of A. HUNTER, GALLAGHER, BURDICK, MORENO, TORRES, ROME-
+RO, KELLES, RAGA, ROSENTHAL, BENDETT -- read once and referred to the
+Committee on Consumer Affairs and Protection -- committee discharged,
+bill amended, ordered reprinted as amended and recommitted to said
+committee
+AN ACT to amend the general business law and the public authorities law,
+in relation to automatic license plate reader systems
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. The general business law is amended by adding a new section
+2 397-c to read as follows:
+3 § 397-c. Automatic license plate reader systems. 1. Definitions. As
+4 used in this section, the following terms shall have the following mean-
+5 ings:
+6 (a) "Automatic license plate reader system" or "ALPR system" shall
+7 mean a system, software, or computer algorithm, whether used independ-
+8 ently or in combination with one or more mobile or fixed automated
+9 cameras, used to convert images of license plates into computer-readable
+10 data.
+11 (b) "Captured plate data" shall mean the location, including but not
+12 limited to GPS coordinates, date and time, photograph, license plate
+13 number, and any other data captured by, derived from, or inferred from
+14 an automatic license plate reader system, including but not limited to a
+15 vehicle's make, model, color, bumper stickers, roof racks, and other
+16 characteristics or features.
+17 (c) "Government entity" shall mean the state of New York or any
+18 department, agency, instrumentality, or political subdivision thereof,
+19 or any person, agent, entity, or contractor acting for, on behalf of, or
+20 pursuant to a contract therewith.
+21 (d) "Hot list" shall mean a database of license plate numbers and
+22 other identifying information regarding vehicles that law enforcement
+23 reasonably believes are related to an ongoing criminal or missing
+24 persons investigation and that (i) was created and maintained by a
+25 federal or New York state government agency, (ii) operates in a manner
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD15364-03-6
+
+A. 10808--A 2
+1 that is fully consistent with the provisions of this act, and (iii) is
+2 updated frequently enough to ensure the information contained therein is
+3 accurate, relevant, timely, and complete.
+4 (e) "Privately captured plate data" shall mean captured plate data
+5 from an automatic license plate reader system that is not used or oper-
+6 ated by, on behalf of, or pursuant to a contract with a government enti-
+7 ty.
+8 (f) "Secured area" shall mean an area, enclosed by clear boundaries,
+9 to which access is limited and not open to the public, and entry is
+10 obtainable only through specific access-control points.
+11 2. Restrictions on use. (a) Except as provided for in paragraph (b) of
+12 this subdivision, it shall be unlawful for any government entity to
+13 operate or use an automatic license plate reader system or captured
+14 plate data.
+15 (b) An automatic license plate reader system and captured plate data
+16 may only be used by a government entity for the following purposes:
+17 (i) For the comparison of captured plate data with (1) hot list data
+18 or (2) specific vehicle plate or other vehicle identifying information
+19 manually entered into the ALPR system to determine if a vehicle scanned
+20 by an ALPR system is relevant and material to an investigation of a
+21 vehicle that:
+22 (A) is registered to an individual for whom there is an outstanding
+23 felony arrest warrant;
+24 (B) is unregistered or uninsured;
+25 (C) contains a missing person or evidence of the location of a missing
+26 person;
+27 (D) is stolen; or
+28 (E) is currently being used in the commission of a felony, or escape
+29 thereafter;
+30 (ii) to enforce restrictions on the use of parking facilities;
+31 (iii) to control access to secured areas;
+32 (iv) for electronic toll collection; or
+33 (v) to enforce the vehicle and traffic law.
+34 3. Data transfer. (a) No government entity shall sell, share, lease,
+35 allow or provide access to, or transfer captured plate data with any
+36 person or entity other than a New York state government entity, except:
+37 (i) if required by a federal judicial probable cause warrant or other
+38 valid federal judicial court order; or
+39 (ii) if required by a judicial probable cause warrant from another
+40 state, but only if the warrant or court order involves:
+41 (1) an investigation listed in subparagraph (i) of paragraph (b) of
+42 subdivision two of this section; and
+43 (2) the investigation or prosecution of an act that is a felony under
+44 New York state law.
+45 (iii) to criminal defense counsel in a matter to which the captured
+46 plate data pertains;
+47 (iv) in discovery in a civil or criminal case; or
+48 (v) pursuant to a freedom of information law request under article six
+49 of the public officers law, subject to the limitations in subdivision
+50 five of this section.
+51 (b) A government entity may purchase, obtain, receive, or use private-
+52 ly captured plate data only pursuant to a probable cause warrant.
+53 4. Data retention. (a) Captured plate data obtained by a government
+54 entity shall be deleted no later than forty-eight hours after being
+55 obtained.
+
+A. 10808--A 3
+1 (b) Notwithstanding paragraph (a) of this subdivision, lawfully
+2 captured plate data shall be retained for longer than forty-eight hours:
+3 (i) where required under applicable state law governing the use, pres-
+4 ervation, and disclosure of evidence. Captured plate data retained for
+5 more than forty-eight hours pursuant to this subparagraph shall be
+6 deleted as soon as practicable once its preservation is no longer
+7 permitted or required under the applicable state laws governing the use
+8 and preservation of evidence;
+9 (ii) where the captured plate data is captured pursuant to paragraph
+10 (b) of subdivision two of this section, such data may be retained until
+11 the fine or fee is paid or the enforcement matter is fully and finally
+12 adjudicated;
+13 (iii) if requested by criminal defense counsel in the matter to which
+14 the captured plate data pertains;
+15 (iv) if required pursuant to a federal judicial warrant or other valid
+16 court order; or
+17 (v) if required pursuant to a judicial warrant or other valid court
+18 order issued from another state, but only if the warrant or court order
+19 involves:
+20 (1) an investigation listed in subparagraph (i) of paragraph (b) of
+21 subdivision two of this section; and
+22 (2) the investigation or prosecution of an act that is unlawful under
+23 the laws of New York state.
+24 5. Freedom of information law exemption. (a) Captured plate data shall
+25 not be considered a public record for the purposes of a freedom of
+26 information law request under article six of the public officers law.
+27 (b) Notwithstanding paragraph (a) of this subdivision, the following
+28 shall be considered a public record for the purposes of a freedom of
+29 information law request under article six of the public officers law:
+30 (i) an ALPR system's audit, use, and access logs and data; however, in
+31 responding to a valid request, any individual license plate information
+32 or other vehicle-specific identifying information, such as vehicle
+33 photographs and information regarding a vehicle's make, model, or color,
+34 shall be redacted from the responsive documents and data; and
+35 (ii) data and information regarding a vehicle personally owned or
+36 leased by a freedom of information law requestor during the period of
+37 ownership or lease. A request for such information shall include a sworn
+38 statement that the requester is the owner or lessor of the vehicle, and
+39 that the requester is not subject to an outstanding order of protection
+40 involving any other owners, lessors, or drivers of the vehicle.
+41 (c) For purposes of subparagraph (ii) of paragraph (b) of this subdi-
+42 vision, the terms "requestor", "owner", "lessor", and "driver" shall
+43 only refer to human persons, and not any business, corporate, or other
+44 non-human entities.
+45 6. Reporting. (a) Any government entity that operates or uses automat-
+46 ic license plate reader systems shall:
+47 (i) conspicuously post on its website an annual report on the govern-
+48 ment entity's automatic license plate reader practices and usage. The
+49 report shall include, at a minimum:
+50 (1) the number and locations of all cameras used in connection with
+51 any automatic license plate reader systems operated or used by, on
+52 behalf of, or pursuant to a contract with the government entity;
+53 (2) the number of license plates scanned by each camera;
+54 (3) the name of each hot list against which captured plate data were
+55 checked, and who maintains each hot list;
+
+A. 10808--A 4
+1 (4) the number of instances in which captured plate data was deter-
+2 mined to match a hot list;
+3 (5) the number of instances in which captured plate data was deter-
+4 mined to have matched a hot list but upon further investigation, the
+5 captured plate data did not match the hot list;
+6 (6) the number of instances in which captured plate data was deter-
+7 mined to have matched a hot list and there was a subsequent arrest or
+8 prosecution, other than those counted pursuant to clause five of this
+9 subparagraph;
+10 (7) the number of instances in which captured plate data was retained
+11 for more than forty-eight hours pursuant to paragraph (b) of subdivision
+12 four of this section, broken down by the reason for which the data was
+13 retained for a longer time period; and
+14 (8) all existing policies related to the use of ALPR systems or
+15 captured plate data, and any changes in policy that affect privacy
+16 concerns.
+17 (ii) maintain a record of every time in the past three years that any
+18 captured plate data was queried or accessed. The record shall include:
+19 (1) the name of the entity and individual seeking access;
+20 (2) the date and time that the query or access occurred;
+21 (3) the purpose for which access was sought, with any specific license
+22 plate numbers or individuals' identifying information redacted;
+23 (4) the scope of the query, including temporal and geographical limi-
+24 tations, but excluding any captured plate data;
+25 (5) the number of records accessed; and
+26 (6) the number of distinct license plates that appear in the records
+27 accessed.
+28 (b) Nothing in this provision shall authorize the maintenance of
+29 captured plate data itself beyond the limits set forth in this section.
+30 7. Exclusionary rule. (a) No captured plate data and no evidence
+31 derived therefrom may be introduced in evidence by a government entity
+32 in any trial, hearing, or other proceeding in or before any court, grand
+33 jury, department, officer, agency, regulatory body, legislative commit-
+34 tee, or other authority of the state of New York, or a political subdi-
+35 vision thereof, if the disclosure of that information would be in
+36 violation of this section or if such captured plate data was obtained,
+37 used, sold, shared, accessed, or transferred in violation of this
+38 section.
+39 (b) The prohibition on receiving evidence in paragraph (a) of this
+40 subdivision shall not apply to captured plate data or evidence derived
+41 therefrom that is introduced by the defendant in a criminal case and is
+42 otherwise admissible under the laws of this state.
+43 8. Penalties. (a) Any person who violates the provisions of this
+44 section shall be subject to legal action for damages, to be brought by
+45 any other person claiming that a violation of this section has injured
+46 their business, their person, or their reputation. A person so injured
+47 shall be entitled to actual damages, including mental pain and suffering
+48 endured by such person on account of violation of the provisions of this
+49 act, or liquidated damages of one thousand dollars, and a reasonable
+50 attorney's fee and other costs of litigation.
+51 (b) If the attorney general learns that a government official or enti-
+52 ty has violated any provision of this section, the attorney general
+53 shall be empowered to bring a civil action for declaratory and injunc-
+54 tive relief to prevent any ongoing or future violations.
+
+A. 10808--A 5
+1 (c) Nothing in this subdivision shall preclude a government official
+2 or entity from taking additional disciplinary actions when it learns of
+3 violations of the provisions of this section.
+4 9. Local laws. Nothing in this section shall prohibit a county, city,
+5 town, or village from enacting local laws which are more restrictive of
+6 ALPR systems, including rules governing their use and temporary or
+7 permanent prohibitions on such use.
+8 § 2. Subdivision 14 of section 2985 of the public authorities law, as
+9 added by chapter 379 of the laws of 1992, is amended to read as follows:
+10 14. Notwithstanding any other provision of law, all photographs,
+11 microphotographs, [videotape] video footage, captured plate data as
+12 defined in paragraph (b) of subdivision one of section three hundred
+13 ninety-seven-c of the general business law, or other recorded images
+14 prepared pursuant to this section shall be for the exclusive use of a
+15 public authority in the discharge of its duties under this section and
+16 shall not be open to the public nor be used in any court in any action
+17 or proceeding pending therein unless such action or proceeding relates
+18 to the imposition of or indemnification for liability pursuant to this
+19 section. The public authority shall not sell, distribute or make avail-
+20 able in any way, the names and addresses of electronic toll collection
+21 system account holders, without such account holders' consent to any
+22 entity that will use such information for any commercial purpose
+23 provided that the foregoing restriction shall not be deemed to preclude
+24 the exchange of such information between any entities with jurisdiction
+25 over and or operating a toll highway bridge and/or tunnel facility.
+26 § 3. Severability clause. If any clause, sentence, paragraph, subdivi-
+27 sion, section or part of this act shall be adjudged by any court of
+28 competent jurisdiction to be invalid, such judgment shall not affect,
+29 impair, or invalidate the remainder thereof, but shall be confined in
+30 its operation to the clause, sentence, paragraph, subdivision, section
+31 or part thereof directly involved in the controversy in which such judg-
+32 ment shall have been rendered. It is hereby declared to be the intent of
+33 the legislature that this act would have been enacted even if such
+34 invalid provisions had not been included herein.
+35 § 4. This act shall take effect on the thirtieth day after it shall
+36 have become a law, provided, however, with respect to captured plate
+37 data collected prior to the effective date of this act, subdivision 5 of
+38 section 397-c of the general business law, as added by section one of
+39 this act shall take effect on the ninetieth day after it shall have
+40 become law.

@@ -1,0 +1,354 @@
+Title: 
+Official Title: 
+Source: versions - S8666B
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF NEW YORK
+________________________________________________________________________
+8666--B
+IN SENATE
+January 7, 2026
+___________
+Introduced by Sen. MAY -- read twice and ordered printed, and when
+printed to be committed to the Committee on Consumer Protection --
+reported favorably from said committee, ordered to first and second
+report, ordered to a third reading, amended and ordered reprinted,
+retaining its place in the order of third reading -- reported favora-
+bly from said committee and committed to the Committee on Rules --
+committee discharged, bill amended, ordered reprinted as amended and
+recommitted to said committee
+AN ACT to amend the general business law, in relation to requirements of
+youth sports organizations
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+1 Section 1. The general business law is amended by adding a new article
+2 41-A to read as follows:
+3 ARTICLE 41-A
+4 YOUTH SPORTS
+5 Section 1050. Short title.
+6 1051. Definitions.
+7 1052. Youth sports agreements and disclosure of total annual
+8 costs.
+9 1053. Stay-to-play prohibited.
+10 1054. Data privacy.
+11 1055. Youth sports organization in-person recording and photog-
+12 raphy restrictions.
+13 1056. Construction.
+14 1057. Investor liability.
+15 1058. Arbitration.
+16 1059. Rulemaking authority.
+17 1060. Enforcement.
+18 § 1050. Short title. This article shall be known and may be cited as
+19 the "love of the game act".
+20 § 1051. Definitions. As used in this article:
+21 1. "Affiliate" means, with respect to any specified entity, a separate
+22 entity that directly, or indirectly through one or more intermediaries,
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD14142-06-6
+
+S. 8666--B 2
+1 controls or is controlled by, or is under common control with, such
+2 specified entity.
+3 2. "Control", "controlling", "controlled by" and "under common control
+4 with" mean the direct or indirect power to direct or cause the direction
+5 of the management and policies of an entity, whether through the owner-
+6 ship of voting securities, by contract, or otherwise.
+7 3."Controlled group" means two or more entities that are affiliates of
+8 each other.
+9 4. "Athlete" means any person training, practicing, or participating
+10 as a competitor in a youth sports event.
+11 5. "Personal data" means any data that infers, identifies or could
+12 reasonably be linked, directly or indirectly, with a specific natural
+13 person or household, including, but not limited to, biometrics, health
+14 information, performance tracking, financial information, location, or
+15 other information collected by a youth sports organization through
+16 registration documents or player platforms.
+17 6.(a) "Personal media" means video, audio, or still photography
+18 captured by an attendee at a youth sports event from a physical location
+19 inside the youth sports facility using a personal device.
+20 (b) "Personal media" shall not include commercial livestreaming,
+21 broadcasting, drones, or professional-grade filming.
+22 7. "Player platform" means any digital system used by a youth sports
+23 organization for registration, tracking, communicating, recruiting, or
+24 data collection.
+25 8. "Professional media package" means any commercially offered
+26 subscription, pay-per-view access, photography service, or streaming
+27 product.
+28 9. "Stay-to-play arrangement" means any contract provision or require-
+29 ment that conditions athlete or household participation in a youth
+30 sports organization on using a designated vendor affiliated with or
+31 controlled by such youth sports organization, including but not limited
+32 to, transportation or lodging vendors.
+33 10. "Sports season" means a period not exceeding twelve months within
+34 which a youth sports organization holds youth sports events, including
+35 any tryouts, preseason, regular season or post-season youth sports
+36 events, all-star showcases, exhibition games, training and practices.
+37 11. "Total annual costs" means the total mandatory costs an athlete is
+38 required to pay to participate in a sports season, regardless of when
+39 such costs are incurred or due, including, but not limited to, registra-
+40 tion fees, uniform and other equipment costs, travel costs, tournament
+41 costs, costs for officials such as referees, judges and umpires, and
+42 foreseeable additional costs that arise throughout the sports season.
+43 12. "Youth sports facility" means any indoor or outdoor venue, includ-
+44 ing but not limited to athletic complexes, aquatic complexes, fields,
+45 courts, stadiums, gymnasiums, pools, ranges, courses, and training
+46 facilities, in the state of New York that hosts youth sports events.
+47 13. "Youth sports event" means any organized athletic event, game or
+48 competition in which the majority of athletes are eighteen years of age
+49 and under.
+50 14. "Youth sports organization" means any entity that organizes,
+51 manages, governs, hosts, runs or facilitates, recruits for, or oversees
+52 youth sports events.
+53 § 1052. Youth sports agreements and disclosure of total annual costs.
+54 1. No athlete or parental authorization agreement with a youth sports
+55 organization or affiliate shall contain any provision:
+
+S. 8666--B 3
+1 (a) requiring exclusivity with such youth sports organization that
+2 prohibits an athlete from participating in any other youth sports organ-
+3 ization, provided, however, that a provision prohibiting simultaneously
+4 competing for multiple teams within the same youth sports organization
+5 during the same sports season shall not be prohibited under this para-
+6 graph;
+7 (b) including a stay-to-play arrangement;
+8 (c) requiring commitment to such youth sports organization for more
+9 than one sports season; or
+10 (d) imposing any undisclosed penalties for athlete withdrawal before
+11 the end of a sports season, provided any such provision providing for
+12 the forfeiture of costs already paid prior to such withdrawal shall not
+13 be in violation of this paragraph.
+14 2. Athlete and parent agreements with a youth sports organization
+15 shall contain a plain-language summary of all material terms, including,
+16 but not limited to, costs, penalties, standard participation provisions,
+17 and a disclosure that the length of the sports season shall not exceed
+18 twelve months.
+19 3. Each youth sports organization shall provide in writing to every
+20 athlete and their parent and/or guardian a complete itemized list of all
+21 total annual costs and fees, including mandatory equipment costs and the
+22 total annual costs associated with the sports season, as part of any
+23 contract or agreement to participate in such sports season, and any
+24 penalties for withdrawal. Such contract or agreement shall be provided
+25 to every athlete's parent and/or guardian at least fifteen days before
+26 the start of each sports season. Where an athlete expresses interest in
+27 participation within such fifteen-day period, a contract or agreement
+28 shall be provided as soon as practicable.
+29 4. Optional and elective fees and costs shall be clearly and conspicu-
+30 ously labeled as optional or elective and shall not be necessary for
+31 entry or participation. Optional and elective fees that occur during a
+32 sports season shall be disclosed as soon as practicable.
+33 5. No fees or other additional charges shall be imposed on an athlete
+34 for participation in a youth sports organization except those included
+35 in an itemized list pursuant to subdivision three of this section, and
+36 any optional and elective fees pursuant to subdivision four of this
+37 section.
+38 6. Each youth sports agreement and disclosure shall disclose any
+39 contracts or agreements that a youth sports organization has with any
+40 affiliate or vendor with respect to any costs, fees or additional charg-
+41 es, and shall disclose the amount and/or percentage of compensation such
+42 affiliate or vendor receives with respect to each such cost, fee, or
+43 additional charge.
+44 § 1053. Stay-to-play prohibited. It shall be unlawful for a youth
+45 sports organization to condition participation in a sports season on a
+46 stay-to-play arrangement. No youth sports organization shall impose,
+47 directly or indirectly, penalties of any kind, including, but not limit-
+48 ed to, disqualification, increased fees, or adverse seeding preferences,
+49 against an athlete, an athlete's parent or guardian, or team that choos-
+50 es to engage with vendors other than vendors recommended or affiliated
+51 with such youth sports organization.
+52 § 1054. Data privacy. 1. Youth sports organizations may collect and
+53 maintain information regarding athletes to administer the services
+54 necessary or requested for a sports season. Information shared by or on
+55 behalf of an athlete to a youth sports organization shall be maintained
+56 pursuant to all applicable data privacy laws and regulations.
+
+S. 8666--B 4
+1 2. (a) Each youth sports organization shall provide to each athlete
+2 and their parent and/or guardian an athlete's bill of rights for data
+3 privacy and security, in writing, with any contract or agreement to
+4 participate in a sports season under section one thousand fifty-two of
+5 this article, and by publication on such youth sports organization's
+6 website. Each such athlete's bill of rights shall state in clear and
+7 plain terms:
+8 (i) that personally identifiable information of an athlete and/or
+9 their household shall not be sold or released for any commercial
+10 purposes, including but not limited to targeted advertising;
+11 (ii) that athletes and their parents and/or guardians have the right
+12 to inspect and review their record with the youth sports organization
+13 and shall have the right to have their personal data deleted by such
+14 youth sports organization upon request;
+15 (iii) that athlete and household data shall not be collected or
+16 retained for longer than necessary to fulfill the purpose for which it
+17 was collected;
+18 (iv) any state and federal laws protecting the confidentiality of
+19 personally identifiable information;
+20 (v) that safeguards associated with protecting the confidentiality of
+21 personally identifiable information aligning with industry standards and
+22 best practices, including but not limited to, encryption, firewalls, and
+23 password protection, shall be in place when data is stored or trans-
+24 ferred;
+25 (vi) any supplemental information regarding relationships with third-
+26 party vendors pursuant to subdivision three of this section; and
+27 (vii) any supplemental information on how to exercise parental rights.
+28 3. Each youth sports organization shall provide to parents and guardi-
+29 ans of athletes, supplemental information for each agreement or contract
+30 such youth sports organization enters into with a third-party vendor
+31 where such third-party vendor receives athlete data. Such supplemental
+32 information shall include:
+33 (i) the exclusive purposes for which such athlete data will be used;
+34 (ii) how such third-party vendor will abide by data protection and
+35 security requirements; and
+36 (iii) when such agreement or contract expires and what will happen to
+37 the athlete data upon expiration of such agreement or contract.
+38 § 1055. Youth sports organization in-person recording and photography
+39 restrictions. 1. Youth sports organizations and youth sports facilities
+40 shall not:
+41 (a) prohibit, restrict, or penalize an attendee for creating personal
+42 media at any youth sports event at which spectators are permitted,
+43 except where permissible pursuant to subdivision three of this section;
+44 (b) impose a penalty or rescind any privilege because an attendee
+45 created personal media at any portion of a youth sports event, including
+46 but not limited to disqualification or loss of registration privileges;
+47 (c) require the separate purchase of a professional media package as a
+48 condition of usage of a youth sports facility, player registration, team
+49 entry, team membership, enrollment, or spectator admission;
+50 (d) bundle or embed a professional media package into registration
+51 fees, tournament fees, membership fees, admission charges, or other
+52 similar fees or payments without separately, clearly, and conspicuously
+53 itemizing the cost of the package prior to the time of registration; or
+54 (e) maintain, offer, or enter into a waiver, contract, registration
+55 form, agreement, rule, or policy that conflicts with the requirements of
+56 this article.
+
+S. 8666--B 5
+1 2. Prior to registration or entry for a youth sports event, where a
+2 professional media package is made available to attendees, youth sports
+3 organizations shall conspicuously disclose in writing at the time it is
+4 made available:
+5 (a) whether the professional media package is optional;
+6 (b) the full price of any offered media services in connection with
+7 the professional media package; and
+8 (c) the identity of the professional media package vendor and any
+9 affiliated relationship between such vendor and the youth sports organ-
+10 ization or youth sports facility.
+11 3. A youth sports organization or youth sports facility may impose
+12 restrictions on the capturing of personal media:
+13 (a) where the youth sports organization has a documented safety or
+14 privacy rationale, unrelated to commercial interest;
+15 (b) for specific zones, such as locker rooms or staging areas where
+16 the general public is not permitted; and
+17 (c) where there is a uniform restriction on all attendees, unrelated
+18 to the purchase of a professional media package.
+19 § 1056. Construction. 1. Nothing in this article shall be construed as
+20 prohibiting a youth sports organization or youth sports facility from
+21 entering into exclusive arrangements with third-party vendors, or
+22 providing services through affiliated services, provided that such
+23 arrangements comply with this article and do not otherwise form the
+24 basis for commitments binding athletes, parents and/or guardians to
+25 utilize such vendors except as permitted through this article and any
+26 regulations promulgated thereunder.
+27 2. Nothing in this article shall alter existing state or federal laws
+28 governing the commercial use of a minor's image or likeness. Youth
+29 sports organizations may continue to require parental consent for the
+30 publication of a minor athlete's photograph or video in organizational
+31 media, websites, or promotional materials, establish reasonable social
+32 media policies governing the posting of athletes' images by third-par-
+33 ties or enforce prohibitions on the recording of minors in private
+34 areas.
+35 3. This article shall not apply to:
+36 (a) interscholastic athletic programs organized, operated, or governed
+37 by a public or private elementary or secondary school, school district,
+38 board of cooperative educational services or state athletic association
+39 governing school-based sports;
+40 (b) athletic programs organized or sanctioned by the United States
+41 Olympic and Paralympic Committee or any national governing body desig-
+42 nated under the Ted Stevens Olympic and Amateur Sports Act, 36 U.S.C. §
+43 220501; or
+44 (c) youth sports organizations whose total annual costs, fees, and
+45 additional charges do not exceed one hundred dollars per sports season.
+46 4. Any provision of a contract or agreement for athlete association
+47 with a youth sports organization, and any parental consent agreements,
+48 purporting to waive rights under this article, or authorize fees, mate-
+49 rial terms, or penalties not disclosed pursuant to section one thousand
+50 fifty-two of this article shall be null and void as contrary to public
+51 policy.
+52 § 1057. Investor liability. All entities in any controlled group that
+53 includes one or more entities controlling a youth sports organization
+54 shall be jointly and severally liable for any violations of this arti-
+55 cle, or of any other laws of the state regulating labor or the safety of
+
+S. 8666--B 6
+1 minors, by such youth sports organization, regardless of the corporate
+2 form of such youth sports organization.
+3 § 1058. Arbitration. No pre-dispute arbitration agreement or pre-dis-
+4 pute joint action waiver shall be valid or enforceable with regard to a
+5 dispute arising under this article. For the purposes of this section the
+6 term "pre-dispute arbitration agreement" means any agreement to arbi-
+7 trate a dispute that has not arisen at the time of the making of such
+8 agreement. For the purposes of this section, the term "pre-dispute
+9 joint-action waiver" means an agreement, whether or not part of a pre-
+10 dispute arbitration agreement, that would prohibit or waive the right of
+11 any of the parties to such agreement to participate in a joint, class,
+12 or collective action in a judicial, arbitral, administrative, or other
+13 related forum, concerning a dispute that has not yet arisen at the time
+14 of the making of such agreement.
+15 § 1059. Rulemaking authority. The department of state shall have the
+16 authority to promulgate any rules and/or regulations necessary for the
+17 implementation of this article, and to provide guidance on the
+18 provisions of this article. The department may develop one or more model
+19 policies or templates for use by youth sports organizations or their
+20 affiliates.
+21 § 1060. Enforcement. 1. Any person who has been injured by reason of
+22 any violation of this article may bring an action in their own name to
+23 enjoin such unlawful act or practice, an action to recover such person's
+24 actual damages or one thousand five hundred dollars, whichever is great-
+25 er. The court may, at its discretion, increase the award of damages to
+26 an amount not to exceed three times the actual damages if the court
+27 finds the defendant willfully or knowingly violated this article. The
+28 court may award reasonable attorneys' fees to a prevailing plaintiff.
+29 2. (a) In addition to the other remedies provided, whenever there
+30 shall be a violation of this article, application may be made by the
+31 attorney general in the name of the people of the state of New York to a
+32 court or justice having jurisdiction by a special proceeding to issue an
+33 injunction, and upon notice to the defendant of not less than five days,
+34 to enjoin and restrain the continuance of such violations; and if it
+35 shall appear to the satisfaction of the court or justice that the
+36 defendant has, in fact, violated this article, an injunction may be
+37 issued by such court or justice, enjoining and restraining any further
+38 violation, without requiring proof that any person has, in fact, been
+39 injured or damaged thereby. Whenever the court shall determine that a
+40 violation of this article has occurred, the court may impose a civil
+41 penalty of not less than one thousand five hundred dollars for each such
+42 violation. Each day a violation of this article is continued shall
+43 constitute a separate violation.
+44 (b) In addition to any remedies and penalties set forth in this
+45 section, the court may:
+46 (i) require the defendant disgorge any revenue, fees, special divi-
+47 dends, or other forms of profit extracted from a youth sports organiza-
+48 tion through prohibited practices, including any pre-judgment and post-
+49 judgment interest;
+50 (ii) refund all deceptive fees charged directly or indirectly to
+51 athletes and/or their parent and/or guardian;
+52 (iii) forgive and void in full any debts or outstanding payments owed
+53 by the local community, and any employees, families, athletes, partic-
+54 ipants, or consumers that were related to or resulted from prohibited
+55 practices under this article;
+
+S. 8666--B 7
+1 (iv) disgorge or delete any proprietary consumer data, athlete or
+2 parental data, or operational data acquired or collected during the
+3 period of engaging in prohibited practices; and
+4 (v) require the defendant to transfer all data, algorithms, software,
+5 licenses, platforms and other technology necessary to operate the sports
+6 season effectively and without interruption to another youth sports
+7 organization in good standing as designated by the court, and relinquish
+8 any past, present, and future ownership rights, provided that notice of
+9 such transfer has been provided to all athletes and households.
+10 § 2. This act shall take effect on the ninetieth day after it shall
+11 have become a law. Effective immediately, the addition, amendment and/or
+12 repeal of any rule or regulation necessary for the implementation of
+13 this act on its effective date are authorized to be made and completed
+14 on or before such effective date.
