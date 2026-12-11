@@ -143,6 +143,7 @@
     "division_id": "ocd-division/country:us/state:ny"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:21:27Z"
+    "logs_latest_update": "2026-12-11T22:21:27Z",
+    "text_extraction_latest_update": "2026-12-11T22:22:55.633221Z"
   }
 }
