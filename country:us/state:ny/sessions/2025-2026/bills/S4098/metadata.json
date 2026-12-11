@@ -164,6 +164,14 @@
       "organization_id": null
     },
     {
+      "name": "Luis R. Sep\u00falveda",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Luis R. Sep\\u00falveda\"}",
+      "organization_id": null
+    },
+    {
       "name": "Jos\u00e9 M. Serrano",
       "classification": "cosponsor",
       "entity_type": "person",

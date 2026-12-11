@@ -261,6 +261,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Josh Jensen\"}",
       "organization_id": null
+    },
+    {
+      "name": "Brian D. Miller",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brian D. Miller\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
